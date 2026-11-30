@@ -1,10 +1,136 @@
 {
- "updated": "2026-11-30T16:42+07:00",
+ "updated": "2026-12-01T05:57+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 65
+  "news": 69
  },
  "transactions": [
+  {
+   "id": "cc645d0f6e4e",
+   "date": "2026-11-30",
+   "code": "BKSL",
+   "party": null,
+   "role": "sekuritas_mi",
+   "action": "jual",
+   "shares": 9772399000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": 9772399000,
+   "after_shares": 9692347800,
+   "purpose": "repo",
+   "is_repo": true,
+   "source": "Stockwatch",
+   "link": "https://stockwatch.id/samuel-sekuritas-kurangi-kepemilikan-saham-bksl-lewat-repo-kini-pegang-578/",
+   "title": "Samuel Sekuritas Kurangi Kepemilikan Saham BKSL Lewat Repo, Kini Pegang 5,78%",
+   "first_seen": "2026-12-01T05:57+07:00"
+  },
+  {
+   "id": "5cbd4af76ab8",
+   "date": "2026-11-30",
+   "code": "NSSS",
+   "party": null,
+   "role": "sekuritas_mi",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 45.1,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVkRiR2ltSGN4cUFqLVlRZUlsdVdZT3BLTndQb3NIUUdhR2xwdWs1ME1tMjhCWlluOG1sYXFFVHl1R2pXUWtLeF9ONzA4c0pWRW9FLU5QNVcxcFVYWEhhMlNOMEtaT0lRX3FjTnZoeDU3WkprMWNpWi0zM1VXQ1JITUo4VkZ4LXhqR2ZYSDlsNDFkMXhMY185T2U0VVlzd3pHemowZjB0WjJnMlpJMi1RaFBXTQ?oc=5",
+   "title": "Samuel Sekuritas Kembali Bergerak di NSSS, Porsi Kepemilikan Susut Jadi 45,10%",
+   "first_seen": "2026-12-01T05:57+07:00"
+  },
+  {
+   "id": "b8a750610e98",
+   "date": "2026-11-30",
+   "code": "GULA",
+   "party": "Andreas Utomo",
+   "role": "direksi_komisaris",
+   "action": "jual",
+   "shares": 5380000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejBicUEzaGFLRXhDMUttelV1M3J4N09LdTFiLTZoQm03YnVTWGVUa1p5UWhYUmFJcUt4Nm40RmJ0Y1NKUVd0Y3VwbF9TbG9ra1VpTDdPNVRxVEh0eWxjMm93WXRhZ2NtQzBBeHB2Uk1lVlFEZHNXS0ZSNy1HVnE3R09mWl96czUzTG1mUVVvaGRFMHl2Qm5kQkFmYXVUVWppRjN5cmNUNERKdnhpdFNsQ3BpSzQ?oc=5",
+   "title": "Dirut GULA Andreas Utomo Lepas 5,38 Juta Saham, Kepemilikan Merosot di Bawah 4%",
+   "first_seen": "2026-12-01T05:57+07:00"
+  },
+  {
+   "id": "d815d2b3e3ce",
+   "date": "2026-11-30",
+   "code": "DEWA",
+   "party": null,
+   "role": "sekuritas_mi",
+   "action": "beli",
+   "shares": 473880000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "TOPIK.ID",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXMwQkg1Y3RUZFFETUlSRzBRRmMyTFAzMHZrZ3JxMDVhbHJmNUh4ZmNOQnV2cHhkOS1oOUtfclVkNDlOcm5ETUpaLV9EMkZwaEFsUjlKMjJldk1GUUVnaFBWdEVpWHBWdUEtVjFxbW5lQUZXSGoxX3A0RUItTlQ1cDAzOEctZ29UTjdvSFB4TmtGenNqVXkwSg?oc=5",
+   "title": "BCA Sekuritas Tambah 473,88 Juta Saham DEWA, Kepemilikan Tembus 5,41 Persen",
+   "first_seen": "2026-12-01T05:57+07:00"
+  },
+  {
+   "id": "6cc965ea2df2",
+   "date": "2026-11-30",
+   "code": "BRMS",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "ChatNews.id",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXWjBDVk9ILVVDR2tVMk0yOEQwQnlwLTJERWliQ1NsVUliMXpTWnh3T0dZUG00ZjJDazVuVjRUWGs3cGl0UnotcnJqbjJrdlMyeTJhVFU3eFZHYjJ0WUJkYy1ja2l4MXVRWlE?oc=5",
+   "title": "Asing Lepas Saham BRMS Rp501,6 Miliar Jelang Rebalancing MSCI",
+   "first_seen": "2026-12-01T05:57+07:00"
+  },
+  {
+   "id": "4602ba04091d",
+   "date": "2026-11-30",
+   "code": "UNVR",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "FORTUNE Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbnhKelJ0Sk55REZQMGU5T014UFJIZlZjN20wMGF5NUl6OEZIeW9EVXpfRGhON3dLQkFwZ25TaWVlZ0JZdVZNdFRrQkp6YTJ2Qmg1clpRWi1JdHptOEhqOHJoamlJWVlLVEdxbEpUZHZFNENLRnV3aDVvQzl0M3NmNUJmMkFoUFZya240NUF3ZUJVQWZwU3dNeUFGZ3dCcHFLR2RsaG9kQjVGblQ1WVdPWng2dWpWQdIBuwFBVV95cUxQU2tYV0JQX3pfcnNEdXo4ZUFwZFVPUWp2NzRlZjJ6N2xXazZMOTJXd1dHRWl1dEhGQzlCZm5nMF8tcDdTSjFLc2FyYlh6bXIyS0p6U0ZUZDdBMXVaUkduNnI0U3RmS095bV9oWHZsV09qcHhIc2R1ZTZHUGx4dE1tU2lYZGFJYldDemVJeDZBNHFfNF9SWXR0UzNiSW9BbnNJN1B6VldESGd1d1IxWVMzV3VxWFNWRDByT1Fn?oc=5",
+   "title": "UNVR Divestasi Bisnis Makanan Rp20,5 T, Analis: Positif Bagi Bisnis",
+   "first_seen": "2026-12-01T05:57+07:00"
+  },
   {
    "id": "89c75a54e9a9",
    "date": "2026-11-30",
@@ -64,7 +190,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "Pasardana",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVlo5YnFSOUZsVGNtOUVlOHN1TGJZdXRnM3ozcE1USkRjbUtjXy1MZzlOQ1I0R3FjclN0M0k1d3dpS18xN0lCdk5ob0pVeTR4U19RSGN4VnhMVVNNQkxjX2RScVFZS3oxNGNZSVpQLXR0V1BRSm5SeEh3R3NncU9DWU9ZZWxYaUoyUEdkcVVkT09PQ3dNNHZsTDFqV2NoSERjOXNZSzY0clRhck5EMHdTdDRXWG15OFE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGxybTd3RTN5amxWSGlKLWFCYmVUM2h1blRGZjE0c1JvZFhhNVhfVkN4SGdKUzRNMVpxSWQ1Z1FlbUlpbUg2MWFLZFZoQUZHbE1uNUhPc2NBTUFkUlYwb3BINEtTRkpZNkwzNjlBVUZKMEFkck5GQXFJNTBhVEdKZ2lJQWdPeV9VYW12aVh0b3FqR2FBY29OQmNKMEZpSzNOT0hxZ0d6Q3dWRWpsUjlMR1M1ZzZNMEk?oc=5",
    "title": "Global Dinamika Kencana Borong Saham DGIK, Kepemilikan Tembus 4,19 Miliar Lembar",
    "first_seen": "2026-11-30T16:42+07:00"
   },
@@ -316,7 +442,7 @@
    "purpose": "divestasi",
    "is_repo": false,
    "source": "Kompas.com",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYWJRSlVhZEpoeWNpcFpRTmdpR1pvQm00bkxDWkJBYzc1dHA4Y2ZyYmhRamFRbVNXTXJIN0kwekF4R2tLZ092OTFnZTRpMW1ucVQySlh4amxQODBwVVNOeXlJYTlta2FTSC00UXU5dGZiQlFFN01FeWZkYkRSTXVtZG0yS0ZvZGRCdHgyY0JldUlNa0VvcWlTY2FFbE9STXdqbDJzUzRmUmVUZXZucmkwcTFrZW9zUlYycXQ2U3d2bG5LaXVUUlNaMnRQbUVPSDFueEs3SUpTaWM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQWw5MlNCT2dpWU5XN1gwa0I4MDJQOFZ2OEwyN2NvMGlNYm40cGswNE9WM2NHNGY3UE1iUmpnQjRLT1FZakRFM2p1RXI0OXdBMGdlV0xnLVlJSGsxeXVsRVZXLW1DcklpSEpHeTNPRkYwRmtSTXNnT0lsSnVDQ3ZpSHd6YWVpSDF2V3p6Y0FZTUNlZ0RBM0FEdEN1WnRHS0pyN09QUFBwaVFYWlJweWc3Z0VPajA5eDI5SERmbmFPaUU?oc=5",
    "title": "UNVR Divestasi Bisnis Makanan Rp 20,5 Triliun, Berapa Potensi Dividen bagi Investor?",
    "first_seen": "2026-11-30T16:42+07:00"
   },
@@ -447,6 +573,27 @@
    "first_seen": "2026-11-30T16:42+07:00"
   },
   {
+   "id": "a42163325347",
+   "date": "2026-11-28",
+   "code": "TINS",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNkxKQnFmZ3NfWFo1X0JHWUxpdnVzQmtJZDZnTjZBQTdJdmIxMjY2dGxYcmJTSm5QMWt4dFhBVEh1SW5JNmhhcEVhWEoyX0lUbkJ0YVZNOHZKVVdCLXkzV05MSjNFNHRvS2Q0NVQxeU5aWFo4TVV1UWhOYklua21kLVhmRW44UEtiX09Yd1Uwa2NGdV9qVTBjTHdyNy1nTEtCUm5z?oc=5",
+   "title": "Saham TINS Masuk Indeks JII dan Diborong Asing Rp45,09 Miliar",
+   "first_seen": "2026-12-01T05:57+07:00"
+  },
+  {
    "id": "449a0f010c0f",
    "date": "2026-11-28",
    "code": "BBCA",
@@ -508,6 +655,27 @@
    "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8773958/agung-sedayu-group-borong-3-penghargaan-gold-winner-di-sektor-properti",
    "title": "Agung Sedayu Group Borong 3 Penghargaan Gold Winner di Sektor Properti",
    "first_seen": "2026-11-30T16:42+07:00"
+  },
+  {
+   "id": "a5a69dfc2fc5",
+   "date": "2026-11-28",
+   "code": "GMFI",
+   "party": null,
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": 350000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "investasi",
+   "is_repo": false,
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX0ZTZTJJa2REdWVOT2c4bThzdEI1UnVNTmJsV0d0QkZPcjVGZGNDVlotMVVUNG1JRnByeEkyM2NrUEM2VmhnQ0phMlhBajVEdzJ2TXJ6emdvLU5hTktZdUZNVjUtM1dnSWZVUDRZWEJveTEwYzg2MGZzeE1SSFhFSnhSLVN3cG5DaU9CZk9nb0FXNHV1?oc=5",
+   "title": "Investasi Pribadi, Direktur GMFI Ini Beli 350 Ribu Lembar Saham",
+   "first_seen": "2026-10-22T08:34+07:00"
   },
   {
    "id": "c699083045b6",
@@ -1081,7 +1249,7 @@
    "date": "2026-11-26",
    "code": "AKPI",
    "party": null,
-   "role": "individu5",
+   "role": "sekuritas_mi",
    "action": "jual",
    "shares": null,
    "price": null,
@@ -1092,8 +1260,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Pasardana",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3JZdDVnMDU2WmN1UzlxZlM1ZTZJeThoYW1jdHJ4eTFaM0pQNXk5UkdadW5aRnBmTGVhdmdUZ3gyRmdIMGlaaWdxTDIxVm81M2lKOWE1Zl93T1FEczc0Zjl2VmdmczJndnprRnFlaEpkWkNSa3Z6TGlhLVhza0NwaTFIblJub1g1eVRIVm5fRzVlV00weWpMa3IwUHpqdE0?oc=5",
+   "source": "YB Sekuritas",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnNxWU1PTHpqWmV2a05FeERGTFh4UEZnaHV4WkFPSzVNY2E2MzdKaDktLVJJZWQ5TTFNWE5ueDlGeHdZc2xfZUp2SnJGNERSbllzMHpJR0ttNThXSHAwSlV6SlVhUC1ObFU5a3lBdVY4SzQ2QlRIZTk2TG5aanY2aFBWN3FQNkRJbEZkWFRUUXRQLUg1dkJCQUd3?oc=5",
    "title": "Henry Liem Kembali Jual Saham AKPI, Kepemilikan Terus Menyusut",
    "first_seen": "2026-11-26T16:20+07:00"
   },
@@ -1260,8 +1428,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Lotus Andalan Sekuritas",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHFjMDBjUXhNQ2ptcmtNYmIxWUFNb2ZtamhMRmh6anhrZkRFa1Q0Yk4yY1FZcWZVOXRaOXpyZHk0Z1dTRkZfcHhfUFhtTHhoWnBiZDU5aWZZMUV0eGtibVRxNkZXaG1KMjZsSDRqeWN3UUJKbng0T1Axc3M1ajBlbjduUW1DeDgxYnZ4ZjdsOA?oc=5",
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNERKbGdpeHRCSWdsVDhuV1Qwd2NibzFWdDVHd09lbUQ5aWhiN2xOc3lpbGt3cFdkTmJZQlROXzlPWDQyTUFmNlJBMEo4bkZ1djN5TFVoQVpOdjdTNzFZZEQxQWZiNHJSLUN1Zk5GcjBLX1gxUVVnMkZ5eTRVR3p2Sw?oc=5",
    "title": "Direksi Borong 5 Juta Saham BULL di Harga Rp234",
    "first_seen": "2026-11-25T16:44+07:00"
   },
@@ -1387,7 +1555,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXF4LXhLemtDaDBxX2d3Q01PZHdQMDhuYkFfSGxJcHZrYzliWWFDbGtlR1VnakRGanJOcVREcERhUDAwLU5weWxDVUw3dlYxbE00QzR0bEtMRlVGZUJveXY4TkFSdFROR0h2aGtrMnU5OFZaNkI2RTk2MW1ic2lVRDBvRzlEb3ZoY2dZcVFjRnliVllJZW83OA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbGNzMlg1Wm1QWGkzNFF5OU9FRXRpdkw3OFREM1g1T0c2RHQ5X1NaS21rN2RLN18tZ21KUmw5T2tUMkJLNHZRUmV1MEtBMEdYUlRUQW1renhqRnBFajUwbmJKWHpmREZtTy1uT2p4U3JJVUN3aEtib3FlMWdjTUswYkJRRHBmdkNxTmxIVFZ1WkU0NDA?oc=5",
    "title": "Entitas Ini Borong Saham DGIK 2 Hari Beruntun, Gelontor Rp1,02M!",
    "first_seen": "2026-11-25T16:44+07:00"
   },
@@ -1564,7 +1732,7 @@
    "date": "2026-11-25",
    "code": "NAYZ",
    "party": null,
-   "role": "individu5",
+   "role": "sekuritas_mi",
    "action": "jual",
    "shares": 194150000,
    "price": null,
@@ -1575,8 +1743,8 @@
    "after_shares": null,
    "purpose": "divestasi",
    "is_repo": false,
-   "source": "Pasardana",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONGRVd3pRZDJBaWg5S3ZYRVJpdW1qbUxfbGdQZnNBZXN3M1NsWHh4Q3hJSGJxN245ZWxUNV9YMWtiQW5CWjNmYkFDVkc1SWxjVUVuUjdBYkdfVHVaa2xYQ0xaTHpvSkx4WnhONkNPLUpIUGVFQ2hnSl9jcmVZd2lJU0xSVVBWOFBxTVh1OU5OeE1sSjRUQmE3TTNoQWFFc2hJMDlKdVQ4d0kxRFEycUdleWJlbl9WUXQ5bGwtR1JYZVVIWHZwcVNHdTFYMnZpVUZXWkJLbQ?oc=5",
+   "source": "YB Sekuritas",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUHJ2RzJkeUdxa2dEcjVibzJqdnh4Z0pnZWFvT0lfeXl6TE12QkU0TFF0WDBRTngyeHAwVUlZYTFBZzVVLWJxdGxuMjlCdmZoNktqTElGdVJMSGl5SjdyNXF2MGxfVFVXeDNwcEd1QlA5b3VzazVraWpVekZyYTVnaE5fRUczNlowaGlxR0xKTHJjVlcwMzFBTjNfZUZTcnJla1dJSmFqSC05YlhUU0JnUlcyUEh0MVFnMG5CSjJYV25UVkVHdGpzQzRNckIzeTA?oc=5",
    "title": "Aksi Divestasi Jumbo! Wise Team International Lepas 194,15 Juta Saham NAYZ, Kepemilikan Susut Jadi 3,78%",
    "first_seen": "2026-11-25T16:44+07:00"
   },
@@ -4603,27 +4771,6 @@
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTmdERTAxTTFXY2tmVmF4WXZwYm5ENE9uN1BtbEEwVFFkRWppSXJYc0paVVJPOEdndl9fSlRqWWZ2VzF6dkUwaEZuTTNGNlJvVTVsdVNvbG9zSW9YTG1NYmV0Rm1pa0JyTkppTGFHSlk3Q3NZWXZiMDBXMmQ3a2U5WHY4bkhGR2Y5eXFJSmpicVJ4WUVubWZhaS1ZdzBkUWpOWVVFNVB5Z1dlQ2Y5Um9xNnZPLUR5UVlXX0luRDZpMnRySEw4d1VsbThfY2Rjek84NGF0eXlZQmJlakd30gHiAUFVX3lxTE1KQ0dDeUFKNWlnZDJlOXE4aU8zZ1lsQUJtVlYxOEpYQlp2aU1tWWxJNWxTLXEtUmx0TE0tY0tWZWdDXzlRQTRRUGJLcnRILUxzNVZsNlFaN190RE10UUVDd2tqZzNVMGFtR3Q5TzEzZmlxT09fU0tIWktWeTE2Y21OS2pEZTVzc25Zb2VwSmN6MnZNMGtqajl3Zk1uUUNoYnp0SERKbXA5MlB4Q1NFaV91dGlMZXVQTEN2REk1T05SUzUtZHN4RTBrcjBrc2ozWXFRSU1rLUxyM1Q4R3VtWE1YRUE?oc=5",
    "title": "Setelah Jual Saham pada Juli, Ari Sudarsono Kembali Perbesar Kepemilikan BRRC pada November 2026",
    "first_seen": "2026-11-16T09:22+07:00"
-  },
-  {
-   "id": "a5a69dfc2fc5",
-   "date": "2026-11-15",
-   "code": "GMFI",
-   "party": null,
-   "role": "direksi_komisaris",
-   "action": "beli",
-   "shares": 350000,
-   "price": null,
-   "value": null,
-   "before_pct": null,
-   "after_pct": null,
-   "before_shares": null,
-   "after_shares": null,
-   "purpose": "investasi",
-   "is_repo": false,
-   "source": "Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX0ZTZTJJa2REdWVOT2c4bThzdEI1UnVNTmJsV0d0QkZPcjVGZGNDVlotMVVUNG1JRnByeEkyM2NrUEM2VmhnQ0phMlhBajVEdzJ2TXJ6emdvLU5hTktZdUZNVjUtM1dnSWZVUDRZWEJveTEwYzg2MGZzeE1SSFhFSnhSLVN3cG5DaU9CZk9nb0FXNHV1?oc=5",
-   "title": "Investasi Pribadi, Direktur GMFI Ini Beli 350 Ribu Lembar Saham",
-   "first_seen": "2026-10-22T08:34+07:00"
   },
   {
    "id": "d8ac100e5592",
@@ -16786,6 +16933,31 @@
   }
  ],
  "net_by_code": {
+  "NSSS": {
+   "net_shares": 89100000,
+   "net_value": 0.0,
+   "count": 4
+  },
+  "GULA": {
+   "net_shares": -5380000,
+   "net_value": 0.0,
+   "count": 1
+  },
+  "DEWA": {
+   "net_shares": 3137760000,
+   "net_value": 0.0,
+   "count": 4
+  },
+  "BRMS": {
+   "net_shares": 1207975000,
+   "net_value": 0.0,
+   "count": 45
+  },
+  "UNVR": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 8
+  },
   "AKPI": {
    "net_shares": -3248600,
    "net_value": 0.0,
@@ -16816,16 +16988,6 @@
    "net_value": 0.0,
    "count": 38
   },
-  "DEWA": {
-   "net_shares": 2663880000,
-   "net_value": 0.0,
-   "count": 3
-  },
-  "UNVR": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 7
-  },
   "FOLK": {
    "net_shares": -70630000,
    "net_value": -883200000.0,
@@ -16846,6 +17008,11 @@
    "net_value": 5940000000.0,
    "count": 25
   },
+  "TINS": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 3
+  },
   "VIVA": {
    "net_shares": -3060000,
    "net_value": 0.0,
@@ -16855,6 +17022,11 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 1
+  },
+  "GMFI": {
+   "net_shares": 850000,
+   "net_value": 19500000.0,
+   "count": 2
   },
   "BYAN": {
    "net_shares": -466170000,
@@ -17026,16 +17198,6 @@
    "net_value": 0.0,
    "count": 4
   },
-  "GMFI": {
-   "net_shares": 850000,
-   "net_value": 19500000.0,
-   "count": 2
-  },
-  "BRMS": {
-   "net_shares": 1207975000,
-   "net_value": 0.0,
-   "count": 44
-  },
   "BUMI": {
    "net_shares": 0,
    "net_value": 0.0,
@@ -17110,11 +17272,6 @@
    "net_shares": 4270000,
    "net_value": 0.0,
    "count": 4
-  },
-  "NSSS": {
-   "net_shares": 89100000,
-   "net_value": 0.0,
-   "count": 3
   },
   "DYAN": {
    "net_shares": 0,
@@ -17552,11 +17709,6 @@
    "count": 4
   },
   "SQMI": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 2
-  },
-  "TINS": {
    "net_shares": 0,
    "net_value": 0.0,
    "count": 2
