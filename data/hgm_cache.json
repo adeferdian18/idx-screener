@@ -667,20 +667,10 @@
 "diambil": "2026-11-25"
 },
 "GGRM": {
-"status": "sebagian",
-"skor": 2,
-"kuartal": "2026-06",
-"laba_yoy": 111.9405,
-"penjualan_yoy": -0.0112,
-"margin": 0.0683,
-"margin_lalu": 0.0006,
-"akselerasi": false,
-"cek": {
-"laba": true,
-"penjualan": false,
-"margin": true
-},
-"diambil": "2026-10-30"
+"status": "data kurang",
+"skor": null,
+"kuartal": "2026-09",
+"diambil": "2026-11-30"
 },
 "ITMG": {
 "status": "kuat",
@@ -712,7 +702,7 @@
 "penjualan": false,
 "margin": true
 },
-"diambil": "2026-11-13"
+"diambil": "2026-11-30"
 },
 "SRTG": {
 "status": "data kurang",
@@ -890,7 +880,7 @@
 "penjualan": true,
 "margin": true
 },
-"diambil": "2026-11-23"
+"diambil": "2026-11-30"
 },
 "TMPO": {
 "status": "data kurang",
@@ -967,20 +957,10 @@
 "diambil": "2026-10-28"
 },
 "LPPF": {
-"status": "lemah",
-"skor": 0,
-"kuartal": "2026-06",
-"laba_yoy": null,
-"penjualan_yoy": -0.0452,
-"margin": -0.0222,
-"margin_lalu": -0.0205,
-"akselerasi": null,
-"cek": {
-"laba": false,
-"penjualan": false,
-"margin": false
-},
-"diambil": "2026-10-28"
+"status": "data kurang",
+"skor": null,
+"kuartal": "2026-09",
+"diambil": "2026-11-30"
 },
 "PBID": {
 "status": "data kurang",
@@ -1007,7 +987,7 @@
 "ASPI": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-11-23"
+"diambil": "2026-11-30"
 },
 "WINS": {
 "status": "data kurang",
@@ -1034,7 +1014,7 @@
 "AIMS": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-11-23"
+"diambil": "2026-11-30"
 },
 "FLMC": {
 "status": "data kurang",
@@ -1055,7 +1035,7 @@
 "ASPR": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-11-23"
+"diambil": "2026-11-30"
 },
 "DGIK": {
 "status": "data kurang",
