@@ -1,10 +1,283 @@
 {
- "updated": "2026-12-01T05:59+07:00",
+ "updated": "2026-12-02T00:14+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 65
+  "news": 66
  },
  "transactions": [
+  {
+   "id": "ffbfb46b3e42",
+   "date": "2026-12-01",
+   "code": "OASA",
+   "party": null,
+   "role": "pengendali",
+   "action": "jual",
+   "shares": 11420000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 29.85,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "SWA.co.id",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0NNS1NUVUdSakVORG5OeTdmaEl6aXJYN1BLa01yMmhRU193V3V1cDlWMkZiZU5RZ2V1UFYyaDZ0NWJ6SDhIMmhQNlJrUHRrRHpWc2RDcU9KcnFlVXpyN0pzSWxFQ09VRzZCY1VQcUUzelhyQUduRUpHQ1V1bVBtWUw0d0lsU1JQM01kbUFFTEFWVURsNU5lTk93?oc=5",
+   "title": "Pengendali OASA Jual 11,42 Juta Saham, Kepemilikan Turun Jadi 29,85%",
+   "first_seen": "2026-12-02T00:14+07:00"
+  },
+  {
+   "id": "0d4e7482e4f0",
+   "date": "2026-12-01",
+   "code": "GULA",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": 9800000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 2.81,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeFF2aW1oVUdJWFk3aDV6akhzRUdxQXNVR1FKNTlVOWUtMDR2bE5tOW9renZJWjB2QTV1dTNoOGtRZUFOZ2c2bGJ0eUpfQ1g4TEUwQTdLTlg3NVRBbGl1Z1lCYjRES25aSUtWVjA4OEM0QkdLSkNWQ2VHUlM0ejJsUEZDbElrbXA5eWJMZFA5VGs?oc=5",
+   "title": "Andreas Utomo Jual 9,8 Juta Saham GULA, Kepemilikan Turun Jadi 2,81%",
+   "first_seen": "2026-12-02T00:14+07:00"
+  },
+  {
+   "id": "409981cc2155",
+   "date": "2026-12-01",
+   "code": "DEWA",
+   "party": null,
+   "role": "sekuritas_mi",
+   "action": "jual",
+   "shares": 223880000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "repo",
+   "is_repo": true,
+   "source": "Stockwatch",
+   "link": "https://stockwatch.id/bca-sekuritas-lepas-22388-juta-saham-dewa-via-repo-kepemilikan-turun/",
+   "title": "BCA Sekuritas Lepas 223,88 Juta Saham DEWA via Repo, Kepemilikan Turun",
+   "first_seen": "2026-12-02T00:14+07:00"
+  },
+  {
+   "id": "de1253ae29b6",
+   "date": "2026-12-01",
+   "code": "GOLD",
+   "party": "PT Mulia Sukses Mandiri",
+   "role": "korporasi",
+   "action": "beli",
+   "shares": 65640000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 13.61,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Stockwatch",
+   "link": "https://stockwatch.id/mulia-sukses-mandiri-borong-6564-juta-saham-gold-kepemilikan-naik-jadi-1361/",
+   "title": "Mulia Sukses Mandiri Borong 65,64 Juta Saham GOLD, Kepemilikan Naik Jadi 13,61%",
+   "first_seen": "2026-12-02T00:14+07:00"
+  },
+  {
+   "id": "de82a7d96d3b",
+   "date": "2026-12-01",
+   "code": "CUAN",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU3dGU1IxNS1zWE9LYXRTUHNhUmw4YWJLcnNlTk9xY19zM1RILXpVaVZoVzBWTFlkSGVVRlViV0lzMkY3Y29iZnktOXZpcVA1dUNOcEUwWFdnLUxUVENXNFByeUhrREtxYlJnTEZ5T245VjVJbWtGZnBQUVlETnVtT0xmWE1HekdqVlNsSWplUHkxaEJVSUJmM0U4SFd1LV9HamlFdzBUUFM4aE9rYUE?oc=5",
+   "title": "Pasar Bergejolak, CUAN Gelontorkan Rp500 Miliar untuk Borong Saham Sendiri",
+   "first_seen": "2026-12-02T00:14+07:00"
+  },
+  {
+   "id": "58911bd410be",
+   "date": "2026-12-01",
+   "code": "SRTG",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 4900000000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDBULXZGajZoVjlEWFp2Q0lRWVZueVYyMlVKeS1NTXkxMFoxU3hoMHJpemdGSE9jUnNlTjlTNWdtU0I1a05qRkVneXdoYkF6RmJzVTFjOVJQOVE4czkzWHVDNXQzMUlyRmZodUp0QXFmN0hweF85WkdmRWdaRHg1TDRFdUhVd0lxNF92YkZodkZkaDdpclA4anlaZFhBT3p4dVRTVlNSSzBkV3ZiYmZhdUV4X1FWbXNLZnNBNFhR?oc=5",
+   "title": "Edwin Soeryadjaya Kian Agresif Borong Saham SRTG, Kepemilikan Tembus 4,9 Miliar Lembar",
+   "first_seen": "2026-12-02T00:14+07:00"
+  },
+  {
+   "id": "fd3fa7867412",
+   "date": "2026-12-01",
+   "code": "GOLD",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 65640000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 13.61,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcmN4SWs3OVhUS1lWbGNkdVBDSmN2aFlCc25QS01ZWnJpa184Ql9NUUsxTjBrdEJRR1lqLTBwOWliVmJFOVdVR0x0QjcxS2hPaEExZ1hiWjd1Q2ZTWmRMTTAtcXJoalVqbHZrRjJHdGQydGdvdVE4Ty1kTlh5YWQzdWVmb20ybkVPNzBnUGlKdGFmTlRXWEJ1TEtJcGlOTjhJb0FMZDlCZEZLMW92WmVMdlA1Um0tTzg5?oc=5",
+   "title": "Borong 65,64 Juta Saham GOLD, Mulia Sukses Mandiri Dongkrak Kepemilikan Jadi 13,61%",
+   "first_seen": "2026-12-02T00:14+07:00"
+  },
+  {
+   "id": "97ee1b12e8a3",
+   "date": "2026-12-01",
+   "code": "BCIC",
+   "party": null,
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNEVPWmdlSTF5S1M1S2h1WjVqZXU4b1V0X3A4aEZjNC1SVHA5bGtkbEZIdDNERXNnU0RBcWZwcVYycWcxdElqTmtoaVlZcWZrYlhpbWl5c3lzZkdRaThUcTdya3E3bHRRU0JxZk96SFp1TUo0dlJmTExEbmVsMk1HRHRSNEdnZ0I2dndIYzk5Y21FWjVHSWtYVlNFdkJYdGQ1NzctTnNR0gGfAUFVX3lxTE43YjhPMzJxOXVlTmg1VFg5Zl82SlY2VU56NElPV0tDbk9PbTdGaGVrd3ViVmV6WXozYTRhYXV0NV9kWjM3SDF3ZE5fWEU4cmZDRTFTR1V2aERrdDE3LVlIVGlKT0U2M09SSTJXQ0N6SG9wQ3pxOVNsc3FiblBFd04zbXV5bzRRZFNyaEVsMGhFVjJ3cFp4b3pvSTZ0NlFyUQ?oc=5",
+   "title": "Direksi Bank JTrust Indonesia (BCIC) Borong Saham Lagi, Segini Harganya",
+   "first_seen": "2026-12-02T00:14+07:00"
+  },
+  {
+   "id": "6d5209ecf4a7",
+   "date": "2026-12-01",
+   "code": "BCIC",
+   "party": null,
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "MediaKompeten",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94XzVUMDFEa2IwN0o5U2R3NjJkd1JmcEphOE5HTEZDcURsV2FuakdMVGNJTnRmVzZhZEdySFpfSG9TVkZyTVhmbkt6aEVONzFXUlBWQVZkVjRncnNyNEtqZ0xTcW4wcWotZEZtSm9xLU5mWE5PNGc?oc=5",
+   "title": "Tiga Direksi Bank JTrust Tambah Kepemilikan Saham BCIC",
+   "first_seen": "2026-12-02T00:14+07:00"
+  },
+  {
+   "id": "5592051df5bb",
+   "date": "2026-12-01",
+   "code": "BCIC",
+   "party": "Ini Beli Saham Jtrust",
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSWpBSm1OemFDSU52UDROV3pFeDgwaklrYk42eW1acHNOaldTRnRTeWtoem5OdVhfelhBZmREYnNra1JZUzJacEZyOHhWZXVZdi1qUU5FbHVpSWtPdHYyZlhwaUhIbS1Kd01Ya09LblQ5QjkzbktjWFkwT2hLenhzN0JBajVHTEtjY2Y3NEF1YXlFai1OQ2lwR1lhVQ?oc=5",
+   "title": "Kepemilikan Langsung, Direktur Ini Beli Saham Jtrust Bank (BCIC) Rp111",
+   "first_seen": "2026-12-02T00:14+07:00"
+  },
+  {
+   "id": "9158367c9fdc",
+   "date": "2026-12-01",
+   "code": "ASBI",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "investor.id",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeTZVSmtiTDdYTE5XWElHMG9IUXVnM0xleHduTDlWNjhOckxLVjN2bVRyVkxSTWk0Zm9JeFNTR3cxdFVFb2dYbWxYZWVxdnN1dEl4UVgxQmxJUlNFZzl5UG9zMjJabGlvdlVaM2FzQTBpck5vVnlGYUtGT015cDdDUzRxenA0OTRfSWNSM2dR?oc=5",
+   "title": "Perkuat Likuiditas, Asuransi Bintang Divestasi Aset",
+   "first_seen": "2026-12-02T00:14+07:00"
+  },
+  {
+   "id": "77e62b26f038",
+   "date": "2026-12-01",
+   "code": "UNVR",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "InvestorTrust",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeTZiOUlVNE5IS05lNko5eW1SdDdKWXBaalBxRjlUVU8zMGw1OWNFQ25tX2xabE13QzdXYmRZcmVNWjFQTHl0U3pDbkt1T21qN05vaXRrVTBWbXZNRkxVM2RvNlBEbW9XdGVfNzBPNFhGUzRFVmxfOTB0MXRqM1JXamRadTRWVGR1SDlfWi13NUdlU1VOcGZYYVI5VlV2cVJaeTRCU1hvR3NuUDBMZWpoTXg1X1hpdlRJVlVN?oc=5",
+   "title": "Unilever (UNVR) Bisa Raup Laba Divestasi Rp 14,24 Triliun, Dividen Spesial Rp 375",
+   "first_seen": "2026-12-02T00:14+07:00"
+  },
+  {
+   "id": "9aba58b25793",
+   "date": "2026-12-01",
+   "code": "ASBI",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNem9HZ2tPOXkzM2U0TlFHSW1MaUY4NWZHdmVHNEhIcTA2dXhDRG15dkJWR24xMUhkVlVON1c1UmppV2V0U0dxZWg4MS1BcjR2VTllT2tjVU5sYnMtQ1Q2c2kzWnJ1OUlfX3NLeWpSOVJ6NHktOUE4bFJTM0JkaXdQRmZMMnFfSGRJV3FZak96LXRDLWxJTmYwNtIBkgFBVV95cUxQX0VHYnVQRzdrZmdwLTFWbE82MVlRbE5RWDdLZ21aQm5ESGtoN1JYNmZtazJ2Vmd6b3ZfeHNyWlFMRDZmcDZST3NraExxRjZ3STlBRzEtSExJUHpzX0UzazU3U21CV1h1TGhwX3pQZm8yQ0x2bGwxRXRSWlh6WTlvUmJYRDc1Y0txendpMjFtQmVSQQ?oc=5",
+   "title": "Perkuat Likuiditas, Asuransi Bintang Lepas Saham Anak Usaha",
+   "first_seen": "2026-12-02T00:14+07:00"
+  },
   {
    "id": "cc645d0f6e4e",
    "date": "2026-11-30",
@@ -12,17 +285,17 @@
    "party": null,
    "role": "sekuritas_mi",
    "action": "jual",
-   "shares": 9772399000,
+   "shares": null,
    "price": null,
    "value": null,
    "before_pct": null,
    "after_pct": null,
-   "before_shares": 9772399000,
-   "after_shares": 9692347800,
+   "before_shares": null,
+   "after_shares": null,
    "purpose": "repo",
    "is_repo": true,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/samuel-sekuritas-kurangi-kepemilikan-saham-bksl-lewat-repo-kini-pegang-578/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVGEzcVA2MUZZUTBKbnY3T1Q5b1RLdWIwRWxBZWl2aGlacXZ2Uy1fZnF6bkE2dWpVakdUcmM2Q3hTMHp5bGgyMlZNeUw1STlHNE11SzMxcjQ1UFVrNUtTTGpSM0tkdmNFMi00dDhTR21NalNKdGVxSzFjc0JzMWhaT2Y4ZlVHU1JkbDhYLXVYaVlPeEZZMnFPM2E0c0Z4QQ?oc=5",
    "title": "Samuel Sekuritas Kurangi Kepemilikan Saham BKSL Lewat Repo, Kini Pegang 5,78%",
    "first_seen": "2026-12-01T05:57+07:00"
   },
@@ -657,6 +930,27 @@
    "first_seen": "2026-11-30T16:42+07:00"
   },
   {
+   "id": "391b10f4a0e3",
+   "date": "2026-11-28",
+   "code": "MGLV",
+   "party": null,
+   "role": "pengendali",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT3NDUEtrdGE5ZmVHYVRIRmJlT1VfXzVlaE5vZ2R5Q1otV19obWJuLUJ2TTBCLWZ5aWFSOFlhSXpiYkFLVGZ0MzBTWkJ1eWpqTmQ2eDAyeVdGeUJDQXo2U0x6Q1B6OXhBbVpGbmhGWm1iRUEwZGRxSDkwSS1SdzBtV2VPMHFrN2xza3c3SWxlanNuYXVwWW9nZg?oc=5",
+   "title": "Saham MGLV Melonjak 353 Persen, Pengendali Sempat Divestasi Segini",
+   "first_seen": "2026-10-29T09:45+07:00"
+  },
+  {
    "id": "a5a69dfc2fc5",
    "date": "2026-11-28",
    "code": "GMFI",
@@ -777,8 +1071,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Pasardana",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2VZanRCZllJR2JHdkZDcnRxUXo0eWV3Z0JRYWdobThLUmlSWkswY0l5cVhBY20xQ0ZLazM0UU9zRFhyXzJBNmFhdGhwblF0dU9hcDdteGI4dk5IUjNCWGMzWW1vRlExWlR0TS0welJKdjNMRE9Gdkg5bktoOFZOTzJQS3kzdnZwM0U0R25GOUlURklVTEFKamJiVXYzY3FRcUVlU05ZSVkzd3VvVGc?oc=5",
+   "source": "YB Sekuritas",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc2Z2TXVMLWxqTXFmbnBBQnhMQmdUcGJ6bUtQWmVUaEFWSnRldkZTSkF0Nl9rRUtwaFdLVjhRRlhKT25xcGxoTG5sWFVCSmxYT1JKQW5qLVlKbWQ2SjJiV01KVm1jMy1WaWhUcDRJcWU2SENCbUZrQlRXU1FEbkxIUTJ6amUzQU41QlVzNG5xMGQ2ODJrQUxGN0kzRF9qWjVLS1NHeUljTmk?oc=5",
    "title": "Direktur CYBR Doni Mora Lepas 100 Ribu Saham, Kepemilikan Turun Jadi 0,03%",
    "first_seen": "2026-11-28T02:12+07:00"
   },
@@ -1429,7 +1723,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNERKbGdpeHRCSWdsVDhuV1Qwd2NibzFWdDVHd09lbUQ5aWhiN2xOc3lpbGt3cFdkTmJZQlROXzlPWDQyTUFmNlJBMEo4bkZ1djN5TFVoQVpOdjdTNzFZZEQxQWZiNHJSLUN1Zk5GcjBLX1gxUVVnMkZ5eTRVR3p2Sw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMVBHTDdZN0J1QmtSR3B0T0tpeGYtY0FFVExzMm4tXzN1NEpOb3RjQXA4ZzRfSlU0UHJDQkFOSHZCQlNxVXBJZzAwSnBWaEJ0dl94cWc3SERiZURIZjhoN21ZU2tXRU5IRFdBRlE4c1otNVRIR0d6bXQ4cS1qaFhwSmNrVGM3Zw?oc=5",
    "title": "Direksi Borong 5 Juta Saham BULL di Harga Rp234",
    "first_seen": "2026-11-25T16:44+07:00"
   },
@@ -11892,27 +12186,6 @@
    "first_seen": "2026-10-27T08:40+07:00"
   },
   {
-   "id": "391b10f4a0e3",
-   "date": "2026-10-26",
-   "code": "MGLV",
-   "party": null,
-   "role": "pengendali",
-   "action": "jual",
-   "shares": null,
-   "price": null,
-   "value": null,
-   "before_pct": null,
-   "after_pct": null,
-   "before_shares": null,
-   "after_shares": null,
-   "purpose": "divestasi",
-   "is_repo": false,
-   "source": "Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT3NDUEtrdGE5ZmVHYVRIRmJlT1VfXzVlaE5vZ2R5Q1otV19obWJuLUJ2TTBCLWZ5aWFSOFlhSXpiYkFLVGZ0MzBTWkJ1eWpqTmQ2eDAyeVdGeUJDQXo2U0x6Q1B6OXhBbVpGbmhGWm1iRUEwZGRxSDkwSS1SdzBtV2VPMHFrN2xza3c3SWxlanNuYXVwWW9nZg?oc=5",
-   "title": "Saham MGLV Melonjak 353 Persen, Pengendali Sempat Divestasi Segini",
-   "first_seen": "2026-10-29T09:45+07:00"
-  },
-  {
    "id": "899ccd63e5f3",
    "date": "2026-10-26",
    "code": "MMIX",
@@ -16933,15 +17206,50 @@
   }
  ],
  "net_by_code": {
+  "OASA": {
+   "net_shares": -34270000,
+   "net_value": 0.0,
+   "count": 2
+  },
+  "GULA": {
+   "net_shares": -15180000,
+   "net_value": 0.0,
+   "count": 2
+  },
+  "GOLD": {
+   "net_shares": 131280000,
+   "net_value": 0.0,
+   "count": 2
+  },
+  "CUAN": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 1
+  },
+  "SRTG": {
+   "net_shares": 9813991900,
+   "net_value": 0.0,
+   "count": 20
+  },
+  "BCIC": {
+   "net_shares": 4300,
+   "net_value": 473000.0,
+   "count": 5
+  },
+  "ASBI": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 2
+  },
+  "UNVR": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 9
+  },
   "NSSS": {
    "net_shares": 89100000,
    "net_value": 0.0,
    "count": 4
-  },
-  "GULA": {
-   "net_shares": -5380000,
-   "net_value": 0.0,
-   "count": 1
   },
   "DEWA": {
    "net_shares": 3137760000,
@@ -16952,11 +17260,6 @@
    "net_shares": 1207975000,
    "net_value": 0.0,
    "count": 45
-  },
-  "UNVR": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 8
   },
   "AKPI": {
    "net_shares": -3248600,
@@ -17023,6 +17326,11 @@
    "net_value": 0.0,
    "count": 1
   },
+  "MGLV": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 1
+  },
   "GMFI": {
    "net_shares": 850000,
    "net_value": 19500000.0,
@@ -17032,11 +17340,6 @@
    "net_shares": -466170000,
    "net_value": 0.0,
    "count": 44
-  },
-  "SRTG": {
-   "net_shares": 4913991900,
-   "net_value": 0.0,
-   "count": 19
   },
   "CYBR": {
    "net_shares": -35096400,
@@ -17658,11 +17961,6 @@
    "net_value": 0.0,
    "count": 5
   },
-  "OASA": {
-   "net_shares": -22850000,
-   "net_value": 0.0,
-   "count": 1
-  },
   "APLN": {
    "net_shares": 0,
    "net_value": 0.0,
@@ -17672,11 +17970,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 1
-  },
-  "BCIC": {
-   "net_shares": 4300,
-   "net_value": 473000.0,
-   "count": 2
   },
   "RANS": {
    "net_shares": 0,
@@ -17732,11 +18025,6 @@
    "net_shares": 1510000,
    "net_value": 0.0,
    "count": 2
-  },
-  "MGLV": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 1
   },
   "SOHO": {
    "net_shares": 0,
