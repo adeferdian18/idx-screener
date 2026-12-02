@@ -1,16 +1,205 @@
 {
- "updated": "2026-12-02T14:22+07:00",
+ "updated": "2026-12-03T05:36+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 67
+  "news": 68
  },
  "transactions": [
+  {
+   "id": "0e3ff9d841f6",
+   "date": "2026-12-03",
+   "code": "UNVR",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 19.78,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "infotoday.id",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0xkN1dZRDlueUgtU2I3MW5uLXYzXzh2SE5ra1VnN0UwOUR6cXlPdk5VUWFaUW55RlZCNUlDSzZzc21lOFBSbE5EVWFJQmFwSnR0MVMzcUtyMHdPUmg0RWw5ekk5S19MQzRxMGZIT3VDOThGaXI5NWY1N25YUWR1Sm9GX3ZTSEVyRXE1eFFuay05M2ZK?oc=5",
+   "title": "Saham UNVR Naik 19,78% Sebulan, Divestasi Rp20,5 Triliun Jadi Sorotan",
+   "first_seen": "2026-12-03T05:36+07:00"
+  },
+  {
+   "id": "7b8b6c04a533",
+   "date": "2026-12-02",
+   "code": "BBRI",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Ajaib",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3JGdzFjSnFuekstN2pCdEVIcXV3U3VWY09yYmxaVkM2OElIVmtkWmd2Nk0ySlJyU1JRTS1ESzljQnpaQlZoaXBQaXB4R3pKNHd5RzVCYjJ1anRSdmV0X19pVHRBd04wU3pXcFlxVk1BRi1MTzJCSDkwVjRSV1M4UExkdVFxU0w3bEFYNTJtYkc2RzJaSlNWN2lmTlBhbldrT05CX05n?oc=5",
+   "title": "Asing Berbalik Borong Saham BBRI Rp206,21 Miliar di Awal Desember 2026",
+   "first_seen": "2026-12-03T05:36+07:00"
+  },
+  {
+   "id": "8797f21c36a4",
+   "date": "2026-12-02",
+   "code": "GULA",
+   "party": "Irsyad Hanif Pertebal Kepemilikan",
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": 9800000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 11.18,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQUJKNmtuM3VWMGg3OUJ6QmtCYXBvNmh0YUtLaDF3U21wMmRKVVd5Z0RZTGpJVlZ0ZWFJdTYyYWplQVl6ZktoZEFpamlYVlZkbWpGbFlrczg2c0o2V2RLS3p1WVJ3VmoxNUVKemtWUlIyUHJTdXJFcXBwSXdLYk9pclFGUWN5eHJUQUx2dzFFSC1MUEpEb0V4Wmt5eVROdWtCdk9hdFF2d2lraFl4RUpNY0QySlg1TXZR?oc=5",
+   "title": "Borong 9,8 Juta Saham GULA, Komisaris Irsyad Hanif Pertebal Kepemilikan Jadi 11,18%",
+   "first_seen": "2026-12-03T05:36+07:00"
+  },
+  {
+   "id": "358f3768b69c",
+   "date": "2026-12-02",
+   "code": "AADI",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 65400000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 18.6,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHE5YjhvRXg3MUNUYldSZjlXZVR6NWFJNFJXRjBlSTVGNHY0MzVPNzBEY0pIMklaYm9OSDkwN2ZNVHFyYlNZLU1aVmhXV19mcEZaaEpQdkNqZVpuSnlkNGZMTGFKaVZGUDl6WnR1bXBqS0FaWFFOdmFzLVd6VlJlTWhuNGllQ3llck5TSi1QZ0pjQ1JvSFR5MWdQTy1LU2lWSDNSVXZRNEQ4Ul81dlZUZGlB?oc=5",
+   "title": "Saratoga Investama borong 65,4 juta saham AADI, kepemilikan jadi 18,6%",
+   "first_seen": "2026-12-03T05:36+07:00"
+  },
+  {
+   "id": "1619719a988d",
+   "date": "2026-12-02",
+   "code": "MYOH",
+   "party": null,
+   "role": "pengendali",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZXRaOUcyazJ6cmlWQjI3MmNqTFQ1aHZxZFBMaTlWNnhmeTNuYlNreTZZQjRKVGJySFNVSEhGMWhlZ2NUb2ZQRk9YU0RuQlhOT1VNRl9LekJoZ0FERllQYUdlWW9TUFdRSzVLeVR2TG11U0x5SElWM3RpU1FELTBGNkNFeno1ZWhacHNHTl82VTNsczdTVFFfUDhteDh5dlRJT25NazlHWEQxSlIzeWU3WUNn?oc=5",
+   "title": "Borong 98 juta MYOH, pengendali pegang hampir 60% di Samindo Resources",
+   "first_seen": "2026-12-03T05:36+07:00"
+  },
+  {
+   "id": "44e2a56548ab",
+   "date": "2026-12-02",
+   "code": "AADI",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "InvestorTrust",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcVBIYmoxb2s3SHQyamp0UzhpSjRWMVRwbldZRDNKSGZWQmpmX3NOanJ1LURzNkR3d251dkNJd2R1ZmZ0LUk3dUw0VTJ6OHd3RFRLdkpLM2dZVWcwZG5MZVFvUXViLVFhLVhxQXA4VlhLTlY2MF91aUFEeG1nblBPVEZqck9oN1N2SEhKZnFhSWludGpueFdYQ3A5V2pRV1RwTml2ZkZIVzh4Y0xHakFjU0hPcmk3Zkd0OG5kN19tdTUwS3BydHJCWDJR?oc=5",
+   "title": "Jelang Adaro Andalan (AADI) Bagikan Dividen Jumbo, Saratoga (SRTG) Tambah Saham Rp 663,40 Miliar",
+   "first_seen": "2026-12-03T05:36+07:00"
+  },
+  {
+   "id": "dea38c2ef695",
+   "date": "2026-12-02",
+   "code": "ASBI",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "Bisnis.com - Market",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPby0zeENURVVRSDNQT01HaFpnaWhNSEs5WGl1YlhwZ255dGQxV21CTmJuSWVncmxaVTV2eFFBRXVBQ25ndkVLRVpNRTEzZ0l4X2FOODFhMG4zUlRfNGhPdUVTSVhyM2JSaERmYm9JZVN0UjNoTFQwTGVNMU1MNG16UEhXUXo1bFh4T1RUNV9xTWNiZVJpVnR6ZXQ4eXZXdUF0TF9iUG52cEo5NlNCdjBiRjU4bkQ?oc=5",
+   "title": "Asuransi Bintang (ASBI) Divestasi Aset Anak Usaha Rp145,33 Miliar",
+   "first_seen": "2026-12-03T05:36+07:00"
+  },
+  {
+   "id": "083685f3fc51",
+   "date": "2026-12-02",
+   "code": "FORU",
+   "party": "PT PP Lepas Saham Perusahaan Air Bersih",
+   "role": "korporasi",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "FORTUNE Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaWtjVXBfRXZrVFdZTjVwR3FxTWE3a05sNnhHUnZEQWJmdkxNWlRrbEZHc1FPN0VYMkJVLUplRmNiSkhVdTNNa2E5YXlocnFrQ295dWVGSWEwSm5hNzVuaGpDcTZoSnhxamFHb1cwd0pleTluejVGU0pNZnctc2RQcm5rSzFfMlRsczVJSnhBc04yWjVwNmhBSDF3a0ZwTWt5ejFsUmNWeEVDTknSAbABQVVfeXFMTk5MWUkwblRGMmtvSE5telZVNFBSMUIya2NBTEI5ZHo4RWN6c0YwZnBIbGZMLWd0SWctWnRmVVlpNjNJVWZPRzVSZzZCdFJ3Y1puek5SR292d2pDUjI2TDU0cHdFTk00MmhXRy1aNmhSR2U5b3hnalRQYmo4X0xQRXFHUkpNdUFJVHBDcU9FakxNUHZTaldoLXROWkFmYTZmTnlTVGVwanlVME5razJPemQ?oc=5",
+   "title": "PT PP Lepas Saham Perusahaan Air Bersih Batam kepada MOYA",
+   "first_seen": "2026-12-03T05:36+07:00"
+  },
+  {
+   "id": "dd9030d6bb79",
+   "date": "2026-12-02",
+   "code": "PTPP",
+   "party": "PT PP",
+   "role": "korporasi",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "Antara Bursa",
+   "link": "https://www.antaranews.com/berita/5894159/ptpp-perkuat-bisnis-inti-lewat-divestasi-saham-rp635-miliar",
+   "title": "PTPP perkuat bisnis inti lewat divestasi saham Rp63,5 miliar",
+   "first_seen": "2026-12-03T05:36+07:00"
+  },
   {
    "id": "fe376441973e",
    "date": "2026-12-02",
    "code": "ATLA",
    "party": null,
-   "role": "direksi_komisaris",
+   "role": "individu5",
    "action": "jual",
    "shares": 10000000,
    "price": 19.0,
@@ -21,8 +210,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/rudi-sutantra-jual-10-juta-saham-atla-di-harga-rp19-kepemilikan-turun/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdVo0bmtPcF9RQVMtbUNCSHZ2WUtoa2VZZUQxSTdQT0RvUmdPbEt1LTROVWVHdUlTV0h2SjI5d2dfdUhnZng5anU4cDRuRUVkZDFJNDE1dnRpeEUzdUdPVVRYOXVIRlNVLUliS0cxdkVad2xUdmdEbGxRYVlyNklJZ2ZQUTNSa1E5bWhSWjVub0RwR09pd3BN?oc=5",
    "title": "Rudi Sutantra Jual 10 Juta Saham ATLA di Harga Rp19, Kepemilikan Turun",
    "first_seen": "2026-12-02T14:22+07:00"
   },
@@ -231,8 +420,8 @@
    "after_shares": null,
    "purpose": "divestasi",
    "is_repo": false,
-   "source": "KONTAN",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTFhb3R6Z2JyeGFoT29lYWRlNkVFdWVTLUVXMFFENkhTeTA3bm5ITFY1Y1RDcnppSzdqMTRNMzlBQjh4d011YnppQllYTVROMTZzTks3UFk1ekhLeHBpZHRmRnhIRS01NFlPOWc0d1JwWUxHcW1CRUpDS2tzejBlRjhKQ3o3WnpJcmJHMFZrTndHQm9DWW1uSkFHQk1DQ2NGMkNMcG11emkwYzN0QzZzOUhHUjRGLXc?oc=5",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tcEVuc0N4R0tXT0JvbVpVZlBJV2hzTGhiR2hraU41cW1UY1Q0dkVlcUhYbXFhUk56cHJ3WlZpTVQ2bnpZSG5oN2ZHc3l0UEd0c2IyUU1YR21JZ05YTG1vUXNYMGx5QQ?oc=5",
    "title": "Divestasi Bisnis Makanan Rp 20,5 Triliun, Saham UNVR Kembali Dilirik Pemburu Dividen",
    "first_seen": "2026-12-02T14:22+07:00"
   },
@@ -1912,7 +2101,7 @@
    "purpose": "divestasi",
    "is_repo": false,
    "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtY0pDY0RTaG50WDQ2Q19hVmwxaUpTOEJBMnEtZ2l3OEJZNGRGOWpEdjYtSno5dWs2TGhRSHJlNVloMElGV1Z2OEhnY2lpZW1ya19IUTg4d21HaHBGMWlUc0JSRkM5MjdwSUQ1UEZ4UGw2X0JWTFozZmNMdGxBdnM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTG8yN0VHY0NDU0h1WWdzUjNIRk1wS3BNZGp0U2s2eG5tOWZ2bkw4LUFRU1FCWmk4MUNHOWFHLVZMdDFpclQtdjF0cm1DOGtGbUN6N0xoODh3TnpMS2ROMEw3LVowdEZGY3BXT0t2NWsySEM0SVQ5T0U4LUkta3QtRg?oc=5",
    "title": "Divestasi 2 Anak Usaha Tigaraksa Satria (TGKA) Tak Berdampak Besar ke Kinerja",
    "first_seen": "2026-11-26T16:20+07:00"
   },
@@ -17479,6 +17668,46 @@
   }
  ],
  "net_by_code": {
+  "UNVR": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 12
+  },
+  "BBRI": {
+   "net_shares": 5500000,
+   "net_value": 5940000000.0,
+   "count": 26
+  },
+  "GULA": {
+   "net_shares": -5380000,
+   "net_value": 0.0,
+   "count": 3
+  },
+  "AADI": {
+   "net_shares": 65400000,
+   "net_value": 0.0,
+   "count": 10
+  },
+  "MYOH": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 1
+  },
+  "ASBI": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 3
+  },
+  "FORU": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 2
+  },
+  "PTPP": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 1
+  },
   "ATLA": {
    "net_shares": -281500000,
    "net_value": -890000000.0,
@@ -17504,18 +17733,8 @@
    "net_value": 0.0,
    "count": 1
   },
-  "UNVR": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 11
-  },
   "OASA": {
    "net_shares": -34270000,
-   "net_value": 0.0,
-   "count": 2
-  },
-  "GULA": {
-   "net_shares": -15180000,
    "net_value": 0.0,
    "count": 2
   },
@@ -17538,11 +17757,6 @@
    "net_shares": 4300,
    "net_value": 473000.0,
    "count": 5
-  },
-  "ASBI": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 2
   },
   "NSSS": {
    "net_shares": 89100000,
@@ -17588,11 +17802,6 @@
    "net_shares": -70630000,
    "net_value": -883200000.0,
    "count": 7
-  },
-  "BBRI": {
-   "net_shares": 5500000,
-   "net_value": 5940000000.0,
-   "count": 25
   },
   "ARKO": {
    "net_shares": 14182700,
@@ -18019,11 +18228,6 @@
    "net_value": 0.0,
    "count": 1
   },
-  "FORU": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 1
-  },
   "BBKP": {
    "net_shares": 0,
    "net_value": 0.0,
@@ -18078,11 +18282,6 @@
    "net_shares": 52600000,
    "net_value": 132600000.0,
    "count": 2
-  },
-  "AADI": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 8
   },
   "ADRO": {
    "net_shares": 3520470000,
