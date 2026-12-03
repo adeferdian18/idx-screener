@@ -26,7 +26,7 @@
 "AGAR": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-11-26"
+"diambil": "2026-12-03"
 },
 "AKKU": {
 "status": "data kurang",
@@ -562,7 +562,7 @@
 "status": "data kurang",
 "skor": null,
 "kuartal": "2026-09",
-"diambil": "2026-11-26"
+"diambil": "2026-12-03"
 },
 "TOSK": {
 "status": "data kurang",
@@ -686,7 +686,7 @@
 "penjualan": true,
 "margin": true
 },
-"diambil": "2026-11-26"
+"diambil": "2026-12-03"
 },
 "KKGI": {
 "status": "sebagian",
@@ -1052,5 +1052,16 @@
 "status": "data kurang",
 "skor": null,
 "diambil": "2026-11-27"
+},
+"DGNS": {
+"status": "data kurang",
+"skor": null,
+"diambil": "2026-12-03"
+},
+"MLBI": {
+"status": "data kurang",
+"skor": null,
+"kuartal": "2026-09",
+"diambil": "2026-12-03"
 }
 }
