@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T20:41+07:00",
+ "updated": "2026-12-05T01:31+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 68
+  "news": 66
  },
  "transactions": [
   {
@@ -63,7 +63,7 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "pasardana.id",
+   "source": "Pasardana",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcjZuc3Z1MW40d2NPb3ZibG1IYlVMTXE3b0k1N05yZkRrTHRQRXIyUk5oY0JEVE85bENFTkwzVEZXSl9sRFhMMjdPd2F2OUxGTTBzSDQ2cU9jckJQRTE0bFFuSFhLVi00VnFXRDlVTjVyM1Rua3Jic2FEZFpJWjFkVGxhT0sycFg0bXRlWkd0U0lDTTNvUXFDQlBkeS0tX0RqcDBkRlZTMUtPMnBqME1HdlRoSXI0bTMybUVlWU1KN25GYkpFVTloUA?oc=5",
    "title": "Dirut Ancora Indonesia Resources Mulai Koleksi Saham OKAS, Borong 1 Juta Lembar dalam Dua Hari",
    "first_seen": "2026-12-04T20:41+07:00"
@@ -529,6 +529,27 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0xkN1dZRDlueUgtU2I3MW5uLXYzXzh2SE5ra1VnN0UwOUR6cXlPdk5VUWFaUW55RlZCNUlDSzZzc21lOFBSbE5EVWFJQmFwSnR0MVMzcUtyMHdPUmg0RWw5ekk5S19MQzRxMGZIT3VDOThGaXI5NWY1N25YUWR1Sm9GX3ZTSEVyRXE1eFFuay05M2ZK?oc=5",
    "title": "Saham UNVR Naik 19,78% Sebulan, Divestasi Rp20,5 Triliun Jadi Sorotan",
    "first_seen": "2026-12-03T05:36+07:00"
+  },
+  {
+   "id": "42ec36d0ccaa",
+   "date": "2026-12-02",
+   "code": "IDEA",
+   "party": null,
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": 87700,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "investasi",
+   "is_repo": false,
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbFgzQ0JROFlVTWppQ3JELTdFUURjMDdDNmtZdkJwMjN3ek5CVXR2WHR0eEpwcHBDVTgyUVJhODQ4WDZvWURseDh5Z0Y0S1BvQnhNYVpyenpYaDNtN3dhVUQzZm5PU0syT29WTEctZnRqWXFqRHZiRFN2cXRMQ01EempCc01Oc3paQndyaDk2NWxscGVTdEYw?oc=5",
+   "title": "Investasi Langsung, Direktur Ini Beli 87.700 Lembar Saham IDEA",
+   "first_seen": "2026-12-05T01:31+07:00"
   },
   {
    "id": "dc73e333cd9e",
@@ -18262,9 +18283,9 @@
    "count": 1
   },
   "IDEA": {
-   "net_shares": 87700,
+   "net_shares": 175400,
    "net_value": 0.0,
-   "count": 1
+   "count": 2
   },
   "OKAS": {
    "net_shares": 1000000,
