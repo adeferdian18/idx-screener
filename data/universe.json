@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T18:53+07:00",
+"updated": "2026-12-05T01:15+07:00",
 "rows": [
 {
 "kode": "AADI",
@@ -284,7 +284,7 @@
 {
 "kode": "ASII",
 "nama": "PT Astra International Tbk",
-"sektor": "Technology Services"
+"sektor": "Producer Manufacturing"
 },
 {
 "kode": "ASJT",
@@ -827,11 +827,6 @@
 "sektor": "Non-Energy Minerals"
 },
 {
-"kode": "BTPN",
-"nama": "PT Bank SMBC Indonesia Tbk",
-"sektor": "Finance"
-},
-{
 "kode": "BTPS",
 "nama": "PT Bank BTPN Syariah Tbk",
 "sektor": "Finance"
@@ -864,7 +859,7 @@
 {
 "kode": "BUMI",
 "nama": "PT Bumi Resources Tbk Class A",
-"sektor": "Non-Energy Minerals"
+"sektor": "Energy Minerals"
 },
 {
 "kode": "BUVA",
@@ -2979,7 +2974,7 @@
 {
 "kode": "PGAS",
 "nama": "PT Perusahaan Gas Negara (Persero) Tbk Class B",
-"sektor": "Energy Minerals"
+"sektor": "Utilities"
 },
 {
 "kode": "PGEO",
