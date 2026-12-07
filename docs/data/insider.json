@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-08T06:20+07:00",
+ "updated": "2026-12-08T06:26+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 68
+  "news": 71
  },
  "transactions": [
+  {
+   "id": "adbbaf1a08cd",
+   "date": "2026-12-07",
+   "code": "VIVA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "VIVA.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVmNhQ045dUFsV1lwRGJDUWJyYThnekVPcGpGZW5kbmJqMldTeVQ4OHhtbEFXb0tPTmNkQTZoMHV2MndjRW9CdE9VZ3l3UFdjWXBzMGxOb1g4eVNfQlVVXzVXM2czOGE3QWV6S3JQRGw0UW40dFZUXzRGa0hSdC1fV3VGVks5b3FOVnlnZ0w4azZJZ0Q5YU1XNmZuMElMZEp4NXJJUzVJRmpWaTTSAbABQVVfeXFMUEVaMU9TOUNKaWtqYVIxclJMZER0dVVuVGJLaTRRM0FMOG5UdWFVNndVXzIzRUUyRE1wQk9BaDRBQUMwU0R3MjBaQXY2WnozTjVNZko3NFdIdjRLTjBuVkJtSVZaOURJR0Z2WG1WMHdUTmlLTS1rUFlhaUZRajlKQVdJdm1tN1g2SnNJMjJQN2R0TU5GX0xPZ0d4N3NmbVlka0t0R2U2LVgtVG5HODAxb1A?oc=5",
+   "title": "IHSG Loyo ke 5.369, Asing Justru Borong Saham GoTo hingga Rp126 Miliar",
+   "first_seen": "2026-12-08T06:26+07:00"
+  },
   {
    "id": "2f2e8dbcb615",
    "date": "2026-12-07",
@@ -63,8 +84,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "kontan.co.id",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkduM1FZRFhXQ0lxTDVTTmRhVktiTHJ0RjQ3UnNDWGQ4UWRSbzVVanRMTEttNTJYMkg1QkRDZlhIZ0Z0Vk1fR1dzX2pmSzdTVy14M245cWw3cXQyRXNzR211dk1yWFYzazhHSndOMlhHalFPQm9pWFZDdk1aa2l4LWhHZ3BwdHRJdTJzUW1sSE9mcUJBa3ltcnBsR3hyRnZiakJZNjhCY9IBoAFBVV95cUxPcENQV0MyZjdqbGxDZTQyN0JUV1p6aENrQ2llbDhLOHVYUkZVVmdySkV1WElHLWFqRGgwT3dxa2Z5SFYzcVJpMkMyV0JCdlBuYzNHaHppTWhzUXp4bGl2clVWbWk3aWFFcTJCcjZKWUdfR3ptX3Q2WWNfbTkwNXBVMDJFdUlqVzJiT3ctYVpQWG9jcGlDdUVMTXMxaVJ4ekVn?oc=5",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50UHRLc3ZEZXFEeDVfekN2WGdENWdqYmpYc1BFdWEtUEM4OWVGT1l6TTRCZmszZXdDTXk4c0tmTV9vVFRSamVveTFNdjRTZlJtXzRPTHRfbkxKYnh4MFdDcjZpRHB3enc?oc=5",
    "title": "Direksi Borong Saham Bank Mandiri (BMRI), Segini Dana yang Digelontorkan",
    "first_seen": "2026-12-08T06:20+07:00"
   },
@@ -294,8 +315,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1abTI5SkthX0JpNmFpTEl2elZlYXhZVi1RUWRhcnk4dERhVlBMOGljRVhKaVFQTzdQbUVNakRseVBBNS03Y0xMclJ3WFBabm4yZWow?oc=5",
+   "source": "SuaraGarut.ID",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFeElWRnE2S0NUOHgzRXV6bGQ3b3hPWXNTRlNtcGIyRmRZQ0k1S2hibVdIT2NsOW5KeVNSbkR0X0dvWXUxdHBBVkRaLV9RNFYtX1RPZHR1NlROUTBk?oc=5",
    "title": "Asing Lepas Saham BBCA BBRI dan BMRI Senilai Rp101,83 Miliar",
    "first_seen": "2026-12-07T16:40+07:00"
   },
@@ -1140,6 +1161,27 @@
    "first_seen": "2026-12-03T05:36+07:00"
   },
   {
+   "id": "19a5cde5299d",
+   "date": "2026-12-02",
+   "code": "VIVA",
+   "party": "Asing",
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "VIVA.co.id",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZy1LUnJsUUFJeWtLR1REakJBZWRsLVRyUlg0dmZ5Y0g5Z3BSS2w2TEl5NXM5WEdaaTRvRloyWlc2SGFELUpIR3R5c1R2X240dXlWMVRnTjJMbUZSdHFyRTJNVDdlRjlWMWRUaW01cnVjak80ejE0ZUlfakxZWENtZ1JPT3kwNkhDSXRzd3lzQnhTV0dvajFHbzhlZzBOYkU?oc=5",
+   "title": "Foto Pasar Modal Mulai Pulih, Investor Asing Kembali Borong Saham RI",
+   "first_seen": "2026-12-08T06:26+07:00"
+  },
+  {
    "id": "dc73e333cd9e",
    "date": "2026-12-02",
    "code": "CUAN",
@@ -1711,7 +1753,7 @@
    "date": "2026-12-01",
    "code": "CUAN",
    "party": null,
-   "role": "individu5",
+   "role": "sekuritas_mi",
    "action": "beli",
    "shares": null,
    "price": null,
@@ -1722,8 +1764,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Pasardana",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU3dGU1IxNS1zWE9LYXRTUHNhUmw4YWJLcnNlTk9xY19zM1RILXpVaVZoVzBWTFlkSGVVRlViV0lzMkY3Y29iZnktOXZpcVA1dUNOcEUwWFdnLUxUVENXNFByeUhrREtxYlJnTEZ5T245VjVJbWtGZnBQUVlETnVtT0xmWE1HekdqVlNsSWplUHkxaEJVSUJmM0U4SFd1LV9HamlFdzBUUFM4aE9rYUE?oc=5",
+   "source": "YB Sekuritas",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWEllNEdld25VMzY3cVptaktpUDVucHdwUDJQbUd3NThueExXUGljUnBGS2dWVTVDRDdJaUlwS1Zkejc2YjNOTHpmM3EwdVBKU1pSbGdJV3BQQ0FtUS1BUy1UeGF6U0xqUV9wMGtKeWJ1OTV4Q0lSclRjb091ZHI4SXRGSjlFdzU0eUQtakJVMjRpVHZpRXBvSEMxclk4MU1CN0FhaW1Icjdrdw?oc=5",
    "title": "Pasar Bergejolak, CUAN Gelontorkan Rp500 Miliar untuk Borong Saham Sendiri",
    "first_seen": "2026-12-02T00:14+07:00"
   },
@@ -1732,7 +1774,7 @@
    "date": "2026-12-01",
    "code": "SRTG",
    "party": null,
-   "role": "individu5",
+   "role": "sekuritas_mi",
    "action": "beli",
    "shares": 4900000000,
    "price": null,
@@ -1743,8 +1785,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Pasardana",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDBULXZGajZoVjlEWFp2Q0lRWVZueVYyMlVKeS1NTXkxMFoxU3hoMHJpemdGSE9jUnNlTjlTNWdtU0I1a05qRkVneXdoYkF6RmJzVTFjOVJQOVE4czkzWHVDNXQzMUlyRmZodUp0QXFmN0hweF85WkdmRWdaRHg1TDRFdUhVd0lxNF92YkZodkZkaDdpclA4anlaZFhBT3p4dVRTVlNSSzBkV3ZiYmZhdUV4X1FWbXNLZnNBNFhR?oc=5",
+   "source": "YB Sekuritas",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeklmUUt6dlA3N0lUbEZGQmZiekF1TExyXzBpc3JxcXdfZXprU2J3MnlreE5wWUV5TVpDeF9qRDJoMk0zWmc1VjNtaWl0NU1sUi1OU3pFTGFPdlV0V2xFZERDTElnMC1iWVRSVndPWVAyeTdtRWNsSmZZOWp3dGgzejM3NkRIdVczRVM0Y25IRk9faFgzWGhNZjZHb2lJWEVFbVpOU1Z3N19MNk5CVnA3a3lWaDAxQXZWSGc?oc=5",
    "title": "Edwin Soeryadjaya Kian Agresif Borong Saham SRTG, Kepemilikan Tembus 4,9 Miliar Lembar",
    "first_seen": "2026-12-02T00:14+07:00"
   },
@@ -18865,6 +18907,11 @@
   }
  ],
  "net_by_code": {
+  "VIVA": {
+   "net_shares": -3060000,
+   "net_value": 0.0,
+   "count": 9
+  },
   "BMRI": {
    "net_shares": 2829100,
    "net_value": 0.0,
@@ -19104,11 +19151,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 3
-  },
-  "VIVA": {
-   "net_shares": -3060000,
-   "net_value": 0.0,
-   "count": 7
   },
   "NICE": {
    "net_shares": 0,
