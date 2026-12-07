@@ -1,10 +1,157 @@
 {
- "updated": "2026-12-07T16:40+07:00",
+ "updated": "2026-12-08T06:20+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 62
+  "news": 68
  },
  "transactions": [
+  {
+   "id": "2f2e8dbcb615",
+   "date": "2026-12-07",
+   "code": "BMRI",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 700000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Infobanknews",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOUxoWlZMbVdpMVI0dDdZNzJRTHFET2kzazVvdDhJRTZsMXlIV0Nfb29TZUZTdF9LNUk3VkdBREJ4T3didnFnN0s3UGdJRnphcGZwVG5YNkN3NmJVcEFNcmF4eVpqeEdSUFJvbWhfc0NzOVZ4ZWxhYkhwdGRUdkc1bUJnenUxTjNESjh4enhCZmk?oc=5",
+   "title": "Timothy Utama Borong 700.000 Lembar Saham BMRI, Segini Nilainya",
+   "first_seen": "2026-12-08T06:20+07:00"
+  },
+  {
+   "id": "e758c3be938a",
+   "date": "2026-12-07",
+   "code": "BMRI",
+   "party": "Timothy Utama",
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": 700000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Katadata.co.id",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZXN1TFM0Q2pVQ2VaYjZ2b1NYTDNtN3JlVGc5aERMZy1URllvbEZ4azVxM193R1A2WDVLeWZDNmF5ZHBYdEUwc0kwaWlhWks2clFzb0xsOE1lbE1WRjZrckJhSHFwcmMxTzBGOVdNS3E2OTdUczg1OTlFeG1ERmNjNGYzNlpndzU0QS03RHNLQW1QdDN6Wl8yWndtSk5SYUdkUjdMclM3eDBtelVSaDNEM2c0aXNIeWJtVkplTG1B0gHDAUFVX3lxTE1KM09RdkVmZlFMLUF2RkhMQVlFc2lCM0Y5VUdvNFNTeGNmTEFsWlNjMVBEMTBjdl9RdnFLbklsRkw2ZzJUOTFVTHlfQk9rV3h4MF9aLXdXTFhSaFlNbEgxZkxZMkRTNS1tYkxDdkc1Uk5WcjJnMkxxbGtiOWJQR2ZCRno2VFdnSHhwejVUTXd3b3ZBbnVLX2NBMm13WTV4SmZBdURoNU5WRlI1c2poUEJkR0pjVjlhbFJ0V1JfVkhOX2dfNA?oc=5",
+   "title": "Direktur Timothy Utama Borong 700.000 Saham BMRI, Rogoh Rp 2,79 Miliar",
+   "first_seen": "2026-12-08T06:20+07:00"
+  },
+  {
+   "id": "38636963deaf",
+   "date": "2026-12-07",
+   "code": "BMRI",
+   "party": null,
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkduM1FZRFhXQ0lxTDVTTmRhVktiTHJ0RjQ3UnNDWGQ4UWRSbzVVanRMTEttNTJYMkg1QkRDZlhIZ0Z0Vk1fR1dzX2pmSzdTVy14M245cWw3cXQyRXNzR211dk1yWFYzazhHSndOMlhHalFPQm9pWFZDdk1aa2l4LWhHZ3BwdHRJdTJzUW1sSE9mcUJBa3ltcnBsR3hyRnZiakJZNjhCY9IBoAFBVV95cUxPcENQV0MyZjdqbGxDZTQyN0JUV1p6aENrQ2llbDhLOHVYUkZVVmdySkV1WElHLWFqRGgwT3dxa2Z5SFYzcVJpMkMyV0JCdlBuYzNHaHppTWhzUXp4bGl2clVWbWk3aWFFcTJCcjZKWUdfR3ptX3Q2WWNfbTkwNXBVMDJFdUlqVzJiT3ctYVpQWG9jcGlDdUVMTXMxaVJ4ekVn?oc=5",
+   "title": "Direksi Borong Saham Bank Mandiri (BMRI), Segini Dana yang Digelontorkan",
+   "first_seen": "2026-12-08T06:20+07:00"
+  },
+  {
+   "id": "7a97cb144d42",
+   "date": "2026-12-07",
+   "code": "BMRI",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 700000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "SuaraGarut.ID",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FR1NsaUdKR2ZHbFR3VVVmMENMU3FZdnRNWTZsYWg1WjNvOGJlSnhvMGF4aTV4R2RUY1dUcXYteWV2ZDhtejJTYXJKSWVuTnRac21JSXhfdVJNUDdKa2VYcjB1cllKZUVHWDNBM1Zn?oc=5",
+   "title": "Timothy Utama Borong 700.000 Saham Bank Mandiri Senilai Rp 2,78 Miliar",
+   "first_seen": "2026-12-08T06:20+07:00"
+  },
+  {
+   "id": "a3456ef2c783",
+   "date": "2026-12-07",
+   "code": "HELI",
+   "party": null,
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "investasi",
+   "is_repo": false,
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2NwQ2JpX1B3UjRaVUQxcXNhNk1sbVpwbkRBOTl0aUh6Umk5b1V1dTVRT1UxWTVJSTNfbG93bnFtcFI5MEU1amg4dDd1NW1qSzdReURCSkZHVHZWMzFrRXFja0FWSTRSTDZEZXFLdHhadGNYTWxsX3RPU0JkUDcwWFVxZlFqZndDVWdxcGNSLUdza2RXNmVV?oc=5",
+   "title": "Direktur HELI Ini Tambah Saham, Sasarannya Investasi Langsung",
+   "first_seen": "2026-12-08T06:20+07:00"
+  },
+  {
+   "id": "f39315810a0d",
+   "date": "2026-12-07",
+   "code": "BMRI",
+   "party": null,
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHV6NVNWSmc5UC1lQUs2N0RmcHMyRU9yMlVJQWlwVmhwQUdEWGJSVXgydER5VnltQlNOdGJONGliT3ZnNlhBbHNYTmJmV3ZYa2tvZm5KV0pHNS1kaGV6Zk9iakRZNDhxdjkwR3hGRzY2TXBpX0dma3h3a2VRN3VINmQ2eGFSbWI2WGFHSDk3QlZQMDJlYjJWVg?oc=5",
+   "title": "Direksi Bank Mandiri tambah kepemilikan saham BMRI di tengah pelemahan harga",
+   "first_seen": "2026-12-08T06:20+07:00"
+  },
+  {
+   "id": "763ece11da77",
+   "date": "2026-12-07",
+   "code": "TPIA",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": 5357,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "VIVA.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbG94YjN5NzVtd3B5UzZINVFZemFJUGYyVTBlbDVOWHBnWkF2RTNoc1R1SnlaS0NKUGJOcm9OZm9OOE5kcVI2bFNNbUFCVEdmZnoxQlVEV0kzLUhWdW13TFktazJMR1h5TXN5dDNRMDNWZTVPeDJJNmJZNXI0SGZZcVlMSWk2T0RSdFktTEh6Q1dSU1I0emlyVERBbGUxQjB6c24xY1c3YXNGUXpBWUxaRlptMkpfcXlqZGdN0gHAAUFVX3lxTFAzUWRILU5yOUlyYkY4UV94akdLZElac05pLW9YdU8weU5FUXIxeE9scXpfcWdOLU9PUHZyVTJoQ21ySVRjSF9oWXBqTW1xZk5hV25qbDhaT2NtRk45T2xvY1RHQ3lBMnlVMzB5ckdMWnhDR1VIaUZETFNNdGlkNDJGY3hEanJwZTNYYjQ0TU1KRHI4M3JFVXR5RE1HSTlqM1V0R2V0Y1FIWmhRa0Q0OXVHSzF2dmhMNU1ZTzNWdU9IWQ?oc=5",
+   "title": "IHSG Ambruk ke 5.357, Saham TPIA-DSSA Berguguran, Asing Ramai-Ramai Lepas Saham Bank",
+   "first_seen": "2026-12-08T06:20+07:00"
+  },
   {
    "id": "527c323cd73d",
    "date": "2026-12-07",
@@ -64,7 +211,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZXltLTladE8zVFJPZk8tOU4tWmV2VTVKa3FZbmw5QXdnLVFUczB3UjBiZFN3aGNHWE9YUkVQcTJpWTM4UXZDUFA0a2UyeThIMi1MVUk4VUpMQXRqVkI5MFdhX2N4d01TOHRaNUhRR25mNXZzaUlZTDkxQ1BCTVZaRkI1SU9rMWlDNzQway1wSi16dkR2c0pJbHlIbFR2REk1?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM1NsaXZIRkQ5XzkydThyS1BWcnNNdzhYSjJKRW5EWXZmWXBHcjV2bXVTTUV5RldyaE1WWFdqVUZVOW5NQ1ZULVFPZFM5c1VOSXRMa2k5aUV2S2FaR2xhSGZCbHhQem5BUVlQTlVRc2FhQmxnRzQtbWZCajhXaGVKdjFyX1d5VG43MTVxblF4TWVzc0pNMG1YU2RZUQ?oc=5",
    "title": "Sinyal Optimisme, Timothy Utama Borong 7 Ribu Lot Saham Bank Mandiri",
    "first_seen": "2026-12-07T16:40+07:00"
   },
@@ -126,7 +273,7 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "pasardana.id",
+   "source": "Pasardana",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUUdQN2xMUGdibGpoX2JwY2xKTGpOQXlRQlhyOTlsQ2FCcXEtVGQwRktnVlR4aklGUVRkVHUzUFpFTk9pX29OZXFfbmJCYnl2cGxEeVlhSWxLZjhTZ0JoUXBiTFZYTlMtdUJQb1NPczBBdmVJT3RkVWZJMHdsSlVITlBCQlNza3hKdC1UZjctTzIxYmVyaDRhVk0zbWFnNDRxTk5uTEZnV1o?oc=5",
    "title": "Aksi Jual Beruntun Samuel Sekuritas di BKSL, Kepemilikan Turun ke 5,18%",
    "first_seen": "2026-12-07T16:40+07:00"
@@ -210,8 +357,8 @@
    "after_shares": null,
    "purpose": "divestasi",
    "is_repo": false,
-   "source": "KONTAN",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOby1vNGMxSXk2OUV3SzZqcXJTcDNwdVY2d1N3QlEtUjRETmRWYTZodnVmTThqUVhfZUdETzlOaXJNUk5EWVkxZjQ4LTlNR0pZZGNFWHA5bG55M2NvU1c5aU1tTnljYk1iVmdPOWZQZnVuMmJTaG5wNmEyT0hGT3JqeG1jS05KQ2NscC1pU3VjM20?oc=5",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JVUhyVmhybDVXNTZCV0pDa0g4czdTdGctcUNHTjd3M0o5Q3VSSmVhMmRfQnRmaUZGSGJQaWtJOEMybTJMMlJxQ2NiVHJxbkZ6NHo0NXdYdU5YTmQxdXFJUjN6SjJSUQ?oc=5",
    "title": "Usai Divestasi, Prospek UNVR Tergantung Tren Daya Beli",
    "first_seen": "2026-12-07T16:40+07:00"
   },
@@ -295,7 +442,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1ZRc2hMYVQ1aTZpcnFrWmpZaHJmQkRRb05fV1Q2QWVMcGtES3JzbEk2Z09nMEU1MUU3bmE5cHpzLWVsWExLSGtHcGc5Nm1hTU9KYi0yRjBsTENtcHljQU5RQ0xXbzBqOER2MXRhWmptWmdOSHN1RXk2TmxKUVpiMm52SDh4MmhBNTFERnMzd1dMN3A2cTh6R1BDSGNyUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMDVUVDBCV05wbjlQeDJOXzN5M0JQbTFtMS1qNnhOcTFUdV9GMWVzd29nRHctZk9weXVvU3hEZmZYeWlTYW5teDJYaFJSTkpvYkVXVDh0MU80VXczNzVwNXZ0bVF6WHctQ3FOcF9mR1RJYWZBcFNfR3dKWTQwTU5YMk9ucm5OV0lQU3JjYUJNWTJsTmRUSHJMeQ?oc=5",
    "title": "Serok Porsi 2,2%, Pengendali UVCR Borong 43,3 Juta Saham Rp8,66 Miliar",
    "first_seen": "2026-12-07T16:40+07:00"
   },
@@ -18718,15 +18865,25 @@
   }
  ],
  "net_by_code": {
+  "BMRI": {
+   "net_shares": 2829100,
+   "net_value": 0.0,
+   "count": 26
+  },
+  "HELI": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 1
+  },
+  "TPIA": {
+   "net_shares": 1994643,
+   "net_value": 0.0,
+   "count": 5
+  },
   "BBCA": {
    "net_shares": 0,
    "net_value": 0.0,
    "count": 48
-  },
-  "BMRI": {
-   "net_shares": 729100,
-   "net_value": 0.0,
-   "count": 21
   },
   "ATLA": {
    "net_shares": -281500000,
@@ -18837,11 +18994,6 @@
    "net_shares": 1609040000,
    "net_value": 0.0,
    "count": 3
-  },
-  "TPIA": {
-   "net_shares": 2000000,
-   "net_value": 0.0,
-   "count": 4
   },
   "CUAN": {
    "net_shares": 0,
