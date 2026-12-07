@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T01:15+07:00",
+"updated": "2026-12-08T06:09+07:00",
 "rows": [
 {
 "kode": "AADI",
@@ -575,6 +575,11 @@
 "kode": "BHIT",
 "nama": "PT MNC Asia Holding Tbk",
 "sektor": "Consumer Services"
+},
+{
+"kode": "BIKE",
+"nama": "PT Bhineka Inovasi Ketahanan Energi Tbk",
+"sektor": "Distribution Services"
 },
 {
 "kode": "BINA",
