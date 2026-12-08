@@ -1,10 +1,94 @@
 {
- "updated": "2026-12-08T18:47+07:00",
+ "updated": "2026-12-09T04:37+07:00",
  "sources": {
   "idx": "blocked",
   "news": 76
  },
  "transactions": [
+  {
+   "id": "51b27b6c2410",
+   "date": "2026-12-08",
+   "code": "SMRA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 110000000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 5.52,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRDExU0pzR0VGNGcwU1praXZILUg1b1otZmhIS0dnTjRkM3lwUUtENlJ3Z1FNcUxERmVwYTVMVndHU1lQN1Z2N09qUHpCbVlhbTZBVFE2ME5VRXZ4WDZZcEh4OGVyRXZMdlY2SGFXXzM3OU9mcE5ybmtfT09SRm1GRDdNcXg1dFgySnp5R0x2TXAyWXJy?oc=5",
+   "title": "Sulisman Graha beli 110 juta saham SMRA senilai Rp27,5 miliar, sehingga kepemilikannya naik menjadi 5,52%.",
+   "first_seen": "2026-12-09T04:37+07:00"
+  },
+  {
+   "id": "eb7958cf84a5",
+   "date": "2026-12-08",
+   "code": "TNCA",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0xYZHhYNHpraVVrd1k1dURORFBpVENURngtUVVKUWxleVItX3FJa1NneHFwS1ZnQmdnck5CallJWjJVUmpWelFTZVFJWklwZTFtVl9XMVdaN190ZWdoUU1hLVVFZTZQMFFEUG5nY1FwLTl5RS0zeHo2S2FOc1dIRTB1NTZEd0hIQlhOdFdaZVFiSjJPcGQxd180eEU?oc=5",
+   "title": "Holyhead East dan Akulaku Lepas Saham Trimuda Nuansa (TNCA) jadi Nihil",
+   "first_seen": "2026-12-09T04:37+07:00"
+  },
+  {
+   "id": "8300228b614c",
+   "date": "2026-12-08",
+   "code": "WIFI",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTGtnQkVQa1JHZUhYSGpYSGJJck11b19XSkFXWC1BMnJsSDRqNThVbVF0OGJiWklsdnQ5c3BOSXF2SUFBbjFUNTlEeDRodUZoZ2hHVFFiWktaS3FEUkZJWUh0MHdUcEFXZVVPUjFhWTBMYWxmc2ZFbVVxNFAyU0JReHlYYzJ5NjBMdGdHMHB3OTI0TTJ0cjdtTS1FT09ReFhzSHp6UVBrZmVURU0?oc=5",
+   "title": "Investor WIFI bertambah usai perusahaan Hashim batal jual saham",
+   "first_seen": "2026-12-09T04:37+07:00"
+  },
+  {
+   "id": "2aca56d142ed",
+   "date": "2026-12-08",
+   "code": "SINI",
+   "party": "PT Deli Indonesia Raya",
+   "role": "pengendali",
+   "action": "beli",
+   "shares": 507400,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Stockwatch",
+   "link": "https://stockwatch.id/pengendali-borong-507-400-saham-sini-dalam-tiga-hari/",
+   "title": "Pengendali Borong 507.400 Saham SINI dalam Tiga Hari",
+   "first_seen": "2026-12-09T04:37+07:00"
+  },
   {
    "id": "3aab59f3ed0d",
    "date": "2026-12-08",
@@ -30,8 +114,8 @@
    "id": "b2664bec419e",
    "date": "2026-12-08",
    "code": "TNCA",
-   "party": "Holyhead East Limited",
-   "role": "korporasi",
+   "party": null,
+   "role": "individu5",
    "action": "jual",
    "shares": null,
    "price": null,
@@ -42,8 +126,8 @@
    "after_shares": null,
    "purpose": "divestasi",
    "is_repo": false,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/holyhead-east-divestasi-seluruh-saham-tnca-nilainya-rp533-miliar/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSXVXaWVUaFJmVnAtQVBuazRWTmt3eVJ3LU01Vjl5RjlRYjRHYTZsejBOa2pGbVc2eWloLXhJSFJadnh3V0xxcHpfM0h3RTJmVHhKaFh6UHV2UndZcjMzR1RsbnhpM296UzVjbXFrbWJKMDNuNVg2Q21CNDFZc2liclhLSzJlanR1eUc5ZThJWXQ?oc=5",
    "title": "Holyhead East Divestasi Seluruh Saham TNCA, Nilainya Rp5,33 Miliar",
    "first_seen": "2026-12-08T18:47+07:00"
   },
@@ -295,7 +379,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50UHRLc3ZEZXFEeDVfekN2WGdENWdqYmpYc1BFdWEtUEM4OWVGT1l6TTRCZmszZXdDTXk4c0tmTV9vVFRSamVveTFNdjRTZlJtXzRPTHRfbkxKYnh4MFdDcjZpRHB3enc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yeExlTWtkcDZVX1lZTl9LTGNFcXRzcGJyaFlkSXBsRFZreU9QcVFJOHBOQW0yaWNialVWVlhiWU53ZktvblowYlpqa29NejZneFBVaW5Cb0l2Q3dldGpuSW9oeUVhUQ?oc=5",
    "title": "Direksi Borong Saham Bank Mandiri (BMRI), Segini Dana yang Digelontorkan",
    "first_seen": "2026-12-08T06:20+07:00"
   },
@@ -315,8 +399,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "SuaraGarut.ID",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FR1NsaUdKR2ZHbFR3VVVmMENMU3FZdnRNWTZsYWg1WjNvOGJlSnhvMGF4aTV4R2RUY1dUcXYteWV2ZDhtejJTYXJKSWVuTnRac21JSXhfdVJNUDdKa2VYcjB1cllKZUVHWDNBM1Zn?oc=5",
+   "source": "Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zaWtZZW9oaHNfZGM4bGVXdmNIYnRjZVlqekhxRjRwYmN1Y2ozbTVZOF9oS181RE5NbjRQcTVTWWw5S3NicXNhUnRPTXNFYkNjNkhJZVB0UGU2eEEtSFpybVl0RUJfb0h5cTI5LTZQd1BPZw?oc=5",
    "title": "Timothy Utama Borong 700.000 Saham Bank Mandiri Senilai Rp 2,78 Miliar",
    "first_seen": "2026-12-08T06:20+07:00"
   },
@@ -525,8 +609,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "SuaraGarut.ID",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFeElWRnE2S0NUOHgzRXV6bGQ3b3hPWXNTRlNtcGIyRmRZQ0k1S2hibVdIT2NsOW5KeVNSbkR0X0dvWXUxdHBBVkRaLV9RNFYtX1RPZHR1NlROUTBk?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1abTI5SkthX0JpNmFpTEl2elZlYXhZVi1RUWRhcnk4dERhVlBMOGljRVhKaVFQTzdQbUVNakRseVBBNS03Y0xMclJ3WFBabm4yZWow?oc=5",
    "title": "Asing Lepas Saham BBCA BBRI dan BMRI Senilai Rp101,83 Miliar",
    "first_seen": "2026-12-07T16:40+07:00"
   },
@@ -610,7 +694,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "Warta Ekonomi",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWXF5MmhUbk5tajRqSmx4WFFsTXF2S1VpaWVaUmVnOGRrenJTUTlkZmRwM3YtUDFqR3VRb21Kd21aSkh4STRQUTI3cC1iNlNLZDJpZHB1WUJ4dXQ4QVl6dW02R2lKQkUtOTJRUGdhMmtDR2NsT3ZCWVNfNTNXQlVCdnNvQ1AtVnJpTFhCQUM5TEtSNHlWUVVLOS1mVUFhbl81Um5sUUFucWFvanBNekZF0gGvAUFVX3lxTFBZcXkyaFRuTm1qNGpKbHhYUWxNcXZLVWlpZVpSZWc4ZGt6clNROWRmZHAzdi1QMWpHdVFvbUp3bVpKSHhJNFBRMjdwLWI2U0tkMmlkcHVZQnh1dDhBWXp1bTZHaUpCRS05MlFQZ2Eya0NHY2xPdkJZU181M1dCVUJ2c29DUC1WcmlMWEJBQzlMS1I0eVZRVUs5LWZVQWFuXzVSbmxRQW5xYW9qcE16RkU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPemFrM2NQejVuSE9TYm84ZktrOVEwNl91bUU1LVhVQ2FVcmdGU2xlNVlhdEgxak10cE5YU3B5eDN1amJZRmNVbWtPMEhyZ3pnNkJtQ1VZcG91cG1pTGV0VVcxNDcwckY4UzZnMk1OSEd6ejA2QWJJdW5xVGJianhDS0V1dk4yRy1wVUJZdnNXM3R0R0UyOFVvbEtaNUROdV9GSGtxTU5yS2pXZ9IBrwFBVV95cUxQWXF5MmhUbk5tajRqSmx4WFFsTXF2S1VpaWVaUmVnOGRrenJTUTlkZmRwM3YtUDFqR3VRb21Kd21aSkh4STRQUTI3cC1iNlNLZDJpZHB1WUJ4dXQ4QVl6dW02R2lKQkUtOTJRUGdhMmtDR2NsT3ZCWVNfNTNXQlVCdnNvQ1AtVnJpTFhCQUM5TEtSNHlWUVVLOS1mVUFhbl81Um5sUUFucWFvanBNekZF?oc=5",
    "title": "Saat BMRI Melemah, Direktur Bank Mandiri Justru Borong 700 Ribu Saham",
    "first_seen": "2026-12-07T16:40+07:00"
   },
@@ -673,7 +757,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMDVUVDBCV05wbjlQeDJOXzN5M0JQbTFtMS1qNnhOcTFUdV9GMWVzd29nRHctZk9weXVvU3hEZmZYeWlTYW5teDJYaFJSTkpvYkVXVDh0MU80VXczNzVwNXZ0bVF6WHctQ3FOcF9mR1RJYWZBcFNfR3dKWTQwTU5YMk9ucm5OV0lQU3JjYUJNWTJsTmRUSHJMeQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1ZRc2hMYVQ1aTZpcnFrWmpZaHJmQkRRb05fV1Q2QWVMcGtES3JzbEk2Z09nMEU1MUU3bmE5cHpzLWVsWExLSGtHcGc5Nm1hTU9KYi0yRjBsTENtcHljQU5RQ0xXbzBqOER2MXRhWmptWmdOSHN1RXk2TmxKUVpiMm52SDh4MmhBNTFERnMzd1dMN3A2cTh6R1BDSGNyUQ?oc=5",
    "title": "Serok Porsi 2,2%, Pengendali UVCR Borong 43,3 Juta Saham Rp8,66 Miliar",
    "first_seen": "2026-12-07T16:40+07:00"
   },
@@ -1207,7 +1291,7 @@
    "date": "2026-12-03",
    "code": "PEGE",
    "party": null,
-   "role": "sekuritas_mi",
+   "role": "individu5",
    "action": "beli",
    "shares": null,
    "price": null,
@@ -1218,8 +1302,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "YB Sekuritas",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2VHZFRvcDhTUmlMMXhlNmJISXMxVzhvRVB4N3BPZTBwVl9lMWtPZWFXX3BYdXk2WUpNMzVZNDNkN1pzbTdTUjI3cWE1b0N1LXI0Zi1femFERWZmRzhjMlZnWUw5LWtucmpVdHpVSHNNRDhaVGlzMFVlQXB6eUF0MEtWbEJmd1dkRjFuZGVLMjJCZFR3VE5jSzA4MHVON1E3S0JUSDlB?oc=5",
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPREVZdEt6MWwxZWVmQlFlMGkwaHdQQzlzaFE4V0JJeGlhMVBkdzduZ01ZV3F2cExtWlFmcG81cTRLTG03bVRUWnRibDJGeW4wSmxXRVo3NmdlQll5cHE3NWY5QXNnZGZFSEVKUzZqdjFtR0RRZlVZaGo5Ump1cUhTcmRac1BSeDlhQ0lUaERjM1FtX3k0S05KbjdMUnNqb0F6U1ptem4wdEhvZw?oc=5",
    "title": "Optimus Vision Gencar Borong Saham PEGE, Kepemilikan Melonjak Jadi 7,34%",
    "first_seen": "2026-12-03T19:08+07:00"
   },
@@ -1848,8 +1932,8 @@
    "after_shares": null,
    "purpose": "divestasi",
    "is_repo": false,
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tcEVuc0N4R0tXT0JvbVpVZlBJV2hzTGhiR2hraU41cW1UY1Q0dkVlcUhYbXFhUk56cHJ3WlZpTVQ2bnpZSG5oN2ZHc3l0UEd0c2IyUU1YR21JZ05YTG1vUXNYMGx5QQ?oc=5",
+   "source": "KONTAN",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTFhb3R6Z2JyeGFoT29lYWRlNkVFdWVTLUVXMFFENkhTeTA3bm5ITFY1Y1RDcnppSzdqMTRNMzlBQjh4d011YnppQllYTVROMTZzTks3UFk1ekhLeHBpZHRmRnhIRS01NFlPOWc0d1JwWUxHcW1CRUpDS2tzejBlRjhKQ3o3WnpJcmJHMFZrTndHQm9DWW1uSkFHQk1DQ2NGMkNMcG11emkwYzN0QzZzOUhHUjRGLXc?oc=5",
    "title": "Divestasi Bisnis Makanan Rp 20,5 Triliun, Saham UNVR Kembali Dilirik Pemburu Dividen",
    "first_seen": "2026-12-02T14:22+07:00"
   },
@@ -19118,14 +19202,24 @@
  ],
  "net_by_code": {
   "SMRA": {
-   "net_shares": 330000000,
+   "net_shares": 440000000,
    "net_value": 0.0,
-   "count": 3
+   "count": 4
   },
   "TNCA": {
    "net_shares": 0,
    "net_value": 0.0,
-   "count": 1
+   "count": 2
+  },
+  "WIFI": {
+   "net_shares": 2810000000,
+   "net_value": 0.0,
+   "count": 32
+  },
+  "SINI": {
+   "net_shares": 2757400,
+   "net_value": 0.0,
+   "count": 5
   },
   "RELF": {
    "net_shares": 144480000,
@@ -19547,11 +19641,6 @@
    "net_value": 0.0,
    "count": 7
   },
-  "WIFI": {
-   "net_shares": 2810000000,
-   "net_value": 0.0,
-   "count": 31
-  },
   "BTPN": {
    "net_shares": 0,
    "net_value": 0.0,
@@ -19671,11 +19760,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 2
-  },
-  "SINI": {
-   "net_shares": 2250000,
-   "net_value": 0.0,
-   "count": 4
   },
   "XHLD": {
    "net_shares": 0,
