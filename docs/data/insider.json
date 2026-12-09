@@ -1,10 +1,157 @@
 {
- "updated": "2026-12-09T04:37+07:00",
+ "updated": "2026-12-09T19:33+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 76
+  "news": 62
  },
  "transactions": [
+  {
+   "id": "b29d289ad570",
+   "date": "2026-12-09",
+   "code": "SRTG",
+   "party": null,
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": 834600,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "investasi",
+   "is_repo": false,
+   "source": "Stockwatch",
+   "link": "https://stockwatch.id/edwin-soeryadjaya-borong-834-600-saham-srtg-kini-kuasai-361832/",
+   "title": "Edwin Soeryadjaya Borong 834.600 Saham SRTG, Kini Kuasai 36,1832%",
+   "first_seen": "2026-12-09T19:33+07:00"
+  },
+  {
+   "id": "72c81f5e44b4",
+   "date": "2026-12-09",
+   "code": "HEAL",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 6520000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 5.1,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXdvc0Ffd1RwMlYtZnVoME1CX0RpZGQ0VHVGTG1LYnZac2gyeFBkWmpwZi1NbGxlWFZOQkd6MzB1NHVFNTByMkh5dGxQcFFMSFFGZl9BWkprc2R1YlNLTzJRVFFsQnVrbGhybXJndE1LeHc5WTgwaGhhUTBMT1hyODBQN3M5OVVsMzQ4?oc=5",
+   "title": "Hasmoro Borong 6,52 Juta Saham HEAL, Kepemilikan Naik Jadi 5,10%",
+   "first_seen": "2026-12-09T19:33+07:00"
+  },
+  {
+   "id": "a20392c8a30c",
+   "date": "2026-12-09",
+   "code": "POLA",
+   "party": null,
+   "role": "sekuritas_mi",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 32.75,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbTBtd2Z3OTI5UUNYcXlZQ2RRUUlEbV9QektjbmFFVWlBTTcwZUdNS2hPV18xRTdGMzJpWWdLWlRhRWFham5tcFhXUVBuOXN2cEREYU9wZmJYeExVNmE2SVRiSDN1a1p2cjd6bnkwV3loMEptZEJHMkk1LUxNamtzalgtcVlrSHJGdlJPYWk1ZWIxUmtDbWR5bElONmZFbEV5UG01cU5DS1c3OGluRUxFLQ?oc=5",
+   "title": "Everrise Asset Management Borong Saham POLA, Kepemilikan Melonjak Jadi 32,75%",
+   "first_seen": "2026-12-09T19:33+07:00"
+  },
+  {
+   "id": "83a69e96d9fc",
+   "date": "2026-12-09",
+   "code": "TRIS",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 3330000,
+   "price": 150.0,
+   "value": 499500000.0,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPckh6X0d1M3BhV3UtYzV5RTdjMnhkSzctek9vWno1UGJRYTgzMk1mNGFSUzA5bFN0WnpYQjFWdnRBaWNmWFRkTWtURU9UNTZSZG1fcjhyUU1wREp4NVNKMUhpbWRQbkVJNkdwSDBKU1ZFcDIyeFNYWngzSWdrbG5sWDZhTUtqVW9Td3RLemh4SnZITUxVS3lsWllCSmFXNmtyWmdzeXVTZTE5UDRZTXJTMk1TT0VKRTVWNGM0cW9MUU0?oc=5",
+   "title": "Widjaya Djohan Mulai Koleksi Saham TRIS, Langsung Borong 3,33 Juta Lembar di Harga Rp150",
+   "first_seen": "2026-12-09T19:33+07:00"
+  },
+  {
+   "id": "9091c837935a",
+   "date": "2026-12-09",
+   "code": "ARKO",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 16400000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFRhVUdHdXNJX3pJanY4c2N0ejJqOTBwdW1UNFlHMDFBVXRyMkd0T3htR3FrZnFnX25NeXRxWktuOFRPa1l4RTNwNWc3WTZNN1p0bG5rWEFvS2xDMzFDWW1VUjJYOS1ldTkxQW9EWnBqV19pVkQ4LTVib0Q0Y0dzRWg5RWtxUzZmLTFndjVVTUw3VU1kM1hSckhoUUYtRWFwREpMOUx3Tk5hZ21Hc3FISjRfaDU5UXlxa21z?oc=5",
+   "title": "Aldo Henry Artoko Terus Tambah Porsi Saham ARKO, Kepemilikan Tembus 16,4 Juta Lembar",
+   "first_seen": "2026-12-09T19:33+07:00"
+  },
+  {
+   "id": "93d0279e4304",
+   "date": "2026-12-09",
+   "code": "HEAL",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 6520000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMmpzSzJRUHVnalJYaWxZSzR5Z3g5Zm16dm05ZjhUZ0xqQ29XdllldXAzRnFvSlVIOGJGSktrY2IzUTVJYUxrbTFzaVFTQ0JMM3pndzc2cUlIUkx4al8ydVV3WGtmb1YwWG0yWVNSRVloSlJadmlIcWRhb2pfRTFpM2xad3FBcURLdVdVMzVfX2tQdTNuWnd5Njdnby1ES3NmZjR3UVUtbDNnNHc?oc=5",
+   "title": "Hasmoro tambah kepemilikan saham HEAL sebanyak 6,52 juta lembar",
+   "first_seen": "2026-12-09T19:33+07:00"
+  },
+  {
+   "id": "87e184dc14c1",
+   "date": "2026-12-09",
+   "code": "BBRI",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Ajaib",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPamZkMDhuVFBFQmNMSlJPREhNYVQxVEZtUURNTnJIVW9QbGRPS1FYRWtKazdZdjR5X3hGUVBLb2lSUGxPUEZwSXNOYUZLc3ZROUNUNWtDb1paaWxOWkVvWmNodmM2M1owU1UzTkpGbllHTDNHb2x1SzM1UjZPSk1FMEtFX2hDTlNNWlpDRg?oc=5",
+   "title": "Asing Lepas Saham BBRI Rp163 Miliar pada 8 Desember 2026, Jadi Net Sell Terbesar di Bursa",
+   "first_seen": "2026-12-09T19:33+07:00"
+  },
   {
    "id": "51b27b6c2410",
    "date": "2026-12-08",
@@ -72,7 +219,7 @@
    "id": "2aca56d142ed",
    "date": "2026-12-08",
    "code": "SINI",
-   "party": "PT Deli Indonesia Raya",
+   "party": null,
    "role": "pengendali",
    "action": "beli",
    "shares": 507400,
@@ -84,8 +231,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/pengendali-borong-507-400-saham-sini-dalam-tiga-hari/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVlJmUTh1UTU1eTJEdEVYUEh0Y0MzLWNMLTc4d0xtSWNvNlBST21Ib2szaEVMMXdoYmJjNnlsbzY4M2tBQ28yYU9fYXh0TW5SZGp4b2NPZmoyUjVCeDVDYllvb0dqOV83aHotQm5uNkVHdjdFc1ZOQ204SE54azdMOA?oc=5",
    "title": "Pengendali Borong 507.400 Saham SINI dalam Tiga Hari",
    "first_seen": "2026-12-09T04:37+07:00"
   },
@@ -378,8 +525,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yeExlTWtkcDZVX1lZTl9LTGNFcXRzcGJyaFlkSXBsRFZreU9QcVFJOHBOQW0yaWNialVWVlhiWU53ZktvblowYlpqa29NejZneFBVaW5Cb0l2Q3dldGpuSW9oeUVhUQ?oc=5",
+   "source": "kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkduM1FZRFhXQ0lxTDVTTmRhVktiTHJ0RjQ3UnNDWGQ4UWRSbzVVanRMTEttNTJYMkg1QkRDZlhIZ0Z0Vk1fR1dzX2pmSzdTVy14M245cWw3cXQyRXNzR211dk1yWFYzazhHSndOMlhHalFPQm9pWFZDdk1aa2l4LWhHZ3BwdHRJdTJzUW1sSE9mcUJBa3ltcnBsR3hyRnZiakJZNjhCY9IBoAFBVV95cUxPcENQV0MyZjdqbGxDZTQyN0JUV1p6aENrQ2llbDhLOHVYUkZVVmdySkV1WElHLWFqRGgwT3dxa2Z5SFYzcVJpMkMyV0JCdlBuYzNHaHppTWhzUXp4bGl2clVWbWk3aWFFcTJCcjZKWUdfR3ptX3Q2WWNfbTkwNXBVMDJFdUlqVzJiT3ctYVpQWG9jcGlDdUVMTXMxaVJ4ekVn?oc=5",
    "title": "Direksi Borong Saham Bank Mandiri (BMRI), Segini Dana yang Digelontorkan",
    "first_seen": "2026-12-08T06:20+07:00"
   },
@@ -672,8 +819,8 @@
    "after_shares": null,
    "purpose": "divestasi",
    "is_repo": false,
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JVUhyVmhybDVXNTZCV0pDa0g4czdTdGctcUNHTjd3M0o5Q3VSSmVhMmRfQnRmaUZGSGJQaWtJOEMybTJMMlJxQ2NiVHJxbkZ6NHo0NXdYdU5YTmQxdXFJUjN6SjJSUQ?oc=5",
+   "source": "KONTAN",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOby1vNGMxSXk2OUV3SzZqcXJTcDNwdVY2d1N3QlEtUjRETmRWYTZodnVmTThqUVhfZUdETzlOaXJNUk5EWVkxZjQ4LTlNR0pZZGNFWHA5bG55M2NvU1c5aU1tTnljYk1iVmdPOWZQZnVuMmJTaG5wNmEyT0hGT3JqeG1jS05KQ2NscC1pU3VjM20?oc=5",
    "title": "Usai Divestasi, Prospek UNVR Tergantung Tren Daya Beli",
    "first_seen": "2026-12-07T16:40+07:00"
   },
@@ -757,7 +904,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1ZRc2hMYVQ1aTZpcnFrWmpZaHJmQkRRb05fV1Q2QWVMcGtES3JzbEk2Z09nMEU1MUU3bmE5cHpzLWVsWExLSGtHcGc5Nm1hTU9KYi0yRjBsTENtcHljQU5RQ0xXbzBqOER2MXRhWmptWmdOSHN1RXk2TmxKUVpiMm52SDh4MmhBNTFERnMzd1dMN3A2cTh6R1BDSGNyUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMDVUVDBCV05wbjlQeDJOXzN5M0JQbTFtMS1qNnhOcTFUdV9GMWVzd29nRHctZk9weXVvU3hEZmZYeWlTYW5teDJYaFJSTkpvYkVXVDh0MU80VXczNzVwNXZ0bVF6WHctQ3FOcF9mR1RJYWZBcFNfR3dKWTQwTU5YMk9ucm5OV0lQU3JjYUJNWTJsTmRUSHJMeQ?oc=5",
    "title": "Serok Porsi 2,2%, Pengendali UVCR Borong 43,3 Juta Saham Rp8,66 Miliar",
    "first_seen": "2026-12-07T16:40+07:00"
   },
@@ -966,8 +1113,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "YB Sekuritas",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQVZKZHEtX0FBalhDd2R3U3lGRXBuanZZNDRxdXpxdHkxcWV6SnhPcTJxbkVuOHZTVTQ5TzhtZUxCWWpGWTVYS3p6aWNYNFRjX1J4X2Z6SklvYzdKTkJQN05fS3lhSkl2TXpkNnM5T19jYmRzYnYwNndGLTFhY1BrQnoyUGN4X2d0VW9GY3VuSWhVUXJvcEF6VExYc1ZXbWFGaWh2UzVLWQ?oc=5",
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzNqTE0zdkN3Z1NRYWdGVGFwSHhEOTJ5Y3IxVUN5NGRDNGVuR2pzOWRpTUxsR2JmQXNwa2cwbFdPWEZBLXRZRlE4TGNRRUF4aDQ2aVNLX1Q3OTc4bXlURDRTTUE0ZER0aFBnNmFWQWZSU3pxd1pULVBaQnI1d25EVG5vNzBNSzN6SlZna2gtUW5vdXgxUEVZNC1KUkVqN0ZtSW1KeWZpeHIyU2M?oc=5",
    "title": "Dari Nihil Jadi Pemegang Saham, Direktur IDEA Borong 87.700 Lembar Saham",
    "first_seen": "2026-12-04T20:41+07:00"
   },
@@ -19201,6 +19348,36 @@
   }
  ],
  "net_by_code": {
+  "SRTG": {
+   "net_shares": 9883046500,
+   "net_value": 0.0,
+   "count": 25
+  },
+  "HEAL": {
+   "net_shares": 29680000,
+   "net_value": 0.0,
+   "count": 6
+  },
+  "POLA": {
+   "net_shares": 125000000,
+   "net_value": 0.0,
+   "count": 3
+  },
+  "TRIS": {
+   "net_shares": 3330000,
+   "net_value": 499500000.0,
+   "count": 1
+  },
+  "ARKO": {
+   "net_shares": 30582700,
+   "net_value": 0.0,
+   "count": 11
+  },
+  "BBRI": {
+   "net_shares": 5500000,
+   "net_value": 5940000000.0,
+   "count": 27
+  },
   "SMRA": {
    "net_shares": 440000000,
    "net_value": 0.0,
@@ -19351,11 +19528,6 @@
    "net_value": 0.0,
    "count": 1
   },
-  "SRTG": {
-   "net_shares": 9882211900,
-   "net_value": 0.0,
-   "count": 24
-  },
   "PNBS": {
    "net_shares": 0,
    "net_value": 0.0,
@@ -19375,11 +19547,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 2
-  },
-  "BBRI": {
-   "net_shares": 5500000,
-   "net_value": 5940000000.0,
-   "count": 26
   },
   "GULA": {
    "net_shares": -5380000,
@@ -19465,11 +19632,6 @@
    "net_shares": -70630000,
    "net_value": -883200000.0,
    "count": 7
-  },
-  "ARKO": {
-   "net_shares": 14182700,
-   "net_value": 0.0,
-   "count": 10
   },
   "TINS": {
    "net_shares": 0,
@@ -19596,11 +19758,6 @@
    "net_value": 0.0,
    "count": 1
   },
-  "POLA": {
-   "net_shares": 125000000,
-   "net_value": 0.0,
-   "count": 2
-  },
   "HRUM": {
    "net_shares": 0,
    "net_value": 0.0,
@@ -19720,11 +19877,6 @@
    "net_shares": 6000,
    "net_value": 0.0,
    "count": 3
-  },
-  "HEAL": {
-   "net_shares": 16640000,
-   "net_value": 0.0,
-   "count": 4
   },
   "RGAS": {
    "net_shares": 0,
