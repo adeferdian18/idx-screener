@@ -1,10 +1,262 @@
 {
- "updated": "2026-12-10T07:26+07:00",
+ "updated": "2026-12-10T22:13+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 56
+  "news": 58
  },
  "transactions": [
+  {
+   "id": "31fd279fb5df",
+   "date": "2026-12-10",
+   "code": "LOPI",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": 128700,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 1.88,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmtpMC01VEoyN0V5MzhqbFhuUzVVOEVnYTVYUF9idWFQQm9NZ1lYQlNkb21scXFLVy1EMkhRZGVvVWxMdmp5eUVYbGw0UTlZUlBmOE4zWkZaOVpmWWFMZENjOFBKWFpzMlNPZFhGNXpBTmhGTEZCQ0x1NjAwV2RLSVBWMG1ISkJlWmpZNHU0aUM?oc=5",
+   "title": "Tjeuw Heryanto Jual 128.700 Saham LOPI, Kepemilikan Turun Jadi 1,88%",
+   "first_seen": "2026-12-10T22:13+07:00"
+  },
+  {
+   "id": "528fac71dba5",
+   "date": "2026-12-10",
+   "code": "KDTN",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 2800000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 32.519,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTVtNUlIdXRRSXU1NU0xYXZWbTdDWW1HTkotMWtNcjJrWmFNTTlkMlFTbGZXLXNKT2EzV1lnQ3NPQU03SHU4SEV1QUV0bFBOamR6VXBrMm9sV1pDRE5FY2FOd3hVbHZsNjVGRTRIY2xBampRNTFQZVBkYVJNVjJDWVlRcUdvaXllaDZ1UHgtRUgwcVp2Y012N0xwRQ?oc=5",
+   "title": "Putrasakti Mandiri Borong 2,8 Juta Saham KDTN, Kepemilikan Naik Jadi 32,519%",
+   "first_seen": "2026-12-10T22:13+07:00"
+  },
+  {
+   "id": "fea59e601282",
+   "date": "2026-12-10",
+   "code": "IMPC",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 1600000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU05NUXlOaHBsTkd2ODlDV0QzTl80enlQdWUzS0RWQzdsc2FjZnRFVzBDMU9iNFo3N1p1TFpuLUdRYVl4bmdSdjNEY2JWaW9BdEE5bDBJeTRFX2x1SWs3MUVLZVppZ2xtNkVpcVZaRV95M1JOODBKX2hVS3pDbzZaU1FUZGtDdVNKRm15dEFlYkpNWXdaR2YtTjJrTXJZdw?oc=5",
+   "title": "Harimas Tunggal Perkasa Borong 1,6 Juta Saham IMPC, Kini Genggam 19,81 Miliar",
+   "first_seen": "2026-12-10T22:13+07:00"
+  },
+  {
+   "id": "f698efa620c9",
+   "date": "2026-12-10",
+   "code": "AKRA",
+   "party": "PT Arthakencana Rayatama",
+   "role": "korporasi",
+   "action": "beli",
+   "shares": 2950000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Stockwatch",
+   "link": "https://stockwatch.id/borong-295-juta-saham-akra-arthakencana-rayatama-kini-kuasai-64685/",
+   "title": "Borong 2,95 Juta Saham AKRA, Arthakencana Rayatama Kini Kuasai 64,685%",
+   "first_seen": "2026-12-10T22:13+07:00"
+  },
+  {
+   "id": "7d0fee84c2a2",
+   "date": "2026-12-10",
+   "code": "OKAS",
+   "party": null,
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": 2000000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOME5ZR3NmeDdnYy1fQWM1ZXEtT2RSaVFIenNxQ1p6c0w4dFh3TU5QTUVxeThXU0FzMUFqbjl1VzNIRTVUa1puOGxCNzRieHF1Y3gzbXRiNlhpcmxvTXhGRTBsb1JKNEFicFp3el9tU1NLZGVLWnI3RDJsYzV5VjRCXzBYNHIyTHRMRlBLekw3R1h1eDZjeFE?oc=5",
+   "title": "Direksi OKAS Naikkan Kepemilikan jadi 2 Juta Saham",
+   "first_seen": "2026-12-10T22:13+07:00"
+  },
+  {
+   "id": "30f51a2e03f2",
+   "date": "2026-12-10",
+   "code": "DGIK",
+   "party": "Jepang",
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "KabarBursa.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREVybFZKbXBuMS15X2tEN2wtM2RYalRBcUI0Nmo5N1BlZjBXcWMyM2ZOM1NJTG5fdEg5NEVNVk1mMU1kMDRsRTh2QzhvMHBSSlNIampzUEpYRDFLeUVIcXR1bVpHZ2FOdHJJckRiaS1XS2hEa0lzbnJkWDU5Ql9oTlJHZ1ZKYmxRQmlqaHFSMERieUxYbVJoUmt6dkRteVd1SmN2NzMtcnpSZ2ZWaGdTQg?oc=5",
+   "title": "Investor Jepang Borong 25 Persen Saham DGIK, GDK Tetap Pegang Kendali",
+   "first_seen": "2026-12-10T22:13+07:00"
+  },
+  {
+   "id": "1dd167cb1332",
+   "date": "2026-12-10",
+   "code": "ABMM",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "MediaKompeten",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3ZDM3Zkc2Uld4VVo2SzFacnMwRWlaMGh1OV9TWEx6aTFmTUlxblUyS0hyQW5Sc0VtOXVxZTNLR29VVTVwbk1Za0pWSV9KNnYzUXVJWUx5X1dSbThsQllZWmZaVENFOTNpdWNLcWNPaFFrbHJSbTVF?oc=5",
+   "title": "Lo Kheng Hong Tambah Kepemilikan Saham ABMM Jadi 5,81 Persen",
+   "first_seen": "2026-12-10T22:13+07:00"
+  },
+  {
+   "id": "78249df54479",
+   "date": "2026-12-10",
+   "code": "ABMM",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PazUxQi1HOXFoX2Jja2VrenRZWDRveXNIbjdWTF9mMG5JWC1XWThGSWJyWHpTdnZxRk9GVG1GOUtZQ3ZPUGNfS0x3SlBxblVycGE4?oc=5",
+   "title": "Lo Kheng Hong Tambah Kepemilikan Saham ABMM",
+   "first_seen": "2026-12-10T22:13+07:00"
+  },
+  {
+   "id": "3f6514abecc8",
+   "date": "2026-12-10",
+   "code": "ABMM",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTUhLUUZqR0pub3YwM2Jidmk3cWZTTXhDbzgtSUtXdmI1NlNhX3lWTXgweTRQdUhQVURhYldfWmMyQ3JoRmtwZTFNWkt4S3Y3RUszTFVINlNqVXdrQ1NUZF9Kcll1Q05OOGlaOGhDVy1od0ZhV0ZxeDFNbFo2dHpQeDJYM0lNNU56VHJrSTNWZ1J2UmVwMGdLVFAwUXo3VWVURk9YYTNGOXVpdEc30gGkAUFVX3lxTE93TU1mVlB4b21OMUZNWjdyUkh3SWFHQVBlSV94MlhjRl94TWk5QkhoZFpNMXBMRkxGQzdXck04MTYtZlAtYlFNanlRdkxlNE1SXzJBMHU3MkhFVHZ2UHM4WkRyOHNtNnVpUUxJQjFCWW5hRmE2Yjk1LVVnNWxUYVVHWURPLWV4ZzMydUpTXzVrVzhLNVd0RVd0X1BJc1J4dWlSdGxU?oc=5",
+   "title": "Lo Kheng Hong Tambah Saham ABMM, Cek Profil Emiten hingga Kinerja Terbaru",
+   "first_seen": "2026-12-10T22:13+07:00"
+  },
+  {
+   "id": "e6d67a8e2b32",
+   "date": "2026-12-10",
+   "code": "NFCX",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Limapagi",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jam1IcXNIbnktRjBGZlVsa1lzeTJEM1NfUlVQaEIyQ1F6X0poTTN0WE9Zb0xuSlFCb3NndF9UM2Q1N1Yta3A3TkI1R3FHc0VPS3ZGNGpFUDN3cG9Xdkpxag?oc=5",
+   "title": "Volta Global Tambah Modal ESB, Kepemilikan NFCX Terdilusi",
+   "first_seen": "2026-12-10T22:13+07:00"
+  },
+  {
+   "id": "94290815374c",
+   "date": "2026-12-10",
+   "code": "ABMM",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "gadget.qoo10.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON0JEbVpjcTZzQVpxTmYzSnZkR0JpRTV2WkswZjhRaGpmRmNtMngwZFZoOHVPWmRGRGcxZFdwVUF4X2J4Znd3R3U4ZlByaWJVNVJkbzh3ZmQySWJEX0s0WlN3NHNDbFhncXNnaHRHU1YzOUphMExlMHh5SWlmZWNRX29hRTFWWUE5?oc=5",
+   "title": "Lo Kheng Hong Tambah Kepemilikan ABMM Menjadi 5,81 Persen",
+   "first_seen": "2026-12-10T22:13+07:00"
+  },
+  {
+   "id": "7ea7ef6fe961",
+   "date": "2026-12-10",
+   "code": "OMED",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 263460000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeFpUdUFGY3lQcUFyWjlNaTBxOWd2bWxncEpJQkg4NVNSaUV2eDRmZEpxQlB2RnozdXVCM2U0NGtGRkdJYWN4NkFkWWZGR1ZRaTRPQUdFcFM3STlVME9ObmJpbUZRUjMzRXpsZlVVOV9JQm8xTVF0ZWZqb0lYTEY3NDlGSGh3ZGtyRGNOSmZSajE3WDNncmhwWmp6QTE?oc=5",
+   "title": "Jemmy Hartanto Tambah Saham OMED Jadi 263,46 Juta Lembar",
+   "first_seen": "2026-12-10T22:13+07:00"
+  },
   {
    "id": "b29d289ad570",
    "date": "2026-12-09",
@@ -211,7 +463,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0xYZHhYNHpraVVrd1k1dURORFBpVENURngtUVVKUWxleVItX3FJa1NneHFwS1ZnQmdnck5CallJWjJVUmpWelFTZVFJWklwZTFtVl9XMVdaN190ZWdoUU1hLVVFZTZQMFFEUG5nY1FwLTl5RS0zeHo2S2FOc1dIRTB1NTZEd0hIQlhOdFdaZVFiSjJPcGQxd180eEU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX21LNDhPekJDZnNXM0ZLT0dLUVZpZUc0dWg5RzA1Q1cwS213UTlrb2d3Q19iZHA0VzVrNGFrOGtlcEpVOEJweDFEVHcwNmpLZ3FXb0JLZkpIR2R4YURqdVdzODdTY1JhOGtqU0dFU3JDY2hCT2JqUTZtQS1fSmxjT2U2N3RXODVXX2l6N25OeHR5OTBpQTF1dmxoTVJ4cDcwa2c?oc=5",
    "title": "Holyhead East dan Akulaku Lepas Saham Trimuda Nuansa (TNCA) jadi Nihil",
    "first_seen": "2026-12-09T04:37+07:00"
   },
@@ -567,8 +819,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Demokratis.co.id",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zaWtZZW9oaHNfZGM4bGVXdmNIYnRjZVlqekhxRjRwYmN1Y2ozbTVZOF9oS181RE5NbjRQcTVTWWw5S3NicXNhUnRPTXNFYkNjNkhJZVB0UGU2eEEtSFpybVl0RUJfb0h5cTI5LTZQd1BPZw?oc=5",
+   "source": "SuaraGarut.ID",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FR1NsaUdKR2ZHbFR3VVVmMENMU3FZdnRNWTZsYWg1WjNvOGJlSnhvMGF4aTV4R2RUY1dUcXYteWV2ZDhtejJTYXJKSWVuTnRac21JSXhfdVJNUDdKa2VYcjB1cllKZUVHWDNBM1Zn?oc=5",
    "title": "Timothy Utama Borong 700.000 Saham Bank Mandiri Senilai Rp 2,78 Miliar",
    "first_seen": "2026-12-08T06:20+07:00"
   },
@@ -840,8 +1092,8 @@
    "after_shares": null,
    "purpose": "divestasi",
    "is_repo": false,
-   "source": "KONTAN",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOby1vNGMxSXk2OUV3SzZqcXJTcDNwdVY2d1N3QlEtUjRETmRWYTZodnVmTThqUVhfZUdETzlOaXJNUk5EWVkxZjQ4LTlNR0pZZGNFWHA5bG55M2NvU1c5aU1tTnljYk1iVmdPOWZQZnVuMmJTaG5wNmEyT0hGT3JqeG1jS05KQ2NscC1pU3VjM20?oc=5",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JVUhyVmhybDVXNTZCV0pDa0g4czdTdGctcUNHTjd3M0o5Q3VSSmVhMmRfQnRmaUZGSGJQaWtJOEMybTJMMlJxQ2NiVHJxbkZ6NHo0NXdYdU5YTmQxdXFJUjN6SjJSUQ?oc=5",
    "title": "Usai Divestasi, Prospek UNVR Tergantung Tren Daya Beli",
    "first_seen": "2026-12-07T16:40+07:00"
   },
@@ -1155,8 +1407,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Pasardana",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcjZuc3Z1MW40d2NPb3ZibG1IYlVMTXE3b0k1N05yZkRrTHRQRXIyUk5oY0JEVE85bENFTkwzVEZXSl9sRFhMMjdPd2F2OUxGTTBzSDQ2cU9jckJQRTE0bFFuSFhLVi00VnFXRDlVTjVyM1Rua3Jic2FEZFpJWjFkVGxhT0sycFg0bXRlWkd0U0lDTTNvUXFDQlBkeS0tX0RqcDBkRlZTMUtPMnBqME1HdlRoSXI0bTMybUVlWU1KN25GYkpFVTloUA?oc=5",
+   "source": "YB Sekuritas",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ3pHbGNIOFVSeGZ5LVFyWjZVRnQxUnRqcGtzV2wyMlRtc2pIT0M0UWc1bGhwa1RlY3R2Q29lTWdtcXNMbmx2RjU4cldnTnZrdW5hbFREZkdnaGFSbjFpLUlUWHNwQkwxZnlscVJuQmdxdWxSZjdJdG0tblp6YmVmY0x0MlB3czB3d0YxYjQ2ckU5RzhCWDRaQXdBZGJBTndTVVZ2dWJfZzBKV1k0QU9zOW1RNTZ3OG9ETDZmWUE1UTJhYmlQ?oc=5",
    "title": "Dirut Ancora Indonesia Resources Mulai Koleksi Saham OKAS, Borong 1 Juta Lembar dalam Dua Hari",
    "first_seen": "2026-12-04T20:41+07:00"
   },
@@ -19369,6 +19621,51 @@
   }
  ],
  "net_by_code": {
+  "LOPI": {
+   "net_shares": 3971300,
+   "net_value": 2900000.0,
+   "count": 4
+  },
+  "KDTN": {
+   "net_shares": 402800000,
+   "net_value": 0.0,
+   "count": 5
+  },
+  "IMPC": {
+   "net_shares": 1728500,
+   "net_value": 0.0,
+   "count": 4
+  },
+  "AKRA": {
+   "net_shares": 21610000,
+   "net_value": 0.0,
+   "count": 10
+  },
+  "OKAS": {
+   "net_shares": 3000000,
+   "net_value": 0.0,
+   "count": 2
+  },
+  "DGIK": {
+   "net_shares": 3407760000,
+   "net_value": 0.0,
+   "count": 12
+  },
+  "ABMM": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 9
+  },
+  "NFCX": {
+   "net_shares": 49000000,
+   "net_value": 0.0,
+   "count": 2
+  },
+  "OMED": {
+   "net_shares": 263460000,
+   "net_value": 0.0,
+   "count": 1
+  },
   "SRTG": {
    "net_shares": 9883046500,
    "net_value": 0.0,
@@ -19529,11 +19826,6 @@
    "net_value": 0.0,
    "count": 2
   },
-  "OKAS": {
-   "net_shares": 1000000,
-   "net_value": 0.0,
-   "count": 1
-  },
   "BUMI": {
    "net_shares": 0,
    "net_value": 0.0,
@@ -19624,11 +19916,6 @@
    "net_value": 473000.0,
    "count": 5
   },
-  "AKRA": {
-   "net_shares": 18660000,
-   "net_value": 0.0,
-   "count": 9
-  },
   "DEWA": {
    "net_shares": 3137760000,
    "net_value": 0.0,
@@ -19643,11 +19930,6 @@
    "net_shares": -3248600,
    "net_value": 0.0,
    "count": 22
-  },
-  "DGIK": {
-   "net_shares": 3407760000,
-   "net_value": 0.0,
-   "count": 11
   },
   "FOLK": {
    "net_shares": -70630000,
@@ -19688,11 +19970,6 @@
    "net_shares": 6740000,
    "net_value": 0.0,
    "count": 1
-  },
-  "KDTN": {
-   "net_shares": 400000000,
-   "net_value": 0.0,
-   "count": 4
   },
   "ENRG": {
    "net_shares": -533150000,
@@ -19753,11 +20030,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 1
-  },
-  "IMPC": {
-   "net_shares": 128500,
-   "net_value": 0.0,
-   "count": 3
   },
   "INDF": {
    "net_shares": 3350000,
@@ -20084,11 +20356,6 @@
    "net_value": 0.0,
    "count": 1
   },
-  "LOPI": {
-   "net_shares": 4100000,
-   "net_value": 2900000.0,
-   "count": 3
-  },
   "MAPI": {
    "net_shares": 0,
    "net_value": 0.0,
@@ -20116,11 +20383,6 @@
   },
   "KKGI": {
    "net_shares": 0,
-   "net_value": 0.0,
-   "count": 1
-  },
-  "NFCX": {
-   "net_shares": 49000000,
    "net_value": 0.0,
    "count": 1
   },
@@ -20163,11 +20425,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 1
-  },
-  "ABMM": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 5
   },
   "EMTK": {
    "net_shares": 0,
