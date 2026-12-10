@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T04:32+07:00",
+"updated": "2026-12-10T07:18+07:00",
 "rows": [
 {
 "kode": "AADI",
@@ -839,6 +839,11 @@
 {
 "kode": "BUAH",
 "nama": "PT Segar Kumala Indonesia Tbk",
+"sektor": "Distribution Services"
+},
+{
+"kode": "BUAT",
+"nama": "PT Bumi Atsiri Prima Tbk",
 "sektor": "Distribution Services"
 },
 {
@@ -3930,6 +3935,11 @@
 "kode": "TRUE",
 "nama": "PT Triniti Dinamik Tbk",
 "sektor": "Finance"
+},
+{
+"kode": "TRUK",
+"nama": "PT Guna Timur Raya Tbk",
+"sektor": "Transportation"
 },
 {
 "kode": "TRUS",
