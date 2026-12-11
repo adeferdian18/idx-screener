@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T07:18+07:00",
+"updated": "2026-12-11T09:50+07:00",
 "rows": [
 {
 "kode": "AADI",
@@ -100,11 +100,6 @@
 "kode": "AISA",
 "nama": "PT FKS Food Sejahtera Tbk Class A",
 "sektor": "Consumer Non-Durables"
-},
-{
-"kode": "AKKU",
-"nama": "PT Anugerah Kagum Karya Utama Tbk",
-"sektor": "Consumer Services"
 },
 {
 "kode": "AKPI",
@@ -1435,11 +1430,6 @@
 "kode": "FILM",
 "nama": "PT MD Entertainment Tbk",
 "sektor": "Consumer Services"
-},
-{
-"kode": "FIRE",
-"nama": "PT Alfa Energi Investama Tbk",
-"sektor": "Energy Minerals"
 },
 {
 "kode": "FISH",
@@ -2927,11 +2917,6 @@
 "sektor": "Consumer Services"
 },
 {
-"kode": "PANS",
-"nama": "PT Panin Sekuritas Tbk",
-"sektor": "Finance"
-},
-{
 "kode": "PART",
 "nama": "PT Cipta Perdana Lancar Tbk",
 "sektor": "Producer Manufacturing"
@@ -3875,11 +3860,6 @@
 "kode": "TOTL",
 "nama": "PT Total Bangun Persada Tbk",
 "sektor": "Industrial Services"
-},
-{
-"kode": "TOTO",
-"nama": "PT Surya Toto Indonesia Tbk",
-"sektor": "Producer Manufacturing"
 },
 {
 "kode": "TOWR",

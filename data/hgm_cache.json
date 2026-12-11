@@ -52,7 +52,7 @@
 "penjualan": false,
 "margin": true
 },
-"diambil": "2026-12-04"
+"diambil": "2026-12-11"
 },
 "ARNA": {
 "status": "data kurang",
@@ -810,7 +810,7 @@
 "status": "data kurang",
 "skor": null,
 "kuartal": "2026-09",
-"diambil": "2026-12-04"
+"diambil": "2026-12-11"
 },
 "PSAB": {
 "status": "sebagian",
@@ -885,7 +885,7 @@
 "TMPO": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-11-10"
+"diambil": "2026-12-11"
 },
 "ERAL": {
 "status": "sebagian",
@@ -1025,7 +1025,7 @@
 "status": "data kurang",
 "skor": null,
 "kuartal": "2026-09",
-"diambil": "2026-12-04"
+"diambil": "2026-12-11"
 },
 "INOV": {
 "status": "data kurang",
@@ -1041,17 +1041,17 @@
 "status": "data kurang",
 "skor": null,
 "kuartal": "2026-09",
-"diambil": "2026-12-04"
+"diambil": "2026-12-11"
 },
 "NASI": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-12-04"
+"diambil": "2026-12-11"
 },
 "VOKS": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-12-04"
+"diambil": "2026-12-11"
 },
 "DGNS": {
 "status": "data kurang",
@@ -1102,5 +1102,11 @@
 "status": "data kurang",
 "skor": null,
 "diambil": "2026-12-10"
+},
+"TEBE": {
+"status": "data kurang",
+"skor": null,
+"kuartal": "2026-09",
+"diambil": "2026-12-11"
 }
 }
