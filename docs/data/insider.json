@@ -1,10 +1,241 @@
 {
- "updated": "2026-12-11T09:57+07:00",
+ "updated": "2026-12-11T23:16+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 55
+  "news": 61
  },
  "transactions": [
+  {
+   "id": "2e3542eeb830",
+   "date": "2026-12-11",
+   "code": "NAYZ",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": 23400000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 4.79,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdGx6MWJNLXplTmdvSm03UlJKak1pSGRVWmp6d3haeGlCVDhhem02ckNBN3YtNHBTSkh5QU00T1VlNjlTMGVpWDdxVmdsU0ZuOWh6czluQ1BoM0JPWjNubHRCLVRwTGhKYmRsbTBsTlU2UXdJamYxMVB2THJRX19OaXlheVd3d1M1UE1Ea2V1QmtIMWd2cExV?oc=5",
+   "title": "CGS International Jual 23,4 Juta Saham NAYZ, Kepemilikan Turun Jadi 4,79%",
+   "first_seen": "2026-12-11T23:16+07:00"
+  },
+  {
+   "id": "2429b4110357",
+   "date": "2026-12-11",
+   "code": "EMAS",
+   "party": "Santoso Kartono",
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": 450000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "investasi",
+   "is_repo": false,
+   "source": "Stockwatch",
+   "link": "https://stockwatch.id/komisaris-emas-santoso-kartono-borong-450-ribu-saham-investasi-rp221-miliar/",
+   "title": "Komisaris EMAS Santoso Kartono Borong 450 Ribu Saham, Investasi Rp2,21 Miliar",
+   "first_seen": "2026-12-11T23:16+07:00"
+  },
+  {
+   "id": "4897e122eca8",
+   "date": "2026-12-11",
+   "code": "TAPG",
+   "party": "George Oetomo Tak Henti",
+   "role": "individu5",
+   "action": "beli",
+   "shares": 620000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbGJiTlpVQjZ4OGFRRk5OQ2JrTzdWcEtIaF9STG1FSWJCVy1vaFpmbEVvblFtc2djaXFFNVlrWkx5b0c5VmxrVmpOXzE5ZzhCcmN1cTM4OGQxMFg2RENVQjJwWDhzZGFvdnNzUmw0c2I2OFlWRmhKaWEybUJmM3E3VmI3Y29xX0JVT012N0NIcllnQ25aTFZETHZzemY5Q2hIa000dUcyRG5sSHNXZ2VoR2dB?oc=5",
+   "title": "Bos TAPG George Oetomo Tak Henti Borong Saham, Tambah Koleksi 620.000 Lembar",
+   "first_seen": "2026-12-11T23:16+07:00"
+  },
+  {
+   "id": "bf14a82bf171",
+   "date": "2026-12-11",
+   "code": "BMAS",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 299000000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemFiNWJYNTZHejVqQU9mZ0FWQVVjU3ZydnZMOFZ1QzFIeVFEcFZLOVQ5c1RGV2pCZXNaWTN0cXotTEsyRVhwRWw1VVNCX2dLazZuSk1LNjBGZ3FjcVZab2ticVZwckcwTk1OdWVHN0F3THhjVVNVZ1FuNnNyNzBLd0pOd3djMEdOdGk4QmVvaw?oc=5",
+   "title": "Kasikorn Vision borong 299 juta saham BMAS",
+   "first_seen": "2026-12-11T23:16+07:00"
+  },
+  {
+   "id": "6745f4f25716",
+   "date": "2026-12-11",
+   "code": "TLKM",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "KONTAN",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWG9JTWwyazdDQ1BIUm5OYXZuYWQ0VmRMUHI2Y3R1Wjc1cTd6U3l5SzNaOG54b09yMG0zV3lLTjFVNnYwMm03bnZTUDBrVEd6eE1yaG9EM2l5Q1FQZ1Z6NmVFbUFEVVBrMUFhdmZmT3BHZWU0VXNBVDdHd3NoSU5weU1BaFNxNm4tTUN1UHR0NWZGeGJCNE0ySTd2NkNhOTh3dndCZm9QMmJSZENEd3JjbkhB?oc=5",
+   "title": "Asing Mulai Borong TLKM Usai Tekanan Jual Sejak September, Harga Masih Sideways",
+   "first_seen": "2026-12-11T23:16+07:00"
+  },
+  {
+   "id": "6e42152047f3",
+   "date": "2026-12-11",
+   "code": "BMRI",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDFlSWNpU0YxQng3Wm52djJua2RYTGQ0ZTJfd1JLYXRURlFmc2hiUmFvV3h1MjY2NDRmdnBOSU93MHBLRHVDd3BhZkxSRElueFRrZjZ1UFdqZGU1Y21zdlh2UzIybXdkdzV1SHhIUS1tYlVrRVJMeGphUnB4ZWMtZWxqakwxVXpYRVlOY000ekVIZDUtVWRXN0dLQy04SEXSAZcBQVVfeXFMT3NGbF9Zb3cyQ1Y5cHF3Q2ZkQkVsTTh6b0NyQUloZUswTmlMT2lPeWpldFFHVDdUZnd3UnptbUZET1pzem9zcUJDWmtDVnhuSExSbTZtdEdXalhkNXZSWUVEZWdnbWRjMS1MS1E3UHBnNGFwMWNoamFIODYtWkpNTjdsWmh1LUhCejA4YzZyVnZoTEwwcERINA?oc=5",
+   "title": "Asing Ramai Jual Saham BMRI, BBRI, dan BBNI, BBCA Justru Diborong",
+   "first_seen": "2026-12-11T23:16+07:00"
+  },
+  {
+   "id": "9e4d0ee4bf4b",
+   "date": "2026-12-11",
+   "code": "AKPI",
+   "party": "Argha Karya Prima",
+   "role": "direksi_komisaris",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlppR3RmWFpLeWx5ZTNjOF8xMHpJR1FTWEFVN0VOd3JhT0U2OVZXV2ZOUDVuQ3JESWMyaUp3NHhSZzlBN29RX1VtMXVLcHNwY1I0RE8yV1VhWTg2Y2xndmNGWEJZUU1INllib1pSTndJZlZCX2JYOGJVMG9DaFF6MFBxejJuNTVVd0ZKSEw5dVRodjZHM2ZIVjVGWXU?oc=5",
+   "title": "Kurangi Porsi, Komisaris Argha Karya Prima (AKPI) Ini Jual Sahamnya",
+   "first_seen": "2026-12-11T23:16+07:00"
+  },
+  {
+   "id": "2f16637708fa",
+   "date": "2026-12-11",
+   "code": "HEAL",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "KONTAN",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWZsMHVBYkJnemhWb2dJWmg2WWJVN3JRN0FjUTdtOGlGX2VXdS0wSFZZXzVmS2hvaXVxNHNFVjB2dWNtMUpVaUpGbUtzdmFWeGcwNUV6c1JBWXYxNlc1RG0zbU80MG11dFV6ZUllSGZGYURla2V3cW9YQVU5bDNqN2hGLW9Xa0hRMHA3ZHZHMUZENzY1bFVDTF9LTUpzZ29QTVpHRGRqMHZTMmE1QzEw?oc=5",
+   "title": "Saham Diborong Hasmoro, Cek Profil HEAL, Lini Bisnis, dan Kinerja Terbarunya",
+   "first_seen": "2026-12-11T23:16+07:00"
+  },
+  {
+   "id": "c623dc8ea845",
+   "date": "2026-12-11",
+   "code": "NAYZ",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": 23400000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjFnaFdROXh3TWltSmRjVjY5MUh0Z1FuYk5taXY5NXVGZ096MFFJRW5YWS1HNkY3Q3QwbmQyU2FsN21KUnhBaXFkeEwwdlc1ZjJncWZkTXZzMWlGZW1STEVLTE0tc0Z3LVlnbDdpZmhvUHpOYW9Jd192VnQwWlRFelNGTUhWdTljdlpiU0FURmpUTE5QTFBmRnVsNlk0Q20wdnBoRXRCNEhzTTFkZDhZMGFDWQ?oc=5",
+   "title": "Lepas 23,4 Juta Saham NAYZ, Kepemilikan CGS International Tergerus di Bawah 5%",
+   "first_seen": "2026-12-11T23:16+07:00"
+  },
+  {
+   "id": "2364c1bc0b88",
+   "date": "2026-12-11",
+   "code": "BBRI",
+   "party": "Asing",
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tNGNiWjNCQ2VQNmoxWDVaS0hZYmE5Y0xLX2RuVkx6VXRHaTV4WDdzZjc1UDN3Q2laQXFtTWhpejFNRmRRYjBzbUNrbGNvSkd6d1MwSzNyUmlvb2JSNWYwdVFjOHdCOG9JLVg0?oc=5",
+   "title": "Investor Asing Lepas Saham BBRI Rp180,8 Miliar pada 11 Desember 2026",
+   "first_seen": "2026-12-11T23:16+07:00"
+  },
+  {
+   "id": "29d837d8f48a",
+   "date": "2026-12-11",
+   "code": "BBRI",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "MediaKompeten",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zd0x4WnNPNU1zcUgwaXZ6TXc4UC1RdTRBX05SY20tVUViSzU4YnFZNndMOHJGWFRGOE9BMEx3OGZZbU5qM3EzNUlBZktxY01PVnlYU3gzSno0RWRydUYxU3FNNWFtTm5LbEtyOW1fOWVwQ2N0eGc?oc=5",
+   "title": "Asing Lepas Saham BBRI Rp180,8 Miliar pada 11 Desember 2026",
+   "first_seen": "2026-12-11T23:16+07:00"
+  },
   {
    "id": "7d0e2774410b",
    "date": "2026-12-11",
@@ -189,8 +420,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "MediaKompeten",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3ZDM3Zkc2Uld4VVo2SzFacnMwRWlaMGh1OV9TWEx6aTFmTUlxblUyS0hyQW5Sc0VtOXVxZTNLR29VVTVwbk1Za0pWSV9KNnYzUXVJWUx5X1dSbThsQllZWmZaVENFOTNpdWNLcWNPaFFrbHJSbTVF?oc=5",
+   "source": "Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55bXVtcXdWaGl6UEZYckZpanczbUVudXNNbVFpd2kyRUZsTUoyX0xwVlljeklLV252SkRBejhHS3lCQ2psTFNjQmg2OTROclJVd3BrYldXazNnU3c1ODYzSVpLYUMxTUk?oc=5",
    "title": "Lo Kheng Hong Tambah Kepemilikan Saham ABMM Jadi 5,81 Persen",
    "first_seen": "2026-12-10T22:13+07:00"
   },
@@ -651,8 +882,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Pasardana",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYWxqNXdWRGF4VUQxYjh6cUIxd3dydlZhX1h1UU5Sak44SzJiaXQtVkpNbEc2N0VNSFZzRGhreklpZnhvYzdlT3FZclhPUlBYSDhadkxyc3JSVmFOTGJRdXdWR3ZTN21UamwxRTlDamxLcXNzT0QydTlVT3Q4MEFna1J3dTlHU1FNMWxnX1F0Zm5MX1hRYzJlT0xFb3d3cUxqSG0yX3lTbi1SZS1PMzgxV2NIZVlmYkRTYUlpUHhObTVfMEF2?oc=5",
+   "source": "YB Sekuritas",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUV4R2E0SzFkd040d3pfZnlyQ1VONDBoTlhuUTh5S0R3UGF6UTFuajVtenJDQ2NhbVJtM0dWaURidkctek9rXzdpRnpLYWVUT3puUG8tRV8xb1lUT0pCV3Y3bjRNeTJtM25SbkpDcElKZDJSUlNPZDA0amNhU1RGNy1rN25ja05xR1hNNVpRcmdMNFBUcUFZa2dOUk9SOEV6czFoU3ZQVjljYV9JNml2d2Nxd2FGQ2VnMV9WWGl6OXI?oc=5",
    "title": "Borong 62,79 Juta Saham RELF dalam Dua Hari, Komisaris Utama Perbesar Kepemilikan Jadi 4,44%",
    "first_seen": "2026-12-08T18:47+07:00"
   },
@@ -1092,8 +1323,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1abTI5SkthX0JpNmFpTEl2elZlYXhZVi1RUWRhcnk4dERhVlBMOGljRVhKaVFQTzdQbUVNakRseVBBNS03Y0xMclJ3WFBabm4yZWow?oc=5",
+   "source": "SuaraGarut.ID",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFeElWRnE2S0NUOHgzRXV6bGQ3b3hPWXNTRlNtcGIyRmRZQ0k1S2hibVdIT2NsOW5KeVNSbkR0X0dvWXUxdHBBVkRaLV9RNFYtX1RPZHR1NlROUTBk?oc=5",
    "title": "Asing Lepas Saham BBCA BBRI dan BMRI Senilai Rp101,83 Miliar",
    "first_seen": "2026-12-07T16:40+07:00"
   },
@@ -19684,10 +19915,50 @@
   }
  ],
  "net_by_code": {
+  "NAYZ": {
+   "net_shares": 48480000,
+   "net_value": 0.0,
+   "count": 6
+  },
+  "EMAS": {
+   "net_shares": 450000,
+   "net_value": 0.0,
+   "count": 1
+  },
+  "TAPG": {
+   "net_shares": 56660500,
+   "net_value": 0.0,
+   "count": 7
+  },
+  "BMAS": {
+   "net_shares": 299000000,
+   "net_value": 0.0,
+   "count": 1
+  },
+  "TLKM": {
+   "net_shares": 279350000,
+   "net_value": 0.0,
+   "count": 17
+  },
   "BMRI": {
    "net_shares": 2829100,
    "net_value": 0.0,
-   "count": 27
+   "count": 28
+  },
+  "AKPI": {
+   "net_shares": -3248600,
+   "net_value": 0.0,
+   "count": 23
+  },
+  "HEAL": {
+   "net_shares": 29680000,
+   "net_value": 0.0,
+   "count": 7
+  },
+  "BBRI": {
+   "net_shares": 5500000,
+   "net_value": 5940000000.0,
+   "count": 29
   },
   "BBCA": {
    "net_shares": 0,
@@ -19744,11 +20015,6 @@
    "net_value": 0.0,
    "count": 25
   },
-  "HEAL": {
-   "net_shares": 29680000,
-   "net_value": 0.0,
-   "count": 6
-  },
   "POLA": {
    "net_shares": 125000000,
    "net_value": 0.0,
@@ -19763,11 +20029,6 @@
    "net_shares": 30582700,
    "net_value": 0.0,
    "count": 11
-  },
-  "BBRI": {
-   "net_shares": 5500000,
-   "net_value": 5940000000.0,
-   "count": 27
   },
   "AADI": {
    "net_shares": 261780000,
@@ -19868,11 +20129,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 6
-  },
-  "TLKM": {
-   "net_shares": 279350000,
-   "net_value": 0.0,
-   "count": 16
   },
   "WINR": {
    "net_shares": -32750000,
@@ -19989,11 +20245,6 @@
    "net_value": 0.0,
    "count": 45
   },
-  "AKPI": {
-   "net_shares": -3248600,
-   "net_value": 0.0,
-   "count": 22
-  },
   "FOLK": {
    "net_shares": -70630000,
    "net_value": -883200000.0,
@@ -20069,20 +20320,10 @@
    "net_value": 2178000000.0,
    "count": 5
   },
-  "NAYZ": {
-   "net_shares": 95280000,
-   "net_value": 0.0,
-   "count": 4
-  },
   "JECX": {
    "net_shares": 25620000,
    "net_value": 0.0,
    "count": 7
-  },
-  "TAPG": {
-   "net_shares": 56040500,
-   "net_value": 0.0,
-   "count": 6
   },
   "AXIO": {
    "net_shares": 22300000,
