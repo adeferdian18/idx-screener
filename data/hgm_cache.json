@@ -670,7 +670,7 @@
 "status": "data kurang",
 "skor": null,
 "kuartal": "2026-09",
-"diambil": "2026-12-07"
+"diambil": "2026-12-15"
 },
 "ITMG": {
 "status": "kuat",
@@ -702,7 +702,7 @@
 "penjualan": false,
 "margin": true
 },
-"diambil": "2026-12-07"
+"diambil": "2026-12-15"
 },
 "SRTG": {
 "status": "data kurang",
@@ -960,7 +960,7 @@
 "status": "data kurang",
 "skor": null,
 "kuartal": "2026-09",
-"diambil": "2026-12-07"
+"diambil": "2026-12-15"
 },
 "PBID": {
 "status": "data kurang",
@@ -1068,13 +1068,13 @@
 "status": "data kurang",
 "skor": null,
 "kuartal": "2026-09",
-"diambil": "2026-12-07"
+"diambil": "2026-12-15"
 },
 "CFIN": {
 "status": "data kurang",
 "skor": null,
 "kuartal": "2026-09",
-"diambil": "2026-12-07"
+"diambil": "2026-12-15"
 },
 "DKFT": {
 "status": "sebagian",
@@ -1090,7 +1090,7 @@
 "penjualan": false,
 "margin": true
 },
-"diambil": "2026-12-07"
+"diambil": "2026-12-15"
 },
 "BEKS": {
 "status": "data kurang",
@@ -1108,5 +1108,21 @@
 "skor": null,
 "kuartal": "2026-09",
 "diambil": "2026-12-11"
+},
+"INPS": {
+"status": "kuat",
+"skor": 3,
+"kuartal": "2026-09",
+"laba_yoy": 3.9788,
+"penjualan_yoy": 0.6014,
+"margin": 0.0602,
+"margin_lalu": 0.0194,
+"akselerasi": null,
+"cek": {
+"laba": true,
+"penjualan": true,
+"margin": true
+},
+"diambil": "2026-12-15"
 }
 }

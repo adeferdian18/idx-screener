@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T09:44+07:00",
+"updated": "2026-12-15T13:56+07:00",
 "rows": [
 {
 "kode": "AADI",
@@ -175,6 +175,11 @@
 "kode": "AMRT",
 "nama": "PT Sumber Alfaria Trijaya",
 "sektor": "Retail Trade"
+},
+{
+"kode": "ANDA",
+"nama": "PT Andalan Artha Primanusa Tbk",
+"sektor": "-"
 },
 {
 "kode": "ANDI",
@@ -1238,7 +1243,7 @@
 },
 {
 "kode": "DOOH",
-"nama": "PT Era Media Sejahtera Tbk",
+"nama": "PT Nexora Energy Infrastructure Tbk",
 "sektor": "Commercial Services"
 },
 {
@@ -2612,11 +2617,6 @@
 "sektor": "Process Industries"
 },
 {
-"kode": "MORA",
-"nama": "PT Ekamas Mora Republik Tbk",
-"sektor": "Communications"
-},
-{
 "kode": "MPIX",
 "nama": "PT Mitra Pedagang Indonesia Tbk",
 "sektor": "Commercial Services"
@@ -2915,6 +2915,11 @@
 "kode": "PANR",
 "nama": "PT Panorama Sentrawisata Tbk",
 "sektor": "Consumer Services"
+},
+{
+"kode": "PANS",
+"nama": "PANIN SEKURITAS",
+"sektor": "Finance"
 },
 {
 "kode": "PART",
@@ -3860,6 +3865,11 @@
 "kode": "TOTL",
 "nama": "PT Total Bangun Persada Tbk",
 "sektor": "Industrial Services"
+},
+{
+"kode": "TOTO",
+"nama": "SURYA TOTO INDONESIA TBK PT",
+"sektor": "Producer Manufacturing"
 },
 {
 "kode": "TOWR",
