@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T13:56+07:00",
+"updated": "2026-12-16T11:32+07:00",
 "rows": [
 {
 "kode": "AADI",
@@ -179,7 +179,7 @@
 {
 "kode": "ANDA",
 "nama": "PT Andalan Artha Primanusa Tbk",
-"sektor": "-"
+"sektor": "Energy Minerals"
 },
 {
 "kode": "ANDI",
@@ -2918,7 +2918,7 @@
 },
 {
 "kode": "PANS",
-"nama": "PANIN SEKURITAS",
+"nama": "PT Panin Sekuritas Tbk",
 "sektor": "Finance"
 },
 {
@@ -3868,7 +3868,7 @@
 },
 {
 "kode": "TOTO",
-"nama": "SURYA TOTO INDONESIA TBK PT",
+"nama": "PT Surya Toto Indonesia Tbk",
 "sektor": "Producer Manufacturing"
 },
 {
