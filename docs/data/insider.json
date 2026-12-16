@@ -1,28 +1,91 @@
 {
- "updated": "2026-12-16T19:12+07:00",
+ "updated": "2026-12-17T02:42+07:00",
  "sources": {
   "idx": "blocked",
   "news": 88
  },
  "transactions": [
   {
-   "id": "538a6e3de782",
+   "id": "8be8b82d6763",
    "date": "2026-12-16",
-   "code": "NAYZ",
-   "party": null,
-   "role": "korporasi",
-   "action": "jual",
-   "shares": 150000000,
+   "code": "WINS",
+   "party": "Sugiman Layanto Pertebal Kepemilikan",
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": 70000000,
    "price": null,
    "value": null,
-   "before_pct": 19.11,
-   "after_pct": 13.23,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "pasardana.id",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZmx6MnE0Qkk4Yi1Jd0NOZURwZ3NNN1AyS3J6bmZNSlhoREJYN084UE1uT0NkVzFtVFZEdUlTblM2STFGMm1oNTdXUGlMN1ctNGdLNTBVQzVVajIyQjFHYlppWjB3czB5dzQxb3VlNVpld1JOU2tPS2t3Q2U4dnFFYkk3NTFyVXZjLUVLTVZOUlVRZnVMdHRkQmFUTUw1UU9lTXZmVjZxSWR4ai1tWkdQNDBfRFpxRUJUa3BZ?oc=5",
+   "title": "Borong 70 Juta Saham WINS, Dirut Sugiman Layanto Pertebal Kepemilikan Jadi 8 Persen",
+   "first_seen": "2026-12-17T02:42+07:00"
+  },
+  {
+   "id": "0d92a5ad10e9",
+   "date": "2026-12-16",
+   "code": "SOHO",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
    "before_shares": null,
    "after_shares": null,
    "purpose": "divestasi",
    "is_repo": false,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/asia-intrainvesta-jual-150-juta-saham-nayz-rp375-miliar-sisa-kepemilikan-1323/",
+   "source": "SWA.co.id",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLTFkOTlBaUtZMTlyVXF4UVg5ZGNsVy1NZkQ4eTVRUHJ1WExwV0ZIcGFOWktPVDgxMXZZdUk0Mldoa2tWMDZaOXBBaUo0d3lobGZKOVgwVG9KMmsteEJtekRtanc1R0hwRENvWVgxOEpaOUZhbXBaS0pnaXBQWFg4VVJoTHlVdmdTSnFya2JhaE5kUmxNMGN0Y0lpMXpvVzdqZWJzV2VmY1haNzZ5UmIxdEl3?oc=5",
+   "title": "Soho Global Investment Beli Rp1,83 Triliun Saham SOHO, Tiberias 96 Divestasi Rp1,42 T!",
+   "first_seen": "2026-12-17T02:42+07:00"
+  },
+  {
+   "id": "76bbcadcc2e4",
+   "date": "2026-12-16",
+   "code": "SOHO",
+   "party": "Baru Serok",
+   "role": "individu5",
+   "action": "jual",
+   "shares": 1900000000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "pasardana.id",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1pTa3o4V3ZoY2ZXS3lINXl5ekgwMEg4T19zdUxNSG9KcWlzeVgtSVRFSFlVUUFpYTJRS3pHeDNEZmhCajY4TXBheTZvQTBNTUtjVXcwaVVtYW5XT3d5RXBmS3V0c2VMUGY0OWZTbENuYjNxTlNDbEFLcUdMYmFLeXAtZVBHQ3JqMVNoOGJUNVdMTFc4a3NCdkJHLWZDSm4xR3BLalRyNA?oc=5",
+   "title": "Tiberias Divestasi Saham SOHO, Investor Baru Serok 1,9 Miliar Lembar",
+   "first_seen": "2026-12-17T02:42+07:00"
+  },
+  {
+   "id": "538a6e3de782",
+   "date": "2026-12-16",
+   "code": "NAYZ",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": 150000000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ21YRnJ3Zzk4NDRzZWk5MWJyeWhPWExsYkNHeWp1NmZlc1BGTU9TNlFtZDBrSVdmU2NpaGl5TkxYUFNmdldhZDQwX0s3Vmd0ZjJTZDVUQTVnQXNsWG4ydkYtWlNuQ3N5LTRnSFBRMG5XdjVselVYSTlDNHZQTFQ3LTZhemJCVW9VaTVic1NmZC11M2pydUFLbXd2VElSbTZSMGc?oc=5",
    "title": "Asia Intrainvesta Jual 150 Juta Saham NAYZ Rp3,75 Miliar, Sisa Kepemilikan 13,23%",
    "first_seen": "2026-12-16T19:12+07:00"
   },
@@ -30,20 +93,20 @@
    "id": "d46d7c60cf18",
    "date": "2026-12-16",
    "code": "ATLA",
-   "party": "PT Kustodian Sentral Efek Indonesia",
-   "role": "direksi_komisaris",
+   "party": null,
+   "role": "individu5",
    "action": "jual",
    "shares": 10000000,
-   "price": 16.0,
-   "value": 160000000.0,
+   "price": null,
+   "value": null,
    "before_pct": null,
    "after_pct": 37.46,
    "before_shares": null,
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/rudi-sutantra-jual-10-juta-saham-atla-kepemilikan-turun-jadi-3746/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZExjSXRXUEFyTDhRUWs1WFlsVUtlejl1VnpfaGQ1TTZqczh6bW9qZmJsbWM3dEFiOXBjampXSGlXZ0Frelh5cjMzOGt4UG04VHhxWnExcTZpQlZ6WkR4LWpQZUlwRHJpeHBBRmV1WGtiVHZGT3B2SnVNRllGMHJnd0dSSHZzWW5hQnhJbzE3Q1FMUQ?oc=5",
    "title": "Rudi Sutantra Jual 10 Juta Saham ATLA, Kepemilikan Turun Jadi 37,46%",
    "first_seen": "2026-12-16T19:12+07:00"
   },
@@ -106,7 +169,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "pasardana.id",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMXpTS2QwX25MaWNyUFM0cGV3LUlDM3l3UXk1c0ozd1NOYTBGMnYxTWdKVV9PRDVoOV9JNGZ2TWt4UzEwbzhKYlYwQjdKcDc1a185aFNjdW1fT3IzbF9QOXpKUUxSVzh6amRyUkVFRXhiekJISE9IUUlPZTNuTWd4b002cEN4Q3hzN3RZY0cteV9YcnJ6NmtieFdRZ0VIb0R0OXI0a01B?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOFFLQ3ByNjMyX2M5T2Vld2Jnc19GdzlVVm1uemFTTTRNZ2prTnc1dVE3djJlaDFIWDV5aWVYNVV5LTBRVEt5UEk5N0lTUXlEYmdHaUxoM0FnUkNWb1lvenNmU2dDTWJQMHZranBFUVBYTXRXc1dBaFlBYmRnLXR0WU5hb1FEM2l2WkxpUE1hUURyOVRCS0Z0WW5KdzVGcEwzbGkwTlRB?oc=5",
    "title": "Henry Liem Kembali Jual Saham AKPI, Kepemilikan Kini Tersisa 0,0385%",
    "first_seen": "2026-12-16T19:12+07:00"
   },
@@ -127,7 +190,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "pasardana.id",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObk90MDdBYlMzUjZhXzk0ckpKS1dMdTY2U2dHbTVGdFhIOWhCMklvT1J4LTBrSk5lTHhlWlpMYTZhbE1JN05GWWtEcFgwZmlBbThWenBoQ3VZMVBLWlQ2ZUlnSHBWWGw1VkoxZVpWcFY2TEdLT0NueFhSYWVJc3ppNWpSejNzZ0N5Ml9aMjV3UlFIV01vRW53cElEZzJXbjBrNkFkWlY2ZGx2b2lzcXpkU1JMVm1IY25HelE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMFRWVVhET2xEdGFmTXVraVF5ZjJtcURwd0JOdnBkTFpoQ1hnWmJDZmpJMGt1c0tXUFJKNXZHbEtLVXFsWXM3cDd6dTQtcTZMeHR2SjlpRUxDVFZQRkpUVnphb2t0V3gwaFFxd0dDNEtDTDVuVGRlbUEtWjZPa0tZOEhMQW51R09JZGliVWRYR2d6cFpPMHBmeE9WWmlWRWtYcDlqUFNyZVVRUnMzczl0SWptZGRKNE1udEE?oc=5",
    "title": "Sentra Investa Maksima Lepas Saham BMBL di Harga Rp28–Rp29, Kepemilikan Tetap 8,47%",
    "first_seen": "2026-12-16T19:12+07:00"
   },
@@ -21721,6 +21784,16 @@
   }
  ],
  "net_by_code": {
+  "WINS": {
+   "net_shares": 77000000,
+   "net_value": 0.0,
+   "count": 2
+  },
+  "SOHO": {
+   "net_shares": -1900000000,
+   "net_value": 0.0,
+   "count": 5
+  },
   "NAYZ": {
    "net_shares": -101520000,
    "net_value": 0.0,
@@ -21728,7 +21801,7 @@
   },
   "ATLA": {
    "net_shares": -291500000,
-   "net_value": -1050000000.0,
+   "net_value": -890000000.0,
    "count": 14
   },
   "BMRI": {
@@ -21750,11 +21823,6 @@
    "net_shares": 130460000,
    "net_value": 0.0,
    "count": 3
-  },
-  "WINS": {
-   "net_shares": 7000000,
-   "net_value": 0.0,
-   "count": 1
   },
   "PTRO": {
    "net_shares": 23140000,
@@ -21910,11 +21978,6 @@
    "net_shares": 102350000,
    "net_value": 0.0,
    "count": 6
-  },
-  "SOHO": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 3
   },
   "BBRI": {
    "net_shares": 5500000,
