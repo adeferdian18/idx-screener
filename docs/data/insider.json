@@ -1,10 +1,136 @@
 {
- "updated": "2026-12-16T11:35+07:00",
+ "updated": "2026-12-16T19:12+07:00",
  "sources": {
   "idx": "blocked",
   "news": 88
  },
  "transactions": [
+  {
+   "id": "538a6e3de782",
+   "date": "2026-12-16",
+   "code": "NAYZ",
+   "party": null,
+   "role": "korporasi",
+   "action": "jual",
+   "shares": 150000000,
+   "price": null,
+   "value": null,
+   "before_pct": 19.11,
+   "after_pct": 13.23,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "Stockwatch",
+   "link": "https://stockwatch.id/asia-intrainvesta-jual-150-juta-saham-nayz-rp375-miliar-sisa-kepemilikan-1323/",
+   "title": "Asia Intrainvesta Jual 150 Juta Saham NAYZ Rp3,75 Miliar, Sisa Kepemilikan 13,23%",
+   "first_seen": "2026-12-16T19:12+07:00"
+  },
+  {
+   "id": "d46d7c60cf18",
+   "date": "2026-12-16",
+   "code": "ATLA",
+   "party": "PT Kustodian Sentral Efek Indonesia",
+   "role": "direksi_komisaris",
+   "action": "jual",
+   "shares": 10000000,
+   "price": 16.0,
+   "value": 160000000.0,
+   "before_pct": null,
+   "after_pct": 37.46,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Stockwatch",
+   "link": "https://stockwatch.id/rudi-sutantra-jual-10-juta-saham-atla-kepemilikan-turun-jadi-3746/",
+   "title": "Rudi Sutantra Jual 10 Juta Saham ATLA, Kepemilikan Turun Jadi 37,46%",
+   "first_seen": "2026-12-16T19:12+07:00"
+  },
+  {
+   "id": "cc915da081c2",
+   "date": "2026-12-16",
+   "code": "BMRI",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Head Topics",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2xKTVd0Mm9uNVZqWkRSWnZ0NU1ZZ1h4QzZrX3VQNXF5Q0N4Y043cFVGMXZ2QnZUY3BoRkJqVUhjYlFYZWFiRzJnQktYN2gxT0RrNU1KTEFUVUhnR29kWkVUUnlWQWZXSko3dURnSXBCSkRUNEpQYlZHcDgxWHR0SmxpYUJ2LWZkQUNxakRwTkcxcE1oc1g5SVZYSUhSTFk?oc=5",
+   "title": "Yuliot Tambah Kepemilikan Saham Bank Mandiri Nilai Rp57,45 Juta",
+   "first_seen": "2026-12-16T19:12+07:00"
+  },
+  {
+   "id": "2e35323924df",
+   "date": "2026-12-16",
+   "code": "BMRI",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 15000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Suara.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbVRPeDVkT2JDV0pDSFN2bEVROWNsc2V2Ni1RQXdpUmcycHh2X1lSYy1oMHBYSk9rT3VsMGlBWUZvc3dzTlpHNTZWcWVXY1Rsd0Q4bEtpTTdDdjc3OWluZWpqcUFnN3J4dEVtSEkwX3RTdjE3ODFILTNLS1BodTJqRUxpVGVJOTdQU2o4NVRuQi1DYTjSAZMBQVVfeXFMUGFJS1YtaW82MFlEMWNOall2NDlSUGR5enR1X2o3TmJ2UEUteEsxUGE5NEwzVTVtNFZ6RnpZSkZodzZVQWpmZ1hUdEZEYXlxQkZIa0lNZ0lPVGVzN0hRUmxmUzE2aklmRDlrNXkzYnQ2ZjdzT2NsTTZtaUNZMmI2OS1XOHBPMHU1SkRvZkNmYkgwLWRn?oc=5",
+   "title": "Wamen ESDM Borong 15.000 Saham Bank Mandiri",
+   "first_seen": "2026-12-16T19:12+07:00"
+  },
+  {
+   "id": "d22a46f4a1df",
+   "date": "2026-12-16",
+   "code": "AKPI",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "pasardana.id",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMXpTS2QwX25MaWNyUFM0cGV3LUlDM3l3UXk1c0ozd1NOYTBGMnYxTWdKVV9PRDVoOV9JNGZ2TWt4UzEwbzhKYlYwQjdKcDc1a185aFNjdW1fT3IzbF9QOXpKUUxSVzh6amRyUkVFRXhiekJISE9IUUlPZTNuTWd4b002cEN4Q3hzN3RZY0cteV9YcnJ6NmtieFdRZ0VIb0R0OXI0a01B?oc=5",
+   "title": "Henry Liem Kembali Jual Saham AKPI, Kepemilikan Kini Tersisa 0,0385%",
+   "first_seen": "2026-12-16T19:12+07:00"
+  },
+  {
+   "id": "cd2679dab994",
+   "date": "2026-12-16",
+   "code": "BMBL",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": 28.0,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "pasardana.id",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObk90MDdBYlMzUjZhXzk0ckpKS1dMdTY2U2dHbTVGdFhIOWhCMklvT1J4LTBrSk5lTHhlWlpMYTZhbE1JN05GWWtEcFgwZmlBbThWenBoQ3VZMVBLWlQ2ZUlnSHBWWGw1VkoxZVpWcFY2TEdLT0NueFhSYWVJc3ppNWpSejNzZ0N5Ml9aMjV3UlFIV01vRW53cElEZzJXbjBrNkFkWlY2ZGx2b2lzcXpkU1JMVm1IY25HelE?oc=5",
+   "title": "Sentra Investa Maksima Lepas Saham BMBL di Harga Rp28–Rp29, Kepemilikan Tetap 8,47%",
+   "first_seen": "2026-12-16T19:12+07:00"
+  },
   {
    "id": "9b23d6daf8c6",
    "date": "2026-12-16",
@@ -21,8 +147,8 @@
    "after_shares": null,
    "purpose": "repo",
    "is_repo": true,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/samuel-sekuritas-borong-168-miliar-saham-bksl-lewat-repo-kepemilikan-jadi-527/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN3FBNjF5SmRqVGVGVXYxRlFOQzB4WEcxeC1sWHhPaDlEM0dsZHZ4UVBtZUkxWTdqSEtHWmFPY1hiRmNQVThpLWlwbWNPUkFaR3Itd2R4WC1CbWZ1OWR1VXVsTkMtQmJmcE1zbU12ejF6N1BLYzhBSW00YjFmVjVEeVFscE94RjN4RDFNb2lfS2lybFVYdzNWd0JFU3pLUTRyV0E?oc=5",
    "title": "Samuel Sekuritas Borong 1,68 Miliar Saham BKSL Lewat Repo, Kepemilikan Jadi 5,27%",
    "first_seen": "2026-12-16T11:35+07:00"
   },
@@ -34,16 +160,16 @@
    "role": "direksi_komisaris",
    "action": "jual",
    "shares": 14020000,
-   "price": 35.0,
-   "value": 490700000.0,
+   "price": null,
+   "value": null,
    "before_pct": null,
    "after_pct": 9.8,
    "before_shares": null,
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/komisaris-relf-ghofar-rozaq-jual-1402-juta-saham-kepemilikan-turun-jadi-980/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDZSNVV4M2ZNUldFRV9JMXFobnpDS3ZTU1h4QjhDYURTaUJ6QkJZYmhGUjR3X1hrWVRVMzVBZkVINjJUYTBxdzd2RzVZdzI3WDlhR0Z6bHg2VkR5NHFzQlJfT1Myemc2YlprTU1zUDlwSVgxRWVRaHRpbDNfdWpJNDEyM2pNR1Q5SGNaVDk0cVY5Z2R5UWpZU0VJNGF4eDQ?oc=5",
    "title": "Komisaris RELF Ghofar Rozaq Jual 14,02 Juta Saham, Kepemilikan Turun Jadi 9,80%",
    "first_seen": "2026-12-16T11:35+07:00"
   },
@@ -55,16 +181,16 @@
    "role": "direksi_komisaris",
    "action": "beli",
    "shares": 7000000,
-   "price": 500.0,
-   "value": 3500000000.0,
+   "price": null,
+   "value": null,
    "before_pct": null,
    "after_pct": null,
    "before_shares": null,
    "after_shares": null,
    "purpose": "investasi",
    "is_repo": false,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/direktur-wins-sugiman-layanto-borong-7-juta-saham-investasi-rp35-miliar/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLVFaNlpKS0d0V3RPeDBEdkVOaEM3bTVleTdEU3k4cXBlZGJXR2tuU09CQlpVcUxyV0RwMFhHQ2xsdmVReTBpcVNFSG9iZ2dCODRReGVPV2VmUzV5dlRCVGRza0tiLTFDU2h3RUlQV3dNZGxXWUVwbHc5ZGh2a2kyS1ZObEpKN2RWclFkcXJheXVLbTVveUFzZ2tR?oc=5",
    "title": "Direktur WINS Sugiman Layanto Borong 7 Juta Saham, Investasi Rp3,5 Miliar",
    "first_seen": "2026-12-16T11:35+07:00"
   },
@@ -172,6 +298,27 @@
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZWFVd3dGbG8yV2hKQ0t3SHZHV0s0dy02SmVRZmdZeXBfczhxUTViOGtuVDh4TGZTR0txX0dSbnl4a0l4QUFleUdVTHpoYURYR3NWN3RjVld1OFJBN3g2Wkt5NDNsOUMtNEZVMzJIcU5xYnNYWDFtcHYtR2FycVg5VGZIdVBtMGVVS2tKU01CcG1RczNubVZGTWd2THgxV2Zna1EyZGJadUZWSGgtWk5CQnRxNWFTOUtVdG5RWWNrX0p3THhrWE5CbHVLb3VoUXdWS0d5NUozczUxeE1CRVlNZzBB0gHnAUFVX3lxTE1GVkVtMVJmT3RiSlczZVVTT2oxS0Jjc0hFeU5CV1NaVVh2UHE2bUsyU3JBVi1xWjUxVWNma2RKdFAtdnF1YXJBOGtLdG12ZzYtdTlMRFZCSTVDM21WTGR2bDRnQ2Y2eWFpbGp4eExVYlo0TnZjR2pINVZUQlZRcy1WRHBkalhiWm16cnhFR0p2NXQzWnNRdTZoU3d2LUdZeExLaGVrTFpENDlFS1JkdFhTcVZqREpYYmhNYUxmel81SWRLVjM3enhZV1dfTjExQU9PTEVNYmdFSE8wYXQ3SDRjX09sSmkwMA?oc=5",
    "title": "Raffi Ahmad Lepas Kursi RANS, Tapi Tak Lepas Kepemilikan! Ada Apa di Balik Keputusan Mendadak Ini?",
    "first_seen": "2026-12-16T11:35+07:00"
+  },
+  {
+   "id": "0a995cfbce5f",
+   "date": "2026-12-15",
+   "code": "CUAN",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Ajaib",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWkJISi00UmlrMGNjeDVqMUlpdGxuWFZ3SGlwQm5RS1M4RUM0VFUxOUgzc0FKaEZoSmFkTmtob1RBaGxLSnY3cUprSkE1YmE2NlRrMVRHajJqbHNBTkhxRVBfWFhVVnJyLTFNRDBWS0tfaXZSUjFmSUNLZ1djUGZVakRYcDdkdUhfeWJOWm84VWo4dVdQNDVERkw3cklvaDYxSnpkTnRabw?oc=5",
+   "title": "Cara Beli Saham CUAN (Petrindo Jaya Kreasi) di Ajaib dan Analisis Prospek Bisnisnya",
+   "first_seen": "2026-12-16T19:12+07:00"
   },
   {
    "id": "e64152a154e6",
@@ -1848,7 +1995,7 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Pasardana",
+   "source": "pasardana.id",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjFnaFdROXh3TWltSmRjVjY5MUh0Z1FuYk5taXY5NXVGZ096MFFJRW5YWS1HNkY3Q3QwbmQyU2FsN21KUnhBaXFkeEwwdlc1ZjJncWZkTXZzMWlGZW1STEVLTE0tc0Z3LVlnbDdpZmhvUHpOYW9Jd192VnQwWlRFelNGTUhWdTljdlpiU0FURmpUTE5QTFBmRnVsNlk0Q20wdnBoRXRCNEhzTTFkZDhZMGFDWQ?oc=5",
    "title": "Lepas 23,4 Juta Saham NAYZ, Kepemilikan CGS International Tergerus di Bawah 5%",
    "first_seen": "2026-12-11T23:16+07:00"
@@ -21574,20 +21721,40 @@
   }
  ],
  "net_by_code": {
+  "NAYZ": {
+   "net_shares": -101520000,
+   "net_value": 0.0,
+   "count": 7
+  },
+  "ATLA": {
+   "net_shares": -291500000,
+   "net_value": -1050000000.0,
+   "count": 14
+  },
+  "BMRI": {
+   "net_shares": 4584100,
+   "net_value": 172350000.0,
+   "count": 43
+  },
+  "AKPI": {
+   "net_shares": -5044400,
+   "net_value": 0.0,
+   "count": 27
+  },
+  "BMBL": {
+   "net_shares": -2000000,
+   "net_value": 0.0,
+   "count": 2
+  },
   "RELF": {
    "net_shares": 130460000,
-   "net_value": -490700000.0,
+   "net_value": 0.0,
    "count": 3
   },
   "WINS": {
    "net_shares": 7000000,
-   "net_value": 3500000000.0,
+   "net_value": 0.0,
    "count": 1
-  },
-  "BMRI": {
-   "net_shares": 4569100,
-   "net_value": 172350000.0,
-   "count": 41
   },
   "PTRO": {
    "net_shares": 23140000,
@@ -21600,6 +21767,11 @@
    "count": 1
   },
   "RANS": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 3
+  },
+  "CUAN": {
    "net_shares": 0,
    "net_value": 0.0,
    "count": 3
@@ -21643,11 +21815,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 2
-  },
-  "AKPI": {
-   "net_shares": -5044400,
-   "net_value": 0.0,
-   "count": 26
   },
   "ABMM": {
    "net_shares": 0,
@@ -21759,11 +21926,6 @@
    "net_value": 0.0,
    "count": 11
   },
-  "NAYZ": {
-   "net_shares": 48480000,
-   "net_value": 0.0,
-   "count": 6
-  },
   "TAPG": {
    "net_shares": 56660500,
    "net_value": 0.0,
@@ -21838,11 +22000,6 @@
    "net_shares": 1994643,
    "net_value": 0.0,
    "count": 5
-  },
-  "ATLA": {
-   "net_shares": -281500000,
-   "net_value": -890000000.0,
-   "count": 13
   },
   "PLAN": {
    "net_shares": -13720000,
@@ -21919,11 +22076,6 @@
    "net_value": 0.0,
    "count": 3
   },
-  "CUAN": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 2
-  },
   "GULA": {
    "net_shares": -5380000,
    "net_value": 0.0,
@@ -21953,11 +22105,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 3
-  },
-  "BMBL": {
-   "net_shares": -2000000,
-   "net_value": 0.0,
-   "count": 1
   },
   "OASA": {
    "net_shares": -34270000,
