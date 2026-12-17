@@ -1,10 +1,199 @@
 {
- "updated": "2026-12-17T14:01+07:00",
+ "updated": "2026-12-17T21:25+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 65
+  "news": 100
  },
  "transactions": [
+  {
+   "id": "9498cabc4f23",
+   "date": "2026-12-17",
+   "code": "ABMM",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Bisnis Indonesia Premium",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc0JCN3hYaU9kV0gybGNWYlotajZwbk8zUzMxUUdnTklBMEd6VmJyemRmV2kzSTZ4SEtDY1ZvbllRQl91dV91bTF3clZaalZxUlRMOWs3anBWQWVRUFpFeXVGX0w3TXJnZFVUZzctN19mOWFyMzdPeklCa0NQUTEtd0lNZjgtVTFuSEdxQkVrMXYyLU1xYWprQ1J5a3V2R2FNMDUtNkMwcDJGNlFzSFQ5M1ZhOUluTnJOd1k5TQ?oc=5",
+   "title": "Lo Kheng Hong Rajin Borong Saham ABMM, Intip Alasan di Balik Aksinya",
+   "first_seen": "2026-12-17T21:25+07:00"
+  },
+  {
+   "id": "36931f7c2c6b",
+   "date": "2026-12-17",
+   "code": "ASII",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWGl4bHVSbjlCNGwwcEl6eGlEUjFtRXdkOG5vUVlNVkYzTGlseXBMaDRFWlBtMVNEYXh4a2JXVE9tU1F5S0xuTS1aLV9qMHFIWnYyZ2lXU19xcnZ0RmZYdDgzdERBdFZPaGd3amxFTjlaN1pEQl90QjBSVUJfM0dvb3oxdWJ1ZTg?oc=5",
+   "title": "BI Rate Sandera IHSG, Borong Saham ASII, BBCA, dan PGAS",
+   "first_seen": "2026-12-17T21:25+07:00"
+  },
+  {
+   "id": "c144e7b5abaf",
+   "date": "2026-12-17",
+   "code": "DMND",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 445800000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 6.94,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2Nqdm5aeUhJY000bmtVa2l6ZU5qenJZNUlWU2JjVXpCRXpzN3hlNEQtQTZIX0VpN2tjSFNmc0lRR05DZ1ZJYWFFUk5oM1FFSVhjNklQdnJqM1lTd2Y3dW1ZcHhVS3RJV2RxZnBMSGtuYzlqdmdXMkdpbFhHT1pHeVRPaXM1VXc2LWM3VnpKa1dkc2x5UmROTDJDMmdSOFFSdC16OG1qTmhqUGN1WWEtRFFB?oc=5",
+   "title": "Bank of Singapore borong 445,8 juta saham DMND, kepemilikan jadi 6,94%",
+   "first_seen": "2026-12-17T21:25+07:00"
+  },
+  {
+   "id": "3405f2306df8",
+   "date": "2026-12-17",
+   "code": "RAJA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 845410000,
+   "price": 386.0,
+   "value": 326328260000.0,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEN3aW9nZTdWclpTdFpPQng0QUtySFptcWVDMk4yNEUzOEMxa2xob3pBS244NjAxQ1YzMjZyN3pyWExMWFpnTFBDX0dtRy1nN1Q0Qk9vZ1k3N3N4VW1MR3Z3dk9HUEN0aGZWNVdYaEcyYW1CZ0tHZG8zRnRaOTBTQlZZWjZnLXdDSGk3Uk9FeDFnZWczSVE?oc=5",
+   "title": "Hapsoro Borong 845,41 Juta Saham RAJA di Harga Rp386, Kini Kuasai 31,52%",
+   "first_seen": "2026-12-17T21:25+07:00"
+  },
+  {
+   "id": "176e41964d35",
+   "date": "2026-12-17",
+   "code": "RAJA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 845410000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Wc2pUVFhYX3R5R1NydkV1ZlAxQmpCZkowWFEzYVRJWlJybVBQRWhlaUc0OXJmLVpqWlFhVTVFSERGU0pxM0lURkdueWtobTk3UnNYdEhuSmFnRmx3eHBxTDJ4ZDk2MlE?oc=5",
+   "title": "Happy Hapsoro Borong 845,41 Juta Saham Rukun Raharja",
+   "first_seen": "2026-12-17T21:25+07:00"
+  },
+  {
+   "id": "e4be08397a37",
+   "date": "2026-12-17",
+   "code": "BBRI",
+   "party": "Asing",
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RbHpZZ1Q4R2tHVGVxcmVNUzJBZVlrRTB1MWpCLUR6cEdUNWRybDhqVzJ3bldSUGduT1g0ZDN1UnZaUjNONkJuRjdvdTloaXd2S3NVSkFYNjEtLWFPWGJQbjNGS040QQ?oc=5",
+   "title": "Investor Asing Lepas Saham BBRI di Bursa Efek Indonesia",
+   "first_seen": "2026-12-17T21:25+07:00"
+  },
+  {
+   "id": "9ced229db9e3",
+   "date": "2026-12-17",
+   "code": "SINI",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 7.8,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "pasardana.id",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVRzbXl0RTF3Y1BhajMycm5qeTVhQ1NMTUVZNUFwVnZqTVhTMDEtLWtZMWVRMFYzVDduM2w1ZUpxVXRwdW56YTlqY04tTnZsX2xyTmlYLTBnREpaYWFuSno4dV9ZM21EbUNXWVhWWUhSZDBTMzRfdDBDZkVCbTRua0tYUEFnUnBzYzhvbTVPLWkwVzhHVU1nVk1yeXdEbXFoQVNhZEhMSG1OUnRGcmpSbg?oc=5",
+   "title": "Deli Indonesia Raya Terus Tambah Muatan di SINI, Kepemilikan Naik Jadi 7,80%",
+   "first_seen": "2026-12-17T21:25+07:00"
+  },
+  {
+   "id": "f8c10681e162",
+   "date": "2026-12-17",
+   "code": "RAJA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "MediaKompeten",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UTHJKbTFWbV9zaVZVQnRiR2x2NFhJdHNidkNjRUJHZi1Pend2S1dNWHlYdzRuVDFBVU1obXRiNzZBbEd6S0hsMk1rWmVMbnZ3X0lYcVRtR1kyS2l3VFAyX1lMSHlOeEpCQzhVWDd1dnV2ZjEzclNzZg?oc=5",
+   "title": "Happy Hapsoro Tambah Kepemilikan Saham RAJA Jadi 31,52 Persen",
+   "first_seen": "2026-12-17T21:25+07:00"
+  },
+  {
+   "id": "5765d765eea6",
+   "date": "2026-12-17",
+   "code": "RAJA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 845000000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "bisnismarket.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcG10ZGtYU090Z1A2cFg3cXlUZE1YZUhCQjRtNTRJQ0FLUXE0U0tKeHhFZkxIWjA2YlpvSzJLN1JEZGVRa0hOR255UXY5LXhhN0JpX2tGcC1LLWJBQVlSZ1Uza2h2Qlg1Z0dpd2p2T2VYVjhTV2NQUzJlbUhyMl9qUlhxQ1VqZ1pONEZr?oc=5",
+   "title": "Harga Murah Rp386, Happy Hapsoro Borong 845 Juta Saham RAJA",
+   "first_seen": "2026-12-17T21:25+07:00"
+  },
   {
    "id": "7b2ba1e6ea7a",
    "date": "2026-12-17",
@@ -42,8 +231,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/direksi-ketr-borong-1-juta-saham-porsi-kepemilikan-naik-jadi-174/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcG9SMEZ4THBoUmgyNDlYTkxRU3AtTmNpaG9mX1g0SjJSUGFqaDdXOHVQN3RpUzJlM1BvV2otUnFCYzN2WlRmS245WEZsOUcyU0I3V0Q1OFpYbHB1NHQ3cTRjeDhqQVdBRXI4bUtkdm9jMWhzaHhaNUFTVVVyWFRfTHRWOE01dzh4d1pRZ2VmS0c?oc=5",
    "title": "Direksi KETR Borong 1 Juta Saham, Porsi Kepemilikan Naik Jadi 1,74%",
    "first_seen": "2026-12-17T14:01+07:00"
   },
@@ -51,20 +240,20 @@
    "id": "1c6b985e7a02",
    "date": "2026-12-17",
    "code": "NSSS",
-   "party": "Paradiso Resources Ltd",
-   "role": "korporasi",
+   "party": null,
+   "role": "individu5",
    "action": "jual",
-   "shares": 1330671012,
+   "shares": null,
    "price": null,
    "value": null,
-   "before_pct": 5.59,
+   "before_pct": null,
    "after_pct": 4.91,
    "before_shares": null,
    "after_shares": null,
    "purpose": "repo",
    "is_repo": true,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/paradiso-resources-kurangi-saham-nsss-jadi-491-lewat-transaksi-repo/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNUthZ3dISUl1Ty1nQnU1MkJUTmhlLTc2cnFPS3dyTWs0anVDQWxmU0FPVGRmVDhCTzlOYWNIcTdIY19mVzBDbFdzOUZqY0hVTmFRTDNYU3JXd0k3N2VGQU82QWhQQ3VRMF9ZNTNVNERDQVpCWENtQWZkYXVxR1BQXzhPTlAxMWhYRVpLSGJaX3FJVzFS?oc=5",
    "title": "Paradiso Resources Kurangi Saham NSSS Jadi 4,91% Lewat Transaksi Repo",
    "first_seen": "2026-12-17T14:01+07:00"
   },
@@ -94,7 +283,7 @@
    "date": "2026-12-17",
    "code": "TGUK",
    "party": "Jual",
-   "role": "pengendali",
+   "role": "individu5",
    "action": "jual",
    "shares": null,
    "price": null,
@@ -105,8 +294,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/tender-wajib-saham-tguk-sepi-peminat-hanya-1-investor-jual-saham/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcjZLYVBYNVlVekxrMHpMUks5QUFwRmI3UVd3ajZQYmhNWmt6aG5aYm5NdnJna0tMVmVXNGtxY29sd3docU5FWU05LXp2QklWLV9vc3hveGV2WXJyVDFmc2pqNTJCeFBOWUhkelpBRm1NUUJsMTRVRkRfQmlGcVNfMGt2YmFhZEc5Q19LU25sNzg?oc=5",
    "title": "Tender Wajib Saham TGUK Sepi Peminat, Hanya 1 Investor Jual Saham",
    "first_seen": "2026-12-17T14:01+07:00"
   },
@@ -273,8 +462,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNW1WWUhMMXFPWXNoU0JHampsd3lReG9ZVkhnZXR3SkQ0XzlWdGpOZVhoSHJvdDFNXzRHX1Q3NENwbkg5TzNMX1djeGNaQ21Fc092dHp3d0Fpay1YSXE2ZWlBZWpCUQ?oc=5",
+   "source": "kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR0U5Y2d5V3hVeGJFa2ZDZzlwTWQ0Tk1ZcDZybi1JcE9KMi1pakhGdWVjTG1ZcDl5cG1FSTNONmFDUFJxbmgtbGZKUDJ1Um1zcUp1V3lSQVlrSlcwVllPZUU4dFZPLTVVWGVjY1pRN19PajZYT1JGdnNrZ0t2ZFN2UHBJY2s5N0NYWXpvaFY1UzRPcWZZcWRKdmVYUWVmaWRjUHctMNIBngFBVV95cUxPWGlOYnJxc0tXUWp2bWNZZnZHMkdad2IyOXpXY3Z1bVgzdlpxeWRsXzRQZUF3bmV3Tm9KMkZzVzlaN1lwck9qblR6WWpaWDNsM0dqOGlIOS1EZVpPbHhVUEV2OUp0WmZUbzljOUFnM2RjRDVkMTluRmRPcEVSSk5JQWtJUmxMbHVhMzhBdmk0UTJOSkx4emFlSFZ2MGxZQQ?oc=5",
    "title": "Direksi dan Komisaris Borong Saham BMRI, Asing Justru Catat Net Sell",
    "first_seen": "2026-12-17T14:01+07:00"
   },
@@ -319,6 +508,48 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yMExrYWhqcXo2a3ZqcE4wMzc3NXVrN2dlWkpFMlBjVWIyYmM3NFlRLURpbHREOGF4T3h5VGxDOHNqa00xMXNDOGgtbFE5NTRoWkI4SWJoaGQ5d1pwdmpUZWF0OTBHUng1bXV3?oc=5",
    "title": "Petinggi Bank Mandiri Borong 815.000 Saham di Tengah Aksi Jual Asing",
    "first_seen": "2026-12-17T14:01+07:00"
+  },
+  {
+   "id": "4bc3fd885aa5",
+   "date": "2026-12-16",
+   "code": "ARKO",
+   "party": "Agresif",
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": 20390000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "pasardana.id",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDlmNDhQRWZUdnM0ZThkVVkyRXBrZ2tHMVNtYXdocFNYeUNfTmIxNlRGYlBhSEg3N1ZZNEx1NkZhMmp0aUtJOXZBOUlXY2huS0ozUnpJaEc5RERadDFOMkJobGFWR1p6dDlmUjA1QWVpdGMzQ1VjbUtDRllrdFFZUnZpVXJLTXhJWjF2bmNkdU16YWU5d0lRNEZIR0xURjl2eXp2UWJ1OWxCYmpp?oc=5",
+   "title": "Dirut ARKO Agresif Borong Saham, Kepemilikan Naik Jadi 20,39 Juta Lembar",
+   "first_seen": "2026-12-17T21:25+07:00"
+  },
+  {
+   "id": "739cb9f165a0",
+   "date": "2026-12-16",
+   "code": "FORU",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 750000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "FORTUNE Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMjQ4bGRlbVhWc0I2ZkZLb0t0VW5NRzlHbWxTMjZQZHdENlZFMlA1Z0lFd1BnSmdhSW8tZ0JwNFF3elQwZ1haUmEzOHlINzNyVVpZVmJjRUFGekN0TVQzRHpUYzdyNGdKZHlGTm9pOFgxd20yeV9fa1NVSWZoeHdWWGR3bkxEQTJBMkRMaEJ2NUE5WHdMcjc2YVpRaVBRb2Y3eDZsV1Z2dlBOa1RtNXE5UdIBtgFBVV95cUxOVG5uMjNPTUM5dlJiZXFuR25FZFZTcGRCQU1aMkhZRDg4bGQwNVpubmJUMHFnSTFjQTZNeWR3WWJGZ285cUpLRzVMNVdDWWw2bFRMMDFkZ2hNa1ZBbDlvcmdpR0hiOURMb3RyclJKR2RndU9lMXBtR3duSUpxcUgxcmVBcGFFOUZPZDh0RkNMV185WVNWUzRmaEZQbFE0MXFndV80NG8xN01zQ0xOLVI4a3FseUhvQQ?oc=5",
+   "title": "Edwin Soeryadjaya Borong 750.000 Saham Saratoga Rp1,27 Miliar",
+   "first_seen": "2026-12-17T21:25+07:00"
   },
   {
    "id": "8be8b82d6763",
@@ -1122,20 +1353,20 @@
    "id": "8810a9a6f662",
    "date": "2026-12-15",
    "code": "BMRI",
-   "party": "PT Bank Mandiri",
-   "role": "direksi_komisaris",
+   "party": null,
+   "role": "individu5",
    "action": "beli",
-   "shares": 15000,
+   "shares": null,
    "price": 3830.0,
-   "value": 57450000.0,
+   "value": null,
    "before_pct": null,
    "after_pct": null,
    "before_shares": null,
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "CNBC Indonesia Market",
-   "link": "https://www.cnbcindonesia.com/market/20261215101434-17-794230/wamen-esdm-yuliot-borong-saham-bank-mandiri--bmri--di-harga-rp3830",
+   "source": "CNBC Indonesia",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVU4xTG5hbzlDRGpNdnFjU0F2MEI2aDVNclpPZmVWbGg2dnRXRVFuQksxMTF3WmFOVFlNLW9IWDlwWnZ2bHhzcDRSeXRqa2tFYVBROE5SY1JLN3NKanRWTDU4Z0JPNy1fT3BxZjBaTFk4XzctOHlxZmFURk5VVEl2bDItWDdtcmhScjVudUQ4VDlLUDV4RjRpMy1tejZrRkhiZnZvQUUtSkllRnZQSk8wbmU0Z2JGT0JWemk4ZWlwTm4wNkNWeGNR0gHMAUFVX3lxTE42TUFsN1BtbFFPWG5OblJ6TktHMi04LWw5NE1nOXBibkppSFNsMkF2YllTSzRkU1BfTE03U3NIYTh1emFXQTNGNlVOUGlCX0xfTkpLcWV3SUxvQS1sOHNlUGkyb0VrRUktX1dncTdlNTBBczczTHFvb3hLdnlwNXBDc2dBQTdKSjJNNlFQX05wX1pScm84bVVyMHM2YTdfeE1MUjJxRTZWS2lCMXd4SFBUZnR2OU1LRzVGSEhqSkZTVUhhbkIxanh6N2pMVA?oc=5",
    "title": "Wamen ESDM Yuliot Borong Saham Bank Mandiri (BMRI) di Harga Rp3.830",
    "first_seen": "2026-12-15T14:10+07:00"
   },
@@ -22099,6 +22330,36 @@
   }
  ],
  "net_by_code": {
+  "ABMM": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 12
+  },
+  "ASII": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 2
+  },
+  "DMND": {
+   "net_shares": 445800000,
+   "net_value": 0.0,
+   "count": 1
+  },
+  "RAJA": {
+   "net_shares": 2535820000,
+   "net_value": 326328260000.0,
+   "count": 4
+  },
+  "BBRI": {
+   "net_shares": 5500000,
+   "net_value": 5940000000.0,
+   "count": 32
+  },
+  "SINI": {
+   "net_shares": 7021400,
+   "net_value": 0.0,
+   "count": 9
+  },
   "SOHO": {
    "net_shares": -3800000000,
    "net_value": 0.0,
@@ -22108,11 +22369,6 @@
    "net_shares": 1000000,
    "net_value": 0.0,
    "count": 4
-  },
-  "SINI": {
-   "net_shares": 7021400,
-   "net_value": 0.0,
-   "count": 8
   },
   "TGUK": {
    "net_shares": 0,
@@ -22124,20 +22380,25 @@
    "net_value": 0.0,
    "count": 11
   },
-  "BBRI": {
-   "net_shares": 5500000,
-   "net_value": 5940000000.0,
-   "count": 31
-  },
   "HMSP": {
    "net_shares": 0,
    "net_value": 0.0,
    "count": 5
   },
   "BMRI": {
-   "net_shares": 5399100,
-   "net_value": 172350000.0,
+   "net_shares": 5384100,
+   "net_value": 114900000.0,
    "count": 46
+  },
+  "ARKO": {
+   "net_shares": 53992700,
+   "net_value": 0.0,
+   "count": 14
+  },
+  "FORU": {
+   "net_shares": 750000,
+   "net_value": 0.0,
+   "count": 3
   },
   "WINS": {
    "net_shares": 77000000,
@@ -22229,11 +22490,6 @@
    "net_value": 0.0,
    "count": 2
   },
-  "ABMM": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 11
-  },
   "ENRG": {
    "net_shares": -533150000,
    "net_value": -278843100000.0,
@@ -22253,11 +22509,6 @@
    "net_shares": 299000000,
    "net_value": 0.0,
    "count": 2
-  },
-  "ARKO": {
-   "net_shares": 33602700,
-   "net_value": 0.0,
-   "count": 13
   },
   "LOPI": {
    "net_shares": 3971300,
@@ -22483,11 +22734,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 3
-  },
-  "FORU": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 2
   },
   "PTPP": {
    "net_shares": 0,
@@ -22878,11 +23124,6 @@
    "net_shares": -256960000,
    "net_value": 0.0,
    "count": 4
-  },
-  "ASII": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 1
   },
   "NATO": {
    "net_shares": 277130000,
