@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T02:36+07:00",
+"updated": "2026-12-17T22:59+07:00",
 "rows": [
 {
 "kode": "AADI",
@@ -2615,6 +2615,11 @@
 "kode": "MOLI",
 "nama": "PT Madusari Murni Indah Tbk",
 "sektor": "Process Industries"
+},
+{
+"kode": "MORA",
+"nama": "PT Ekamas Mora Republik Tbk",
+"sektor": "Communications"
 },
 {
 "kode": "MPIX",
