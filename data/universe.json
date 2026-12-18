@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T22:59+07:00",
+"updated": "2026-12-18T22:57+07:00",
 "rows": [
 {
 "kode": "AADI",
@@ -100,6 +100,11 @@
 "kode": "AISA",
 "nama": "PT FKS Food Sejahtera Tbk Class A",
 "sektor": "Consumer Non-Durables"
+},
+{
+"kode": "AKKU",
+"nama": "PT Anugerah Kagum Karya Utama Tbk",
+"sektor": "Consumer Services"
 },
 {
 "kode": "AKPI",
@@ -1435,6 +1440,11 @@
 "kode": "FILM",
 "nama": "PT MD Entertainment Tbk",
 "sektor": "Consumer Services"
+},
+{
+"kode": "FIRE",
+"nama": "PT Alfa Energi Investama Tbk",
+"sektor": "Energy Minerals"
 },
 {
 "kode": "FISH",

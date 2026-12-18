@@ -18,10 +18,20 @@
 "diambil": "2026-11-05"
 },
 "ADRO": {
-"status": "data kurang",
-"skor": null,
+"status": "sebagian",
+"skor": 1,
 "kuartal": "2026-09",
-"diambil": "2026-12-02"
+"laba_yoy": null,
+"penjualan_yoy": 0.8395,
+"margin": 0.2296,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": true,
+"margin": false
+},
+"diambil": "2026-12-18"
 },
 "AGAR": {
 "status": "data kurang",
@@ -176,20 +186,20 @@
 "diambil": "2026-12-10"
 },
 "GEMS": {
-"status": "kuat",
-"skor": 3,
+"status": "sebagian",
+"skor": 1,
 "kuartal": "2026-06",
 "laba_yoy": 2.6294,
-"penjualan_yoy": 0.8398,
+"penjualan_yoy": null,
 "margin": 0.1536,
-"margin_lalu": 0.0779,
+"margin_lalu": null,
 "akselerasi": null,
 "cek": {
 "laba": true,
-"penjualan": true,
-"margin": true
+"penjualan": false,
+"margin": false
 },
-"diambil": "2026-10-28"
+"diambil": "2026-12-18"
 },
 "GGRP": {
 "status": "kuat",
@@ -807,10 +817,20 @@
 "diambil": "2026-11-09"
 },
 "INDF": {
-"status": "data kurang",
-"skor": null,
+"status": "sebagian",
+"skor": 1,
 "kuartal": "2026-09",
-"diambil": "2026-12-11"
+"laba_yoy": null,
+"penjualan_yoy": 0.155,
+"margin": 0.0874,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": true,
+"margin": false
+},
+"diambil": "2026-12-18"
 },
 "PSAB": {
 "status": "sebagian",
@@ -885,7 +905,7 @@
 "TMPO": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-12-11"
+"diambil": "2026-12-18"
 },
 "ERAL": {
 "status": "sebagian",
@@ -1038,15 +1058,25 @@
 "diambil": "2026-11-30"
 },
 "DGIK": {
-"status": "data kurang",
-"skor": null,
+"status": "lemah",
+"skor": 0,
 "kuartal": "2026-09",
-"diambil": "2026-12-11"
+"laba_yoy": null,
+"penjualan_yoy": 0.1294,
+"margin": 0.052,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": false
+},
+"diambil": "2026-12-18"
 },
 "NASI": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-12-11"
+"diambil": "2026-12-18"
 },
 "VOKS": {
 "status": "data kurang",
@@ -1104,10 +1134,20 @@
 "diambil": "2026-12-17"
 },
 "TEBE": {
-"status": "data kurang",
-"skor": null,
+"status": "lemah",
+"skor": 0,
 "kuartal": "2026-09",
-"diambil": "2026-12-11"
+"laba_yoy": null,
+"penjualan_yoy": -0.062,
+"margin": 0.2913,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": false
+},
+"diambil": "2026-12-18"
 },
 "INPS": {
 "status": "kuat",
@@ -1147,5 +1187,21 @@
 "status": "data kurang",
 "skor": null,
 "diambil": "2026-12-17"
+},
+"PWON": {
+"status": "lemah",
+"skor": 0,
+"kuartal": "2026-09",
+"laba_yoy": null,
+"penjualan_yoy": 0.0514,
+"margin": 0.2111,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": false
+},
+"diambil": "2026-12-18"
 }
 }
