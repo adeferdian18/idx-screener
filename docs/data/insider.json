@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-18T20:14+07:00",
+ "updated": "2026-12-18T22:59+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 99
+  "news": 101
  },
  "transactions": [
+  {
+   "id": "fe10b02f0c23",
+   "date": "2026-12-18",
+   "code": "SINI",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 510000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT19mdlJ4dUIyMm41ZzB3V2RYaGIxVjE2UjhkR3hDemotQzdfLXU3QWdzSWhEcDlxWHVfbV9iZ1lRa2tYUmdyVjNOd3J5UFBBOWs4TDlzYXd1TkMtYmhCQXpBRnl1czZxVWpSSmUzTlRQRHJOMWs5UHQ4dUdsWFlValpERmE?oc=5",
+   "title": "Deli Indonesia Raya Borong 510 Ribu Saham SINI",
+   "first_seen": "2026-12-18T22:59+07:00"
+  },
   {
    "id": "5c526b62f5c4",
    "date": "2026-12-18",
@@ -484,7 +505,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "pasardana.id",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVRzbXl0RTF3Y1BhajMycm5qeTVhQ1NMTUVZNUFwVnZqTVhTMDEtLWtZMWVRMFYzVDduM2w1ZUpxVXRwdW56YTlqY04tTnZsX2xyTmlYLTBnREpaYWFuSno4dV9ZM21EbUNXWVhWWUhSZDBTMzRfdDBDZkVCbTRua0tYUEFnUnBzYzhvbTVPLWkwVzhHVU1nVk1yeXdEbXFoQVNhZEhMSG1OUnRGcmpSbg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY1BPVzhwRlJYWUR4eG1BSWlGWWY2UzNuVlFFSGt4NWRfa01EYnJsS3BPdGpaVDVYWG1feFM1bjdRRXNiM3ZwcE9aREI3anZHRTdla052VFFTYmRHMHRoOXdsWHJhcS1JZXdLMHJ2ZjJaOU50UjhPVThKbFFEWGo3VUlHOWNvWDYxYWV2WkFPbGk1eGY4VTI3RDBkQUhkLVByb1Vua3hlZW1lc2dGR3U3OQ?oc=5",
    "title": "Deli Indonesia Raya Terus Tambah Muatan di SINI, Kepemilikan Naik Jadi 7,80%",
    "first_seen": "2026-12-17T21:25+07:00"
   },
@@ -22687,6 +22708,11 @@
   }
  ],
  "net_by_code": {
+  "SINI": {
+   "net_shares": 7531400,
+   "net_value": 0.0,
+   "count": 10
+  },
   "NSSS": {
    "net_shares": -760900000,
    "net_value": 0.0,
@@ -22756,11 +22782,6 @@
    "net_shares": 5500000,
    "net_value": 5940000000.0,
    "count": 32
-  },
-  "SINI": {
-   "net_shares": 7021400,
-   "net_value": 0.0,
-   "count": 9
   },
   "SOHO": {
    "net_shares": -3800000000,
