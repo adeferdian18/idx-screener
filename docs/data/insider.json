@@ -1,10 +1,262 @@
 {
- "updated": "2026-12-17T23:09+07:00",
+ "updated": "2026-12-18T13:25+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 99
+  "news": 95
  },
  "transactions": [
+  {
+   "id": "e82a21969408",
+   "date": "2026-12-18",
+   "code": "CMNP",
+   "party": "PT Citra Karya",
+   "role": "individu5",
+   "action": "jual",
+   "shares": 26350000,
+   "price": 25.0,
+   "value": 658750000.0,
+   "before_pct": 9.27,
+   "after_pct": 8.88,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "investasi",
+   "is_repo": false,
+   "source": "Kontan Investasi",
+   "link": "https://investasi.kontan.co.id/news/babah-alun-lepas-2635-juta-saham-cmnp-intip-kepemilikan-saham-terbaru",
+   "title": "Babah Alun Lepas 26,35 Juta Saham CMNP, Intip Kepemilikan Saham Terbaru",
+   "first_seen": "2026-12-18T13:25+07:00"
+  },
+  {
+   "id": "205b818f0168",
+   "date": "2026-12-18",
+   "code": "BMRI",
+   "party": "Bank Mandiri",
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": 302200,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "CNBC Indonesia Market",
+   "link": "https://www.cnbcindonesia.com/market/20261217214126-17-795215/bos-mandiri--bmri--borong-302200-saham-rogoh-kantong-rp118-miliar",
+   "title": "Bos Mandiri (BMRI) Borong 302.200 Saham, Rogoh Kantong Rp1,18 Miliar",
+   "first_seen": "2026-12-18T13:25+07:00"
+  },
+  {
+   "id": "677ffd739121",
+   "date": "2026-12-18",
+   "code": "BMRI",
+   "party": "Bank Mandiri Tambah Kepemilikan",
+   "role": "individu5",
+   "action": "beli",
+   "shares": 302200,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZkdHQXhmSmFpODJoakM4Qjg1NGlYVXpPVGZyLTBrY1ZxUDBaWFUwaTNTUG1aci10dzFCbUI2YmswS2dHdmRGSFllQnd0VkJxS1pFNGw2MjVUSURua2JkYURZUEJUWUhFY3RVeml4QXU5ZmxrODhHaWNTZXNmNU81YXEtdlVfSFZxVlJtOTJzZURaUdIBiwFBVV95cUxNcFEyLTF0UWJqclg3LTdoaFV1UXJLdWtRVnFWbVpyT3V0R1paMDlsM0R4SzZXTVp0blVqeVZ6WWUxRnQtRTBUUWlpM3ZPbmYzQ2JhWnV5NjBZM3VfSFBlSG5CV040NjVXZ3VHRmltZnUzUlBwTGRzY2tqLWpmc1FrUVc0MlVTRmEyUEVZ?oc=5",
+   "title": "Bos Bank Mandiri Tambah Kepemilikan 302.200 Saham BMRI",
+   "first_seen": "2026-12-18T13:25+07:00"
+  },
+  {
+   "id": "9bde8841bf2f",
+   "date": "2026-12-18",
+   "code": "RLCO",
+   "party": null,
+   "role": "sekuritas_mi",
+   "action": "beli",
+   "shares": 18790000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 12.69,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmtYWDBwMEZ4eHlxT0UtRmQ2djVoQWdkeGxNaG02MFFndGp5WmN4TVZSdUhLbUh0M2NuZlFNUDZFdDlqSXpRMHU0NHJmMzNvWlpVSHgxY2R4LW1DMWxqUHVhUXpkSVkxNVJ0dXU4ODBkQ0trTTd1eE95U3lKX0thdm56S280UzdsdU4zajBnRkpIUlVtbFgwTGpORQ?oc=5",
+   "title": "Samuel Sekuritas Borong 18,79 Juta Saham RLCO, Porsi Kepemilikan Jadi 12,69%",
+   "first_seen": "2026-12-18T13:25+07:00"
+  },
+  {
+   "id": "0564b631d841",
+   "date": "2026-12-18",
+   "code": "MSTI",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 29490000,
+   "price": 1075.0,
+   "value": 31701750000.0,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGNoSFpkNXFKSWlCWFUyOTBrMGVyaFJiMmlpLUl4dnpVZng5cGNidTRNZlpKZmJyZkJwM2lhNnBEVWxZUHNHbFB0NklSUGxMNVhfNnFYcXBSNjVoYW1rVmM2TGJlY1JmNlhZdXBDcnJJeWhIOHFMUEZrMllGMXgyZktpZEhSUWJIenU1UDE2YXRYTGlOSTF4ZzBkb3RFdw?oc=5",
+   "title": "Eddy Anthony Borong 29,49 Juta Saham MSTI di Harga Rp1.075, Kini Kuasai 29,69%",
+   "first_seen": "2026-12-18T13:25+07:00"
+  },
+  {
+   "id": "a903296c1c5a",
+   "date": "2026-12-18",
+   "code": "BMRI",
+   "party": "Bank Mandiri",
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": 302200,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Ajaib",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUkyYjhJOWRNTERDMy1WcHFLSEhITlB0c2VqNF9MMFlKVlhjX3N0OHBLVXFlX1g3c1AydlpKdFZjX0tWS0o4VjVZTW5MMUdaQ09iOWxqaGFzUVViLTFyZWo5UUs5LUtnVGl6eWJJLWdQY2h5UUItMVBpX28tZ3lBWk9hZ2tmZTV3U0ViR1BCYy1KamdkcHR3VVNkX3VWUHpTY3c?oc=5",
+   "title": "Dirut Bank Mandiri (BMRI) Borong 302.200 Saham Senilai Rp1,18 Miliar",
+   "first_seen": "2026-12-18T13:25+07:00"
+  },
+  {
+   "id": "7b2d65bbebf3",
+   "date": "2026-12-18",
+   "code": "RAJA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Sinar Harapan",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd3BGOUpVRjJ2VUtrS0FfRU4xUmt1U2hHT3lfOWdteFowYW9VYnBSY0gwenBpNURGTE9kX00wSTlmektDZTZ6V1ZjSlNyd0J0ZnRDbTNnRlRXRFVNQkxoYTItR09UUTk2VHRkbHdtZld3R050OWlYVjVJT3B1TmJMVF9wVU9vVnhOdHNKUUZ4ZDl4c1RNXzhqaU9JbDE4eFpnWEN5X2V5dk1aRGJKdTBoV1kwT1hQSXFrZEHSAb8BQVVfeXFMTWJjaE1PUXd1WjRibjlaLVV4MmFVc3ItakZIeDZSOTRHVVZIMVV6dDk1UnB1RnBRVGxLT3RicG93Q3ByaDRtMmZRZ2I5SjBQOUs3eWdOcFozeXRqa082Rm9sczVwb1hfX0VOdHRxNkhJRnlwTDAwMTJBeWVndDVDX096TjNQdnppcFhlNGw4VmFxSzhQRnBhYmJ5VzBYWVpHV09ZSnl2b09qUkpyLWhfQjJUcXk3UmdFZWlQTllXZVk?oc=5",
+   "title": "Harga Saham RAJA Terbang! Aksi Borong Saham dan Kinerja Layak Dicermati",
+   "first_seen": "2026-12-18T13:25+07:00"
+  },
+  {
+   "id": "f5c04189532c",
+   "date": "2026-12-18",
+   "code": "BMRI",
+   "party": null,
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "www.suaralandak.co.id",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yTmxGaFRCcFlOVWRNaDJlQjM5TjUzWmdicmJZWlRmMlFpWUFoOEhCcnhTd2NaREl4eERGWG15OThDeUpEcG5PZ1pOV1V1TXdjdWtsVkJKbUprN1EtZmtTTi0wTHZaS01aZHBudVc1MUhxVW9CXzhF?oc=5",
+   "title": "Direksi Bank Mandiri Borong Saham BMRI Saat Asing Melepas",
+   "first_seen": "2026-12-18T13:25+07:00"
+  },
+  {
+   "id": "f986d8e2b125",
+   "date": "2026-12-18",
+   "code": "BMRI",
+   "party": null,
+   "role": "direksi_komisaris",
+   "action": "beli",
+   "shares": 815000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "CentralBatam",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DOWVMRWNwa3F3OVVVWm5CRlRJVTN2YkpwUDVjOHhpMS1FOW9rTVY2WlZwdHBZWlh0cVY5aU1KWk9Wam9zS0NnYnA0R3l5OC1lMTU0cjRYUi1kU3IyU0FFTldNV1MtMFBIWXV4U1Z3bTdWRVU?oc=5",
+   "title": "Direksi Bank Mandiri Borong 815.000 Saham BMRI",
+   "first_seen": "2026-12-18T13:25+07:00"
+  },
+  {
+   "id": "53d49be626dd",
+   "date": "2026-12-18",
+   "code": "TLKM",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "PintarSaham",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMkJZVFJfdklMdUROdHo0NVUzUk5qbjN5Z21YNmJ1RzgwUXFVTVFsOHRKWHlfUmlKNUxiSmpkcngydFlIMVJpSjZoRFNkejZ4TzRCNXVabms4a2drVWJBS2VhWkEteXBRemc2Q280Q1hUMjJTb2hrZEV2SzhkSklPRmtUV0Z6cFV2bzNqOHRTUWQ5c2RyYVhqZzFEVkIzZw?oc=5",
+   "title": "Telkom Indonesia (TLKM) Lakukan Divestasi Aset Hotel Senilai Rp394,67 Miliar",
+   "first_seen": "2026-12-18T13:25+07:00"
+  },
+  {
+   "id": "9c823412b3d1",
+   "date": "2026-12-17",
+   "code": "FOLK",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "pasardana.id",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHhKYWFOdUNIejVxTURrUE5vQU9Cbmxwckt2NmJLTE9zc2NXX2lmbEZCOHkxNndCemVLdk9Qdy1TRGwxT2RFVnZJcHMzNDdZN2ZLVWYtckpUY2t2WWk0Vk16cVlRaVZSbWk1cEtrMDV3TjhqS3VEcmM2bU5FSXZueU9kZ3NWd3YyME1oS1hBbldqTlNnRENQbjRLRk50NHVNZjZJQ2lCLXd3bVhEMHc?oc=5",
+   "title": "FOLK Siapkan Rp20 Miliar untuk Borong Saham Sendiri, Harga Maksimal Rp113",
+   "first_seen": "2026-12-18T13:25+07:00"
+  },
+  {
+   "id": "c963e88c1a58",
+   "date": "2026-12-17",
+   "code": "CMNP",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": 26350000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 8.88,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUdWYWZ3RnQ1VTAzdHVabl9qWW1rTUpHRTZ0c3psUkkzWHNUekgyckNyNmlieG9VRXdFZVdCZkxZMWY0ZWJ5eE81bk41ODNqd3puc3RjNzJVMnd3bV9weDhtamR6cUNjUUhNQWlFSzdpREdTaGlxa1lYZVA3T0M5TzY4cklFVzZwRjFlQ0t6cnAxdVAyTmhSNDV1SEJLbE9tYnY2eFR3?oc=5",
+   "title": "Babah Alun jual 26,35 juta saham CMNP, kepemilikan jadi 8,88%",
+   "first_seen": "2026-12-18T13:25+07:00"
+  },
   {
    "id": "9498cabc4f23",
    "date": "2026-12-17",
@@ -1008,8 +1260,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "pasardana.id",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNakdQV1V0bE1jcVBqTjFTQmxFNTVSTU5iaXZSQlVlVHhBbWtiQVpzLU1ZR2JTMy1VNDhuLTJmeWhMZGJIcVFsRTZiQXNLSUY2UE5mMDg1aUw5eXVYNmlTUlpVRVF1Zm1vTmxMdjhPSERVMFJyVmtwRkRJc0h4OUd5ZWNPRzM2dWJEZWN6dEFjMGR2N1VBdi1iUjZtVWFWLVozQzVhQmJCTlVScklkUGVMNlZR?oc=5",
+   "source": "Pasardana.id",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMENwZ1kxTjhrQVhvWmxUWWFGTGkzUUU4Q1VxeXhGdWJVWkVkMHlvcTFqN2IyNFktRDJpZndwalJacWs0SEh5YnBvMXF0Ulhlc21QanpNeDVmVjdMSWRBaEVhZDZFWndBTTBydDl1M2ZVRDc0NTM4QU1RSG5lUG00TTVQQ1YycERCUmpJd1dnVmN6d0FDQlVfWUZfTTMwMVVSd1RLdDF4LTJaQzFSQ3hsOHp3?oc=5",
    "title": "Borong 183,66 Juta Saham SMRA, Sulisman Graha Kini Kantongi 6,63% Kepemilikan",
    "first_seen": "2026-12-16T03:09+07:00"
   },
@@ -1663,6 +1915,27 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ITVROWjZBb25RSXFLdFo1R0wyRnV2ZHNsWkRFNDZTc1NKMktDcktURUpWTWE5QkFCVm9pMEpVMzBRNXhjcnZiZWpyRnVubFZrZFVEZG9ZSnpNRlNWQ2M0X3pNZ3JLMk51Wlh3?oc=5",
    "title": "Investor Asing Lepas Saham BMRI Rp6,77 Triliun dalam Sebulan",
    "first_seen": "2026-12-15T14:10+07:00"
+  },
+  {
+   "id": "8bdd58837843",
+   "date": "2026-12-14",
+   "code": "MPRO",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": 30000000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 9.76,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObURrTG9zWlZ4SVRxdnItNjZlcF91eTZZZW53ZWk1ZTNqc0U5RTVDb2FWVVQtWTk4b0RReDdONUpfQUs3dXZKOTkxNTJ1RUxlSjF0R2NPaDNEMUtHT090MU96cFZBLXl5Y24zdi00RHZrVVRkRGFRQkpTZmV4Uk5oLUVGOHEtWW5jeVVsa1Rfc0ltU24xdmJIbjQ0RFJObHhJQzZ0N2x5eUpNM2t3blU4Yzd3?oc=5",
+   "title": "Dato Sri Tahir divestasi 30 juta saham MPRO, sahamnya turun jadi 9,76%",
+   "first_seen": "2026-12-18T13:25+07:00"
   },
   {
    "id": "f14528eb6ef7",
@@ -22330,6 +22603,41 @@
   }
  ],
  "net_by_code": {
+  "CMNP": {
+   "net_shares": -52420000,
+   "net_value": -658750000.0,
+   "count": 4
+  },
+  "BMRI": {
+   "net_shares": 7105700,
+   "net_value": 114900000.0,
+   "count": 51
+  },
+  "RLCO": {
+   "net_shares": 121140000,
+   "net_value": 0.0,
+   "count": 7
+  },
+  "MSTI": {
+   "net_shares": 29490000,
+   "net_value": 31701750000.0,
+   "count": 1
+  },
+  "RAJA": {
+   "net_shares": 2535820000,
+   "net_value": 326328260000.0,
+   "count": 5
+  },
+  "TLKM": {
+   "net_shares": 279350000,
+   "net_value": 0.0,
+   "count": 20
+  },
+  "FOLK": {
+   "net_shares": -70630000,
+   "net_value": -883200000.0,
+   "count": 8
+  },
   "ABMM": {
    "net_shares": 0,
    "net_value": 0.0,
@@ -22344,11 +22652,6 @@
    "net_shares": 445800000,
    "net_value": 0.0,
    "count": 1
-  },
-  "RAJA": {
-   "net_shares": 2535820000,
-   "net_value": 326328260000.0,
-   "count": 4
   },
   "BBRI": {
    "net_shares": 5500000,
@@ -22384,11 +22687,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 5
-  },
-  "BMRI": {
-   "net_shares": 5384100,
-   "net_value": 114900000.0,
-   "count": 46
   },
   "ARKO": {
    "net_shares": 53992700,
@@ -22510,6 +22808,11 @@
    "net_value": 0.0,
    "count": 2
   },
+  "MPRO": {
+   "net_shares": -30000000,
+   "net_value": 0.0,
+   "count": 4
+  },
   "LOPI": {
    "net_shares": 3971300,
    "net_value": 2900000.0,
@@ -22535,16 +22838,6 @@
    "net_value": 0.0,
    "count": 19
   },
-  "CMNP": {
-   "net_shares": 280000,
-   "net_value": 0.0,
-   "count": 2
-  },
-  "TLKM": {
-   "net_shares": 279350000,
-   "net_value": 0.0,
-   "count": 19
-  },
   "GOTO": {
    "net_shares": -4660000000,
    "net_value": 0.0,
@@ -22564,11 +22857,6 @@
    "net_shares": 514000000,
    "net_value": 0.0,
    "count": 1
-  },
-  "RLCO": {
-   "net_shares": 102350000,
-   "net_value": 0.0,
-   "count": 6
   },
   "AKRA": {
    "net_shares": 21610000,
@@ -22759,11 +23047,6 @@
    "net_shares": 3137760000,
    "net_value": 0.0,
    "count": 4
-  },
-  "FOLK": {
-   "net_shares": -70630000,
-   "net_value": -883200000.0,
-   "count": 7
   },
   "TINS": {
    "net_shares": 0,
@@ -23094,11 +23377,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 2
-  },
-  "MPRO": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 3
   },
   "DILD": {
    "net_shares": 0,
