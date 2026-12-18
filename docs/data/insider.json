@@ -1,28 +1,112 @@
 {
- "updated": "2026-12-18T13:25+07:00",
+ "updated": "2026-12-18T20:14+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 95
+  "news": 99
  },
  "transactions": [
+  {
+   "id": "5c526b62f5c4",
+   "date": "2026-12-18",
+   "code": "NSSS",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": 850000000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUt1R0drdmpGM1drSWJCRnU0Q0QwbnE5R2ctbENtanQtMUlNOXRoaFYzM3F5WmFCQ1o4WjdEZUs5RmpkczlTS0dueU5LNUdTR29sUVJZTEMwV0VVOGhCV1dMT3h6LTdrLS1OMFhfbnhoeDRYemJvVGNaODVsUEJWbXI3SnpuOWRoelVBYXZXOFY4cUp6c2laVGIyQmd4Q0x5?oc=5",
+   "title": "Paradiso Resources Kembali Lepas 850 Juta Saham NSSS, Kepemilikan Tersisa 1,77%",
+   "first_seen": "2026-12-18T20:14+07:00"
+  },
+  {
+   "id": "e982e8ccfe25",
+   "date": "2026-12-18",
+   "code": "VKTR",
+   "party": null,
+   "role": "sekuritas_mi",
+   "action": "jual",
+   "shares": 1320000000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 6.02,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalRzREJsRzVnZGp0WVRxZzF2Z3RKejF3MFBiOW9xcEhzVUwwNndLLVgzU3BTQi1HbHkyNzJOS19KYUdKSGZFZ3ZGZ3ZpNGdRa3ZKbzJOUHU3MEJRQ2xJU01MckhabWg5SWxrSW5oQ0ZSYXBITmVNQlcxYUxjZ3JNc0FjVVdwZHdJSjdEYTFnODlRWlcyUGc?oc=5",
+   "title": "Bakrie Capital Jual 1,32 Miliar Saham VKTR, Kepemilikan Turun Jadi 6,02%",
+   "first_seen": "2026-12-18T20:14+07:00"
+  },
+  {
+   "id": "921c04d654dc",
+   "date": "2026-12-18",
+   "code": "BMRI",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 302200,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "MediaKompeten",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfbkEtSHRvNVRZNXZ3OW11b0lHNnJhMU1WeF9qUnVYLW82U2EzbTFrVjdTb1I5YlRFaEtvMnRVUjhEVS13dWtkRTVPWkFhczF2QjJJY2JYYUR0VEZGNEdqNWljQVF2Mm44SGNMQWNSbjZrdw?oc=5",
+   "title": "Riduan Tambah Kepemilikan Saham Bank Mandiri 302.200 Lembar",
+   "first_seen": "2026-12-18T20:14+07:00"
+  },
+  {
+   "id": "de236c5f93f5",
+   "date": "2026-12-18",
+   "code": "BRPT",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Bisnis Indonesia Premium",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOczNmTUxnLUpJS3NWMWd3aC1nZFg1cFp1THhUc2tiUmJCODYzYjRkV0ZTWWZBeVk2QUxWbnRaSjFsY01fX1hjWHE5aEV3dmc1VndkYTUwc0RWN0pDQ2t6YWphTE1vY3RXTnJxd1czRnRPRnRCOWdTMUlWLXNyVmRsMF9abVhSczBpa2h6ZG9PMEp4QVNOazEzbU9WMlZkMlg3Ukt6clM2UUNjLW9WS2lBMWZYN3VBVXRwdEc5YnllMA?oc=5",
+   "title": "Aksi Borong Akhir Tahun Prajogo Pangestu di Saham Barito Pacific (BRPT)",
+   "first_seen": "2026-12-18T20:14+07:00"
+  },
   {
    "id": "e82a21969408",
    "date": "2026-12-18",
    "code": "CMNP",
-   "party": "PT Citra Karya",
+   "party": null,
    "role": "individu5",
    "action": "jual",
    "shares": 26350000,
-   "price": 25.0,
-   "value": 658750000.0,
-   "before_pct": 9.27,
-   "after_pct": 8.88,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
    "before_shares": null,
    "after_shares": null,
-   "purpose": "investasi",
+   "purpose": null,
    "is_repo": false,
-   "source": "Kontan Investasi",
-   "link": "https://investasi.kontan.co.id/news/babah-alun-lepas-2635-juta-saham-cmnp-intip-kepemilikan-saham-terbaru",
+   "source": "kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGZlcDF1MGU2VkdMdzNEeVVVVXB3SGtzd2s2U1hqZGRQdnp2VFpWallNaGx2T1JtNDl3UnRFYUMwX0wwTFRyZ0ZBekFDMElLYXg5c3oxQmVBZm5FMWNzNXl6ZERabXhFNThZcW5ZdEFrRUk5ZW9wTUUyQmRFeFFpUnN6RHU5YzBuQnNOc1BaejNyNFV5VVNNUzNKMnctWi1iN2g0a3RtQUjSAaABQVVfeXFMT09XOVN0VS03bndzbGNIRkhuRXA4NWJSMnZWdUhSRkotYjNua3pxMUx6RFhYQkE3X0V3eHF5cUVINFBUWXh6NXpKdDhrOXcyMDc4SGthT1hDNXFfaU5nQTE5NGVkTF9QRUpORjhrNm9BZElMTWlJNUE1VjBpOGxueExuTlJyVDVrWEs5UkQxeVBmRy1YS3VEU2piZTBLX2FSUw?oc=5",
    "title": "Babah Alun Lepas 26,35 Juta Saham CMNP, Intip Kepemilikan Saham Terbaru",
    "first_seen": "2026-12-18T13:25+07:00"
   },
@@ -1512,8 +1596,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "MediaKompeten",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV3hBQjVGYWJ0ZzlsejZ0NnYtdGhZR0I0UTJUMmF6NVN0NWxEcllYQ1NuNmRzUlVoaE01cDMzblUxd202OEtTZTI3enNqN0pXQmk0RVp4dU02REhxNDVXSGU4N3N3SmFISDVBYWl2NFpERF9WaGlVckVrY0Zlc3c2ZXVPQQ?oc=5",
+   "source": "BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KcnRQRjF2QVBRTUFJeTlaMk10dlk1YnZvNHA5OGRBZjcyR0pHTjBlRUdFX3p4ZGRzcC0yZFJVSWtPVGp0MmNFWV9PTVdxaE91SnYzYUt3WW5NQTdiSHk2cnJYMkpIYzkwWmJn?oc=5",
    "title": "Investor Asing Lepas Saham BMRI Rp6,77 Triliun",
    "first_seen": "2026-12-15T14:10+07:00"
   },
@@ -22603,15 +22687,30 @@
   }
  ],
  "net_by_code": {
-  "CMNP": {
-   "net_shares": -52420000,
-   "net_value": -658750000.0,
-   "count": 4
+  "NSSS": {
+   "net_shares": -760900000,
+   "net_value": 0.0,
+   "count": 6
+  },
+  "VKTR": {
+   "net_shares": -1317950000,
+   "net_value": 410000000.0,
+   "count": 3
   },
   "BMRI": {
-   "net_shares": 7105700,
+   "net_shares": 7407900,
    "net_value": 114900000.0,
-   "count": 51
+   "count": 52
+  },
+  "BRPT": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 4
+  },
+  "CMNP": {
+   "net_shares": -52420000,
+   "net_value": 0.0,
+   "count": 4
   },
   "RLCO": {
    "net_shares": 121140000,
@@ -22923,11 +23022,6 @@
    "net_value": 0.0,
    "count": 32
   },
-  "NSSS": {
-   "net_shares": 89100000,
-   "net_value": 0.0,
-   "count": 5
-  },
   "TPIA": {
    "net_shares": 1994643,
    "net_value": 0.0,
@@ -22947,11 +23041,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 1
-  },
-  "BRPT": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 3
   },
   "UVCR": {
    "net_shares": 86600000,
@@ -23162,11 +23251,6 @@
    "net_shares": -175620000,
    "net_value": 0.0,
    "count": 4
-  },
-  "VKTR": {
-   "net_shares": 2050000,
-   "net_value": 410000000.0,
-   "count": 2
   },
   "ESSA": {
    "net_shares": 4500000,
