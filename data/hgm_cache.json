@@ -687,10 +687,20 @@
 "diambil": "2026-12-17"
 },
 "GGRM": {
-"status": "data kurang",
-"skor": null,
+"status": "lemah",
+"skor": 0,
 "kuartal": "2026-09",
-"diambil": "2026-12-15"
+"laba_yoy": null,
+"penjualan_yoy": -0.1153,
+"margin": 0.0761,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": false
+},
+"diambil": "2026-12-22"
 },
 "ITMG": {
 "status": "kuat",
@@ -710,19 +720,19 @@
 },
 "KKGI": {
 "status": "sebagian",
-"skor": 2,
+"skor": 1,
 "kuartal": "2026-06",
 "laba_yoy": 3.5506,
-"penjualan_yoy": 0.1244,
+"penjualan_yoy": null,
 "margin": 0.0275,
-"margin_lalu": 0.0068,
+"margin_lalu": null,
 "akselerasi": true,
 "cek": {
 "laba": true,
 "penjualan": false,
-"margin": true
+"margin": false
 },
-"diambil": "2026-12-15"
+"diambil": "2026-12-22"
 },
 "SRTG": {
 "status": "data kurang",
@@ -987,10 +997,20 @@
 "diambil": "2026-10-28"
 },
 "LPPF": {
-"status": "data kurang",
-"skor": null,
+"status": "lemah",
+"skor": 0,
 "kuartal": "2026-09",
-"diambil": "2026-12-15"
+"laba_yoy": null,
+"penjualan_yoy": 0.0259,
+"margin": 0.0003,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": false
+},
+"diambil": "2026-12-22"
 },
 "PBID": {
 "status": "data kurang",
@@ -1108,35 +1128,35 @@
 "status": "data kurang",
 "skor": null,
 "kuartal": "2026-09",
-"diambil": "2026-12-15"
+"diambil": "2026-12-22"
 },
 "CFIN": {
 "status": "data kurang",
 "skor": null,
 "kuartal": "2026-09",
-"diambil": "2026-12-15"
+"diambil": "2026-12-22"
 },
 "DKFT": {
-"status": "sebagian",
-"skor": 1,
+"status": "lemah",
+"skor": 0,
 "kuartal": "2026-06",
 "laba_yoy": -0.026,
-"penjualan_yoy": -0.0545,
+"penjualan_yoy": null,
 "margin": 0.3351,
-"margin_lalu": 0.3252,
+"margin_lalu": null,
 "akselerasi": false,
 "cek": {
 "laba": false,
 "penjualan": false,
-"margin": true
+"margin": false
 },
-"diambil": "2026-12-15"
+"diambil": "2026-12-22"
 },
 "BEKS": {
 "status": "data kurang",
 "skor": null,
 "kuartal": "2026-09",
-"diambil": "2026-12-10"
+"diambil": "2026-12-22"
 },
 "MANG": {
 "status": "data kurang",
@@ -1173,7 +1193,7 @@
 "penjualan": true,
 "margin": true
 },
-"diambil": "2026-12-15"
+"diambil": "2026-12-22"
 },
 "ABMM": {
 "status": "data kurang",
