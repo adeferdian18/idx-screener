@@ -1,12 +1,54 @@
 {
- "updated": "2026-12-22T14:27+07:00",
+ "updated": "2026-12-22T22:16+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 80
+  "news": 78
  },
  "transactions": [
   {
-   "id": "912c4b3795a5",
+   "id": "0f2cc8b61b70",
+   "date": "2026-12-22",
+   "code": "PPGL",
+   "party": null,
+   "role": "direksi_komisaris",
+   "action": "jual",
+   "shares": 18180000,
+   "price": 90.0,
+   "value": 1636200000.0,
+   "before_pct": null,
+   "after_pct": 51.7,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Stockwatch",
+   "link": "https://stockwatch.id/pengendali-ppgl-jual-1818-juta-saham-kepemilikan-turun-jadi-5170/",
+   "title": "Pengendali PPGL Jual 18,18 Juta Saham, Kepemilikan Turun Jadi 51,70%",
+   "first_seen": "2026-12-22T22:16+07:00"
+  },
+  {
+   "id": "e3c1b09bd5cc",
+   "date": "2026-12-22",
+   "code": "IATA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 35000000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 66.51,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUzl5NEpRQ1NJLUg1SWhobjZDTlRtQl9abldNXzJLUXU3eXhKTWpsVU1FWnhSZk43UU1aQUFfenZ6S1JoRHFIbTlZTmlDaUNHeHF3Slo3M2tWR1RDV3J4cmQ5ckFFRHlvVHVWakZtd2xaaFctVXAxMDFOc2tPUTNwa2t5Ym1kM0VESkppaVFsU25tVlY4aGUxQms2dU14N0ZKMmhxdk95cUVXTkJPZFJvRktwZEZiYkE2STI0Tm1XUGlTMl9WT2c?oc=5",
+   "title": "Borong 35 Juta Saham IATA dalam Sehari, Karya Pacific Investama Pertebal Kendali Jadi 66,51%",
+   "first_seen": "2026-12-22T22:16+07:00"
+  },
+  {
+   "id": "9eed34702bef",
    "date": "2026-12-22",
    "code": "IATA",
    "party": null,
@@ -21,8 +63,92 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/karya-pacific-tambah-35-juta-saham-iata-kepemilikan-tembus-6651/",
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWUw4UGsyVXA3N3M2LTRJUldhRzZYMVh3WkxyeERlUXBkc2J6WU9hdkhFMFFpYk1UNzVkVjZYUklPVzlEY2I1SWVjM0ZNbkx5aHZpZjlKcU1QYkNzZTQwenlPUWhNMWRjS29zUEVHUUZtYmUwUXNZQXBxUHRUVmlucEtMMjBHUVVoMkhSX0ttVQ?oc=5",
+   "title": "Perkuat Kendali, Induk Usaha Borong Lagi 35 Juta Saham IATA",
+   "first_seen": "2026-12-22T22:16+07:00"
+  },
+  {
+   "id": "5c035172bf40",
+   "date": "2026-12-22",
+   "code": "PPGL",
+   "party": "Darmawan Suryadi",
+   "role": "direksi_komisaris",
+   "action": "jual",
+   "shares": 18180000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 51.7,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Pasardana",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcmxVLUZsdThNNFNHdnE2cVJuQndia0VHTzQ4OFlPMHMwcDVSQzVzaGl3Um5QN25pSVFJT2lYQkttS1JmejFfR1FoU0dXbXpqel96eGo5Q09YVnhVMWZOM0JqLVlURzVBMGVrekt2cEl5QW1NejBDOVNtNzdxTHpCQ3hBcEJlYWh2cXdWclhDSDBnX09kel9rU0VhclRkdzRxU25wTzNkUTQ0ZmZ5Q2hSYlJKQ3JVbzVhNmFVbDB1QQ?oc=5",
+   "title": "Dirut PPGL Darmawan Suryadi Lepas 18,18 Juta Saham, Porsi Kepemilikan Susut Jadi 51,70%",
+   "first_seen": "2026-12-22T22:16+07:00"
+  },
+  {
+   "id": "a6563682ce33",
+   "date": "2026-12-22",
+   "code": "BBRI",
+   "party": "Asing",
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4QVpnNWl4clB3dlhNTjI2ZnhrMms2MGxIZU9mSmlsbllGMHgzSmtrb21jMWRkcnllaUwyZkI5akFBSjhGajhtQTB5T1VKQmhoQ1hUV3p4Qk12alNlV28xd292bGlleXF3SjNob29GZnl2LWlxamhr?oc=5",
+   "title": "Investor Asing Lepas Saham BBRI Rp176,70 Miliar pada 21 Desember 2026",
+   "first_seen": "2026-12-22T22:16+07:00"
+  },
+  {
+   "id": "9f5b54ddda27",
+   "date": "2026-12-22",
+   "code": "UNVR",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGl2SWlXWS1ac1M5ZTZ1OWdQV3d6MlJ5TWxQT2lBbGtRd2FMQkF1cUNUYWxROWNzZTZsenVra1hUeHZ0RlRIRmVuV2ZNQW5tRE1QZUM2QnBJbndXUTlCaUsweTd4cVh1OWY1LW8xYUpfOEE1UnJPN1FscVVZamdQakpTcS1CeU9nbkVweERsWUk0RFZwY0h1d19PVkdrUQ?oc=5",
+   "title": "Unilever Indonesia Ajukan Divestasi Bisnis Makanan kepada Pemegang Saham",
+   "first_seen": "2026-12-22T22:16+07:00"
+  },
+  {
+   "id": "912c4b3795a5",
+   "date": "2026-12-22",
+   "code": "IATA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 35000000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkJ3UkY3LXFMb1NTUjlsZmRoN25wSHZVWTEzNm15bGYyTjhjZVk5UEc5OWNIQnpJdTNadWh3RGVPeU1oNWlVZXZUNFZhaG8yb0F6dXp4VlB1S3NmRFp2dzNwc3h6b3dndUtjUTFmandkLWZEUnRPT2JrQTFGa09wd0sza0plUWJIZWZxZVYyTQ?oc=5",
    "title": "Karya Pacific Tambah 35 Juta Saham IATA, Kepemilikan Tembus 66,51%",
    "first_seen": "2026-12-22T14:27+07:00"
   },
@@ -106,7 +232,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "Pasardana",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTWxoRmZWdFVKcmFuaUVwdGQ4M01ndXladUhyd1Z2enRfRmswRTVWb3lTTjJ0Yld0M3p2aXFta094RXMyUWNPM09pTFZYNTk3U3VuTXRmbVBCdFMzSnJBb1F0SkxSY2U0NUtabzNrUzV3OTk4aFhuV09Nc29DRVdnVjV3TVNIS0kteDBtQWtrZk4wNGwwUjNtQlAwMzY5a0RLenJkZEFLZ0RpajBpUm9SQk1mRWdLdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVzlxSXN2M1AyZnFwbzZXSHhhaG5BaUZRdTJiQmFZTXBaNUdKeGZNSDVFdnVKbkdqTGZwcERSUlpTTURIaXVOWUZtVllKcEs2TFJCWDNIa29jQURhUG9xSTVCOV9iN1NQX2twSExxT3hJYTNyNHUwZmZZOVM1d1ZYNldSQWF2OXZGcVV4N2VxWlFocUU3ZlNYSDRtY09BV0dpOHBGUEp6ZDF3U0x1OUZmUy1pcmItQQ?oc=5",
    "title": "Lepas 6,66 Juta Saham RUNS di Harga Gocap, Kepemilikan Suhartono Anjlok ke 0,61%",
    "first_seen": "2026-12-22T14:27+07:00"
   },
@@ -651,7 +777,7 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "www.suaralandak.co.id",
+   "source": "https://www.suaralandak.co.id/",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVcXVWdUdoVURFRVlfMnlqMGJaVUMwa01DQTc1TWpGbnFvdE9JV3BrdE40U05DeUhGTEF3RVNaVlRmeVhyb2ZLNTJCclhYOU1ZOFhmUzBQbnprN0VRMG9GRFZmbGUtM29QNmYwOA?oc=5",
    "title": "Arthakencana Rayatama Borong 11 Juta Saham AKRA Senilai Rp13,15 Miliar",
    "first_seen": "2026-12-21T14:03+07:00"
@@ -1810,6 +1936,27 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yMExrYWhqcXo2a3ZqcE4wMzc3NXVrN2dlWkpFMlBjVWIyYmM3NFlRLURpbHREOGF4T3h5VGxDOHNqa00xMXNDOGgtbFE5NTRoWkI4SWJoaGQ5d1pwdmpUZWF0OTBHUng1bXV3?oc=5",
    "title": "Petinggi Bank Mandiri Borong 815.000 Saham di Tengah Aksi Jual Asing",
    "first_seen": "2026-12-17T14:01+07:00"
+  },
+  {
+   "id": "81639add904e",
+   "date": "2026-12-16",
+   "code": "TLKM",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": 5000000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSlRhZGFKeXQ2RjNpb0ItQ2w2eExkTGdldEV3WUlFdGF1cEpuY3c5aWk4Qk1wME02Q3dUOHoyYjBVNEstWUo2dDU5YkRBVVl0a2J6b21XNmpocDRWYlRONjB2Vk5KYWQzUFBZVEQ5SUFkQ3c1RUpaNGFWblNFRWt0LWVzdXp3dVU1RmpuLTZxWmFuYUs4cjJJS1AtWEVKZw?oc=5",
+   "title": "BNY Mellon jual 5 juta lembar saham TLKM, tersisa 6,91%",
+   "first_seen": "2026-12-22T22:16+07:00"
   },
   {
    "id": "4bc3fd885aa5",
@@ -23653,10 +23800,25 @@
   }
  ],
  "net_by_code": {
+  "PPGL": {
+   "net_shares": -36360000,
+   "net_value": -1636200000.0,
+   "count": 2
+  },
   "IATA": {
-   "net_shares": 1918230000,
+   "net_shares": 1988230000,
    "net_value": 0.0,
-   "count": 4
+   "count": 6
+  },
+  "BBRI": {
+   "net_shares": 5500000,
+   "net_value": 5940000000.0,
+   "count": 35
+  },
+  "UNVR": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 16
   },
   "RUNS": {
    "net_shares": -13320000,
@@ -23679,9 +23841,9 @@
    "count": 5
   },
   "TLKM": {
-   "net_shares": 279350000,
+   "net_shares": 274350000,
    "net_value": 0.0,
-   "count": 24
+   "count": 25
   },
   "KKGI": {
    "net_shares": 1500000,
@@ -23707,11 +23869,6 @@
    "net_shares": 9886896500,
    "net_value": 0.0,
    "count": 27
-  },
-  "BBRI": {
-   "net_shares": 5500000,
-   "net_value": 5940000000.0,
-   "count": 34
   },
   "AKRA": {
    "net_shares": 65650000,
@@ -24052,11 +24209,6 @@
    "net_shares": 3330000,
    "net_value": 499500000.0,
    "count": 1
-  },
-  "UNVR": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 15
   },
   "TNCA": {
    "net_shares": 0,
