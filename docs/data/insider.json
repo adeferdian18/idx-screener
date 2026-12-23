@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-23T21:56+07:00",
+ "updated": "2026-12-23T23:56+07:00",
  "sources": {
   "idx": "blocked",
   "news": 68
  },
  "transactions": [
+  {
+   "id": "f56005c479bc",
+   "date": "2026-12-23",
+   "code": "BREN",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Indonews Today",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUndNdERmODk4bDFxeXZ0dXNKYWR4S2U2LVUwZ3dEU0NBekxqR3RJWWVTYV9jVUVsSFkwTnh2dk5vQzE5OTRGMFliMm5KV1pYMDVEZ2JQNVRxOXVTdnRXN2tLckE4M1B6UkRxMWJ2eXE1SXY0UUU1dUV2aHgtVTRlSTlwRWQ1NWNBRlZYY2pNRWtZX2d0LXZiaTFUUXF5NXI5MFZ5cUd1ZTJlWjdBUWhmV280RDRpVHppWU16Q2dEQdIBxAFBVV95cUxPQzVZSUNtMEVzM3JtOFNYWlNkZ2M4aUdid3BmVld4S0xOeTc1amZoUkI3cGo1QWhoMUVCUkRqbmtEdHlrZ3QtUW90WUI4eVJZMko0REJGY2gtTGVQTlBnQ3prOW43NWsxZVdBYTlGSE9ubmxyalRZbkdwekVJV1NCa05hb0t3aUJHeklvU0dMbnppSENxcVRhaXZLQ05lSFhwd1RDZlBCbnRvZWcybjI4bklhc0hTeV9YZFZGUHVEY0YwLUJX?oc=5",
+   "title": "Asing Lepas Saham BREN hingga BBRI, IHSG Tetap Naik 0,69 Persen di Sesi I",
+   "first_seen": "2026-12-23T23:56+07:00"
+  },
   {
    "id": "5b277f0d0061",
    "date": "2026-12-23",
@@ -52,7 +73,7 @@
    "date": "2026-12-23",
    "code": "PTRO",
    "party": null,
-   "role": "korporasi",
+   "role": "individu5",
    "action": "beli",
    "shares": 13600000,
    "price": null,
@@ -63,8 +84,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/kreasi-jasa-persada-borong-136-juta-saham-ptro-kepemilikan-jadi-4558/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ1NqdXZTaFIwQUJsN1YwdDF4bUVmcnB6ZmtVaG8wLVd4endpcHRGTHlqRTJTeTZ1eXoxRU1UbXpzd3J4SWtKNXF4TWl6Sm9rOThwc3RSYXFqVUM3VjdtanpPQ0tjdVcwZUQxZ1hJX0tvRUlMMF8yS1l4bXBMdnN2MXVMcF80MllkRmJfRjVZRTFncGNTenc?oc=5",
    "title": "Kreasi Jasa Persada Borong 13,6 Juta Saham PTRO, Kepemilikan Jadi 45,58%",
    "first_seen": "2026-12-23T21:56+07:00"
   },
@@ -808,7 +829,7 @@
    "date": "2026-12-21",
    "code": "OBMD",
    "party": null,
-   "role": "sekuritas_mi",
+   "role": "pengendali",
    "action": "beli",
    "shares": null,
    "price": null,
@@ -819,8 +840,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "YB Sekuritas",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcHlYdUlKYTlIdFVLT2VmSzJaWXBjVmVzQTh6Ui1ZSERicGUtVTFReV9QYkxaNGdMTjhZampVeURyY0ZsZ3J5SXpueVBqUVo3bmhxMEd5b0pCQy0wWVlmaHdHdzlvaDVaNFdFcnRBckdpTFBLT0ktc0hLSGtjZjVtRlJWQWVlRXp5SExpaEFaTFIwbnpLZ1ZFakNYVm8zWWM5T2NQcTlZc215ZzVnaXNBbV83cw?oc=5",
+   "source": "pasardana.id",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcUl1WUtHblk3NlUyZTJFYkVhVldkVGpzMkl0YVA0V2NOeHJTekNpUXlFSjM0UnhRSjY4T1JNVkR6cmRnYkxVajV0TGE0NXpFaVpyRk1Rem4tckNhR0NhVjlVWDBmQzhYUGxSRkNtWDVhWENISzk4SVljLWpUX0ZuaFVWSFFmQmRjSHZjQ1FER2pINXViY3FLT2hiVFB1c0pXWUxXdy1sXzlFX2k0TFF3cGlWQ0V5QW91?oc=5",
    "title": "Pengendali OBMD Mohamad As'ad Agresif Borong Saham, Tambah Kepemilikan Jadi 11,62%",
    "first_seen": "2026-12-21T14:03+07:00"
   },
@@ -1816,7 +1837,7 @@
    "date": "2026-12-17",
    "code": "SINI",
    "party": null,
-   "role": "individu5",
+   "role": "sekuritas_mi",
    "action": "beli",
    "shares": null,
    "price": null,
@@ -1827,8 +1848,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "pasardana.id",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY1BPVzhwRlJYWUR4eG1BSWlGWWY2UzNuVlFFSGt4NWRfa01EYnJsS3BPdGpaVDVYWG1feFM1bjdRRXNiM3ZwcE9aREI3anZHRTdla052VFFTYmRHMHRoOXdsWHJhcS1JZXdLMHJ2ZjJaOU50UjhPVThKbFFEWGo3VUlHOWNvWDYxYWV2WkFPbGk1eGY4VTI3RDBkQUhkLVByb1Vua3hlZW1lc2dGR3U3OQ?oc=5",
+   "source": "YB Sekuritas",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYTFOQlRkMHMyNnluY2RQY0N1VnpsTHZoN0RRTDdDZWNCTVAtT3JTQXM1UFRrLS01c01YcklOWlpJeHVsN3hwSUdPMXhXZEFWZEFTQUlHSnRrLTRFNzkxN1FnZE9NNHJfSndHcktDcWh2ZTNxSnBLSDFUQ1hrbzJ5YlBjenVNZjBfSkZRMGJsWU8yUXEyT0pqeUV4T3ZHcUVuLXNKZmlpWDZsOUk?oc=5",
    "title": "Deli Indonesia Raya Terus Tambah Muatan di SINI, Kepemilikan Naik Jadi 7,80%",
    "first_seen": "2026-12-17T21:25+07:00"
   },
@@ -2142,8 +2163,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWcVR5QWY5OUZGbXdKRURpbzdfSGdEVnVYR2tZVUt5X0RzQWZ1M0VFM0c4eXJ0TkJFdXVvOV9kQkZSOEFqcUJ4OVFvcEZnYVNEazVKRW5FenVlWVgyZkdIVXMxeEtWUQ?oc=5",
+   "source": "kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR0U5Y2d5V3hVeGJFa2ZDZzlwTWQ0Tk1ZcDZybi1JcE9KMi1pakhGdWVjTG1ZcDl5cG1FSTNONmFDUFJxbmgtbGZKUDJ1Um1zcUp1V3lSQVlrSlcwVllPZUU4dFZPLTVVWGVjY1pRN19PajZYT1JGdnNrZ0t2ZFN2UHBJY2s5N0NYWXpvaFY1UzRPcWZZcWRKdmVYUWVmaWRjUHctMNIBngFBVV95cUxPWGlOYnJxc0tXUWp2bWNZZnZHMkdad2IyOXpXY3Z1bVgzdlpxeWRsXzRQZUF3bmV3Tm9KMkZzVzlaN1lwck9qblR6WWpaWDNsM0dqOGlIOS1EZVpPbHhVUEV2OUp0WmZUbzljOUFnM2RjRDVkMTluRmRPcEVSSk5JQWtJUmxMbHVhMzhBdmk0UTJOSkx4emFlSFZ2MGxZQQ?oc=5",
    "title": "Direksi dan Komisaris Borong Saham BMRI, Asing Justru Catat Net Sell",
    "first_seen": "2026-12-17T14:01+07:00"
   },
@@ -24052,6 +24073,11 @@
   }
  ],
  "net_by_code": {
+  "BREN": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 6
+  },
   "PTRO": {
    "net_shares": 36740000,
    "net_value": 24991200000.0,
@@ -24061,11 +24087,6 @@
    "net_shares": 4394110000,
    "net_value": 2678000000.0,
    "count": 19
-  },
-  "BREN": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 5
   },
   "MPIX": {
    "net_shares": 0,
