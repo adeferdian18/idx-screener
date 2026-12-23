@@ -1,10 +1,157 @@
 {
- "updated": "2026-12-23T14:00+07:00",
+ "updated": "2026-12-23T21:56+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 66
+  "news": 68
  },
  "transactions": [
+  {
+   "id": "5b277f0d0061",
+   "date": "2026-12-23",
+   "code": "PTRO",
+   "party": null,
+   "role": "pengendali",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRUxlNjg5aG9sbXBDbnREazBXUDBwZjJQUnVtOUpuVGhXVE90SGZULTNudWJ6RzBLTmlZd3FqUUFBRTk0ZVJIRlVwYUV4eU5Zdmh4NVBpM19SXzEzV2xGU3A5YmpqajdGWEYwd2IyS0dtMmJPal9idGZLTmtkWjYzRWcwRm5BN0EtSFgzdnlrSFNxek1SYlZJV1ZkS0JwSTg?oc=5",
+   "title": "2 Hari Jelang Libur Natal, Pengendali PTRO Tambah Kepemilikan Saham",
+   "first_seen": "2026-12-23T21:56+07:00"
+  },
+  {
+   "id": "5a52cb1760c7",
+   "date": "2026-12-23",
+   "code": "PTRO",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Bisnis.com - Market",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV0lCQlVzcGppNUFjMkpULVc2aU10MHVuWklSZzltVTdyQnYwdTBoaXpUMkdmV3hCbUJKRl9zN1g3YXV5emp2M21UenVBNTItREg5MlZDSUp6bkRWaVpWOVVqaEdTVFFndjEwbG5ELWZrclp0TkkwVzZ0RmpQNzJNU2EyNkNQTXZINzRCT0lTbXJLOVZvSUFGbGlKbDIxb2dEMHN4MWl3?oc=5",
+   "title": "Perusahaan Prajogo Getol Tambah Saham Petrosea (PTRO)",
+   "first_seen": "2026-12-23T21:56+07:00"
+  },
+  {
+   "id": "46037c9ba43f",
+   "date": "2026-12-23",
+   "code": "PTRO",
+   "party": null,
+   "role": "korporasi",
+   "action": "beli",
+   "shares": 13600000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 45.58,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Stockwatch",
+   "link": "https://stockwatch.id/kreasi-jasa-persada-borong-136-juta-saham-ptro-kepemilikan-jadi-4558/",
+   "title": "Kreasi Jasa Persada Borong 13,6 Juta Saham PTRO, Kepemilikan Jadi 45,58%",
+   "first_seen": "2026-12-23T21:56+07:00"
+  },
+  {
+   "id": "36e09c12a898",
+   "date": "2026-12-23",
+   "code": "AVIA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 37.5,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "investasi",
+   "is_repo": false,
+   "source": "kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS3VIbW1POXVKUVlmTThQam15R0lnRk9uMzNMNUE2aGN0SHA3c056MFNYZWlpbldWbVRpTl9WdVBnWl9XMm1HdEF6cHlKRXprUC1qbW9VSTkyaGlETEhDNHZITTlZYlR4SEFlNWJHNktfWlhwX2psMFpqQ21Pdk9waWNZa1RPeVNkbDlSVC1uU1QzMTFBUFZ6Q3pqQ1NKdVgtcWVHZjc1OEtzOXRp0gGmAUFVX3lxTFBQeTl2UXpibFhwZTdYN2x3dTN3RmNWZ2pQU1ZFeVJpTnJoMVBZLW1Sa3ZCYm9Jd1dPY05fcTJiMkM1UGFUVldTRHZaN2lMdkFPelBjckkxZ3lBVng2cnYxTVcxWDh5WE9jYjYwUE5iT19hZ1NBUFk0T1EzdGVZZURUTUZJbEJyTVR4Z2pjTFphQXpfOTdteXQ5aXdYZ0J0UGttM29SUmc?oc=5",
+   "title": "Avian (AVIA) Tambah Kepemilikan di Dextone Jadi 37,5%, Investasi Rp 553 Miliar",
+   "first_seen": "2026-12-23T21:56+07:00"
+  },
+  {
+   "id": "47152034d0ea",
+   "date": "2026-12-23",
+   "code": "AVIA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 37.5,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Bisnis.com - Market",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVVxNVh1QjdsWWpoLVYyNldqV1RzbDVoaWUtXzBGZy1vdjdEYXlFMFRxcWxyMTVGTUlIa0lKRnV6aG5TRkdBdTdjcmRzR0ZzWEZXRU1rcHpiZXl1ZUx0ZWFKZ21xQTNvZlZ4QUEybHE3LTZPUWdHRVpZTlNJaG1fdzRZYko1bHpBRl8wU3hKZTdVeXdlSFRjZFlvdW8yQW00SVBCOUwwSEVqb0JaSFhxbnRnMFBGaEd5TVU2a1NTNmNNUQ?oc=5",
+   "title": "Avian (AVIA) Tambah Modal Dextone Rp553,36 Miliar, Kepemilikan Naik Jadi 37,5%",
+   "first_seen": "2026-12-23T21:56+07:00"
+  },
+  {
+   "id": "6d9d9ee76ef2",
+   "date": "2026-12-23",
+   "code": "AVIA",
+   "party": "PT Dextone Lemindo",
+   "role": "korporasi",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Okezone Ekonomi",
+   "link": "https://economy.okezone.com/read/2026/12/23/278/3261681/avian-avia-tambah-modal-dextone-rp553-3-miliar-kepemilikan-naik-jadi-37-5-persen",
+   "title": "Avian (AVIA) Tambah Modal Dextone Rp553,3 Miliar, Kepemilikan Naik Jadi 37,5 Persen",
+   "first_seen": "2026-12-23T21:56+07:00"
+  },
+  {
+   "id": "44de832ac1c9",
+   "date": "2026-12-23",
+   "code": "BREN",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Harian Aceh",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUpoRXRaQUpIYXpKYUVDbXlwWWNtNGZRNzlnSkU3OVB3SXJtSmVjQW9EdTBwMV83ZmFWTkRHeEd6dkxaOFB2OTNBNmlKUzB6TkhsQkhaa0tuc2t0REdxcFExTHRYc3pzb3BobVp3c3kzNTdVMFJmaXJsU3E1ODMwSUVwODFLRFcxV0Q5dGJ5RmNwXzFRWEJzakxGbENzQS1SYWF0UThaUlRfUXhzT1E?oc=5",
+   "title": "IHSG Menguat Jelang Natal, Asing Lepas Saham BREN & BBRI",
+   "first_seen": "2026-12-23T21:56+07:00"
+  },
   {
    "id": "f4f0e3aa2d19",
    "date": "2026-12-23",
@@ -64,7 +211,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "KONTAN",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS1R5Qlp5enJ3bzV3ZHdzZ2dqQ19WMXg0dEU2dUhPMzNuVUVQazF1WF9pbW1iSG8xaWR5S0I4NW9iNmVtdldoWVNEWE8wYmhFeEFkbEdLZTVOOVZIYVY4M2MyUEF1X0NERk01LWYyM3Z4ZmpHRjdydkVBZklNcFZ5bjIwcTRjM1liYXdhZzh0MmgySkhGZVRjOGVxMGVKZjRzQ1Fod21NbFNmR3hVUnJ0SnlSa05faVZE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNamF2NEhnNEUxMGJBTGJqT0tlS3M0WVFyLXN1elk4SEpqbUprZjlTZ3dSckQ1VVAyMnJPTzBvNEJYN0g2SEFKWkNKeG8zM3hfRnhMb2ZpMUkwZjFjZjhDckRtVm44S2xoV1lsN1I2YU1TYUhoZldCdkFuNnBENHBiRVQtUjRwT0FVMXFaYlp6UnRLcHFydGxBQWJQRm1ISEo0bFpoQ2NzQ19TMFl1b0Z3Yl8wNTVhOWtnN1pDckxEZTRWcHltQmozVzZ3Yzg5djJaS2Uw?oc=5",
    "title": "Pengendali Borong AKRA Saat Koreksi Harga, Sinyal Optimisme atau Sekadar Tahan Harga?",
    "first_seen": "2026-12-23T14:00+07:00"
   },
@@ -661,7 +808,7 @@
    "date": "2026-12-21",
    "code": "OBMD",
    "party": null,
-   "role": "pengendali",
+   "role": "sekuritas_mi",
    "action": "beli",
    "shares": null,
    "price": null,
@@ -672,8 +819,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "pasardana.id",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcUl1WUtHblk3NlUyZTJFYkVhVldkVGpzMkl0YVA0V2NOeHJTekNpUXlFSjM0UnhRSjY4T1JNVkR6cmRnYkxVajV0TGE0NXpFaVpyRk1Rem4tckNhR0NhVjlVWDBmQzhYUGxSRkNtWDVhWENISzk4SVljLWpUX0ZuaFVWSFFmQmRjSHZjQ1FER2pINXViY3FLT2hiVFB1c0pXWUxXdy1sXzlFX2k0TFF3cGlWQ0V5QW91?oc=5",
+   "source": "YB Sekuritas",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcHlYdUlKYTlIdFVLT2VmSzJaWXBjVmVzQTh6Ui1ZSERicGUtVTFReV9QYkxaNGdMTjhZampVeURyY0ZsZ3J5SXpueVBqUVo3bmhxMEd5b0pCQy0wWVlmaHdHdzlvaDVaNFdFcnRBckdpTFBLT0ktc0hLSGtjZjVtRlJWQWVlRXp5SExpaEFaTFIwbnpLZ1ZFakNYVm8zWWM5T2NQcTlZc215ZzVnaXNBbV83cw?oc=5",
    "title": "Pengendali OBMD Mohamad As'ad Agresif Borong Saham, Tambah Kepemilikan Jadi 11,62%",
    "first_seen": "2026-12-21T14:03+07:00"
   },
@@ -1995,8 +2142,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "kontan.co.id",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR0U5Y2d5V3hVeGJFa2ZDZzlwTWQ0Tk1ZcDZybi1JcE9KMi1pakhGdWVjTG1ZcDl5cG1FSTNONmFDUFJxbmgtbGZKUDJ1Um1zcUp1V3lSQVlrSlcwVllPZUU4dFZPLTVVWGVjY1pRN19PajZYT1JGdnNrZ0t2ZFN2UHBJY2s5N0NYWXpvaFY1UzRPcWZZcWRKdmVYUWVmaWRjUHctMNIBngFBVV95cUxPWGlOYnJxc0tXUWp2bWNZZnZHMkdad2IyOXpXY3Z1bVgzdlpxeWRsXzRQZUF3bmV3Tm9KMkZzVzlaN1lwck9qblR6WWpaWDNsM0dqOGlIOS1EZVpPbHhVUEV2OUp0WmZUbzljOUFnM2RjRDVkMTluRmRPcEVSSk5JQWtJUmxMbHVhMzhBdmk0UTJOSkx4emFlSFZ2MGxZQQ?oc=5",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWcVR5QWY5OUZGbXdKRURpbzdfSGdEVnVYR2tZVUt5X0RzQWZ1M0VFM0c4eXJ0TkJFdXVvOV9kQkZSOEFqcUJ4OVFvcEZnYVNEazVKRW5FenVlWVgyZkdIVXMxeEtWUQ?oc=5",
    "title": "Direksi dan Komisaris Borong Saham BMRI, Asing Justru Catat Net Sell",
    "first_seen": "2026-12-17T14:01+07:00"
   },
@@ -23905,6 +24052,21 @@
   }
  ],
  "net_by_code": {
+  "PTRO": {
+   "net_shares": 36740000,
+   "net_value": 24991200000.0,
+   "count": 9
+  },
+  "AVIA": {
+   "net_shares": 4394110000,
+   "net_value": 2678000000.0,
+   "count": 19
+  },
+  "BREN": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 5
+  },
   "MPIX": {
    "net_shares": 0,
    "net_value": 0.0,
@@ -23919,11 +24081,6 @@
    "net_shares": 65650000,
    "net_value": 0.0,
    "count": 17
-  },
-  "BREN": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 4
   },
   "PPGL": {
    "net_shares": -36360000,
@@ -24159,11 +24316,6 @@
    "net_shares": 130460000,
    "net_value": 0.0,
    "count": 3
-  },
-  "PTRO": {
-   "net_shares": 23140000,
-   "net_value": 24991200000.0,
-   "count": 6
   },
   "BBNI": {
    "net_shares": 0,
@@ -24719,11 +24871,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 1
-  },
-  "AVIA": {
-   "net_shares": 4394110000,
-   "net_value": 2678000000.0,
-   "count": 16
   },
   "KOTA": {
    "net_shares": 0,
