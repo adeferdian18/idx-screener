@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T00:05+07:00",
+"updated": "2026-12-23T23:50+07:00",
 "rows": [
 {
 "kode": "AADI",
@@ -4169,6 +4169,11 @@
 {
 "kode": "WOWS",
 "nama": "PT Ginting Jaya Energi Tbk",
+"sektor": "Industrial Services"
+},
+{
+"kode": "WSKT",
+"nama": "PT Waskita Karya (Persero) Tbk Class B",
 "sektor": "Industrial Services"
 },
 {

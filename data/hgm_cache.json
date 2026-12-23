@@ -641,7 +641,7 @@
 "penjualan": false,
 "margin": true
 },
-"diambil": "2026-11-25"
+"diambil": "2026-12-23"
 },
 "AKRA": {
 "status": "data kurang",
@@ -1196,22 +1196,52 @@
 "diambil": "2026-12-22"
 },
 "ABMM": {
-"status": "data kurang",
-"skor": null,
+"status": "lemah",
+"skor": 0,
 "kuartal": "2026-09",
-"diambil": "2026-12-16"
+"laba_yoy": null,
+"penjualan_yoy": 0.1367,
+"margin": 0.2015,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": false
+},
+"diambil": "2026-12-23"
 },
 "ACES": {
-"status": "data kurang",
-"skor": null,
+"status": "lemah",
+"skor": 0,
 "kuartal": "2026-09",
-"diambil": "2026-12-16"
+"laba_yoy": null,
+"penjualan_yoy": 0.1228,
+"margin": 0.0925,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": false
+},
+"diambil": "2026-12-23"
 },
 "ASII": {
-"status": "data kurang",
-"skor": null,
+"status": "lemah",
+"skor": 0,
 "kuartal": "2026-09",
-"diambil": "2026-12-16"
+"laba_yoy": null,
+"penjualan_yoy": 0.0645,
+"margin": 0.1055,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": false
+},
+"diambil": "2026-12-23"
 },
 "WIDI": {
 "status": "data kurang",
