@@ -1,10 +1,115 @@
 {
- "updated": "2026-12-23T23:56+07:00",
+ "updated": "2026-12-24T14:15+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 68
+  "news": 59
  },
  "transactions": [
+  {
+   "id": "7a7b6ee0ebd6",
+   "date": "2026-12-24",
+   "code": "SRTG",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcURSclREWnB5RFNOaFhTbVgwQTFtS3NhVlREei1JeHFtMVFHYlRMLVlYNlBYTTlBWDZJVF85VzB2elUxaDNLWWtYVF9oYVVuN19SQ2JEWGNhWnV2NDNNajdKeUlPYVh5MEpaUlBLc2VIcG5NS2ZfOXk0T2pTUml6UUdtQjI0Z3N0c29aTG5nZ09JTV9lNWc?oc=5",
+   "title": "Buru Dividen, Putra Pendiri Astra Borong Saham SRTG Rp122 Miliar",
+   "first_seen": "2026-12-24T14:15+07:00"
+  },
+  {
+   "id": "3f2a5ae37acf",
+   "date": "2026-12-24",
+   "code": "INCO",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 300000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Lensa Hukum",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFNTV0aV9VR01HbGVrNUdXUENDYjdZbFRubDI1aVVxRWZiTUowUGFmMGN3R0hoZ1NfZVRUcnRUajRQcjZ5c1FQR2hERVp6aXpPdno3M0w0M0ZmRG5MMTNF?oc=5",
+   "title": "Abu Ashar Borong 300 Ribu Saham Vale Indonesia",
+   "first_seen": "2026-12-24T14:15+07:00"
+  },
+  {
+   "id": "328432f0817e",
+   "date": "2026-12-24",
+   "code": "AVIA",
+   "party": "PT Dextone Lemindo. Perseroan",
+   "role": "korporasi",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 37.5,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "investasi",
+   "is_repo": false,
+   "source": "Stockwatch",
+   "link": "https://stockwatch.id/avia-avian-avia-tambah-investasi-rp55336-miliar-kepemilikan-di-dextone-jadi-375/",
+   "title": "Avia Avian (AVIA) Tambah Investasi Rp553,36 Miliar, Kepemilikan di Dextone Jadi 37,5%",
+   "first_seen": "2026-12-24T14:15+07:00"
+  },
+  {
+   "id": "0da3abdef03f",
+   "date": "2026-12-24",
+   "code": "VISI",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Jatim TIMES",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWE96dVRNR0tvQVJ3TmNoR0NoeGREMFVUZlZSQ1F2d0o3YjJYMVZMRWJBLWZvM1BmalFic2U2Ulk3VTBLNzVFYjlBNkhNVkFrN3NYVlFJYzRPYzNiMnRIMXhNakNGZWlLbkptOUdtLUcxUF9SUFozcm1mYjVNNkFaN2lIenRZTG1nQzdfeDFPZVVJT0x2VEwtYkx5NVQxT2kwdTg5RXJvUVQwYjJ2TkRUTWYyZmJ3RmZUNzVGZFFNS0xuOXlNcnBzY3NB?oc=5",
+   "title": "Raffi Ahmad Diduga Beli Saham VISI Lebih Murah dari Publik, Kok Bisa?",
+   "first_seen": "2026-12-24T14:15+07:00"
+  },
+  {
+   "id": "6d9d9ee76ef2",
+   "date": "2026-12-24",
+   "code": "AVIA",
+   "party": "PT Dextone Lemindo",
+   "role": "korporasi",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Okezone Ekonomi",
+   "link": "https://economy.okezone.com/read/2026/12/23/278/3261681/avian-avia-tambah-modal-dextone-rp553-3-miliar-kepemilikan-naik-jadi-37-5-persen",
+   "title": "Avian (AVIA) Tambah Modal Dextone Rp553,3 Miliar, Kepemilikan Naik Jadi 37,5 Persen",
+   "first_seen": "2026-12-23T21:56+07:00"
+  },
   {
    "id": "f56005c479bc",
    "date": "2026-12-23",
@@ -21,8 +126,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Indonews Today",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUndNdERmODk4bDFxeXZ0dXNKYWR4S2U2LVUwZ3dEU0NBekxqR3RJWWVTYV9jVUVsSFkwTnh2dk5vQzE5OTRGMFliMm5KV1pYMDVEZ2JQNVRxOXVTdnRXN2tLckE4M1B6UkRxMWJ2eXE1SXY0UUU1dUV2aHgtVTRlSTlwRWQ1NWNBRlZYY2pNRWtZX2d0LXZiaTFUUXF5NXI5MFZ5cUd1ZTJlWjdBUWhmV280RDRpVHppWU16Q2dEQdIBxAFBVV95cUxPQzVZSUNtMEVzM3JtOFNYWlNkZ2M4aUdid3BmVld4S0xOeTc1amZoUkI3cGo1QWhoMUVCUkRqbmtEdHlrZ3QtUW90WUI4eVJZMko0REJGY2gtTGVQTlBnQ3prOW43NWsxZVdBYTlGSE9ubmxyalRZbkdwekVJV1NCa05hb0t3aUJHeklvU0dMbnppSENxcVRhaXZLQ05lSFhwd1RDZlBCbnRvZWcybjI4bklhc0hTeV9YZFZGUHVEY0YwLUJX?oc=5",
+   "source": "Sinergi Madura",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQanNkdU1BNHNVbkJwNTk3a3dZekhVN2czRzF0cDVjQmJOR2d6N1N5LXAtWFBGUmdXSlpTaTZoVlFKSE5nQlZIdFJaUkRncjV4UFd2QWN2bFJhSGVURWpSQVpsVmJmR1NtSGFiLU9MQ0ViMXVJUWFMTUZKbldHMWlZUWRoRXZxMHh6V0RaRDI3czcyZTVfWVdmeUl3MUJmWDBwWWlFakxnMk1uRDJUcmRtU0Z1NDhZMENMMmdwdtIBwgFBVV95cUxNQW1tZ1NnZzA0dXVLY2Rodzd1ZWN2TUVoY0l0TDI1VDB3aGhVWGIwSUFUNmg5Z1hmcldfWXdiYVVlZWpvSUtiWUtvRzhsVXY2MFpkdVF0VUFIZEVkRk8zZXdIQjNTMnJlallRTm1odE9aYlJ0OVdSMDJzeUQyNjBJSW82aGZFbjVLdnhVbENlaVRZRXNBNFp1a1NCWld4c0twVHZmb3kxYWdkVlZoSXp5Xzl4WEIxNkMyV3FvNnoyRFdNQQ?oc=5",
    "title": "Asing Lepas Saham BREN hingga BBRI, IHSG Tetap Naik 0,69 Persen di Sesi I",
    "first_seen": "2026-12-23T23:56+07:00"
   },
@@ -132,27 +237,6 @@
    "first_seen": "2026-12-23T21:56+07:00"
   },
   {
-   "id": "6d9d9ee76ef2",
-   "date": "2026-12-23",
-   "code": "AVIA",
-   "party": "PT Dextone Lemindo",
-   "role": "korporasi",
-   "action": "beli",
-   "shares": null,
-   "price": null,
-   "value": null,
-   "before_pct": null,
-   "after_pct": null,
-   "before_shares": null,
-   "after_shares": null,
-   "purpose": null,
-   "is_repo": false,
-   "source": "Okezone Ekonomi",
-   "link": "https://economy.okezone.com/read/2026/12/23/278/3261681/avian-avia-tambah-modal-dextone-rp553-3-miliar-kepemilikan-naik-jadi-37-5-persen",
-   "title": "Avian (AVIA) Tambah Modal Dextone Rp553,3 Miliar, Kepemilikan Naik Jadi 37,5 Persen",
-   "first_seen": "2026-12-23T21:56+07:00"
-  },
-  {
    "id": "44de832ac1c9",
    "date": "2026-12-23",
    "code": "BREN",
@@ -178,7 +262,7 @@
    "date": "2026-12-23",
    "code": "MPIX",
    "party": null,
-   "role": "pengendali",
+   "role": "sekuritas_mi",
    "action": "jual",
    "shares": null,
    "price": null,
@@ -189,8 +273,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOC1FZlJWaWpmYWkxTXpBVEZkZzF3WjdZVnlUeFJvUzQ0RnRYaC01MEhVaXRBOFJldFVZWUFOZEgxTHJEdFhoSk5Ob2o0STY5MWk1bEE0ZV84UWJZaFhxbkFqVUR2Z0c2Rk5nQmdTQnpWWDdVOXo3Ym1KWTBtdl94aA?oc=5",
+   "source": "Lotus Andalan Sekuritas",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcVg4Vk5UWEQ3ek1KMmNUNG5MYjZ4U0tQSzNOSFg5NWxxSjlSTzFIOXQ2SVc3WEdlRm8wbjBILXZtRFVReEVCUHRfZG5meWhFQlNEekNyN08wOWdLWE9EYVR4eVhkVVM0TGtjNTg0NTN2Zl8zX0tHbWU5MmRCQmRjMEpIakVKY2VuVUNYU1owRkE?oc=5",
    "title": "Pengendali Lepas Saham MPIX, Kantongi Rp5 Miliar",
    "first_seen": "2026-12-23T14:00+07:00"
   },
@@ -277,6 +361,27 @@
    "link": "https://www.cnbcindonesia.com/market/20261223064259-17-796559/asing-lepas-saham-saham-blue-chip-kala-ihsg-lemah-ini-daftarnya",
    "title": "Asing Lepas Saham-Saham Blue Chip Kala IHSG Lemah, Ini Daftarnya",
    "first_seen": "2026-12-23T14:00+07:00"
+  },
+  {
+   "id": "b244695f088e",
+   "date": "2026-12-22",
+   "code": "OBMD",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": 2210000,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 11.62,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcW9SMkw5TlJ4amVJYzNuZG53RHhLekVIQm1SX0t6enFZY21hd2dGTmxFRk01T25BaW1fRm5iNWoweVlzUk9EVy1zMnZ1QlZRNmlFdzZheDZmdWxFLXQ0dk5SRzNzUGh5UXEyMGZhZ1Q0RUxyMUhVZ191ZmZjRFk5NEZQM2VjaTNsUTlkQjBNdlFraTdRcnN6UXNLTnhFQ0xORHMycEZMQ1M?oc=5",
+   "title": "Mohamad As’ad Beli 2,21 Juta Saham OBMD, Kepemilikan Naik Jadi 11,62%",
+   "first_seen": "2026-12-24T14:15+07:00"
   },
   {
    "id": "0f2cc8b61b70",
@@ -829,7 +934,7 @@
    "date": "2026-12-21",
    "code": "OBMD",
    "party": null,
-   "role": "pengendali",
+   "role": "sekuritas_mi",
    "action": "beli",
    "shares": null,
    "price": null,
@@ -840,8 +945,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "pasardana.id",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcUl1WUtHblk3NlUyZTJFYkVhVldkVGpzMkl0YVA0V2NOeHJTekNpUXlFSjM0UnhRSjY4T1JNVkR6cmRnYkxVajV0TGE0NXpFaVpyRk1Rem4tckNhR0NhVjlVWDBmQzhYUGxSRkNtWDVhWENISzk4SVljLWpUX0ZuaFVWSFFmQmRjSHZjQ1FER2pINXViY3FLT2hiVFB1c0pXWUxXdy1sXzlFX2k0TFF3cGlWQ0V5QW91?oc=5",
+   "source": "YB Sekuritas",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcHlYdUlKYTlIdFVLT2VmSzJaWXBjVmVzQTh6Ui1ZSERicGUtVTFReV9QYkxaNGdMTjhZampVeURyY0ZsZ3J5SXpueVBqUVo3bmhxMEd5b0pCQy0wWVlmaHdHdzlvaDVaNFdFcnRBckdpTFBLT0ktc0hLSGtjZjVtRlJWQWVlRXp5SExpaEFaTFIwbnpLZ1ZFakNYVm8zWWM5T2NQcTlZc215ZzVnaXNBbV83cw?oc=5",
    "title": "Pengendali OBMD Mohamad As'ad Agresif Borong Saham, Tambah Kepemilikan Jadi 11,62%",
    "first_seen": "2026-12-21T14:03+07:00"
   },
@@ -1050,7 +1155,7 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "www.suaralandak.co.id",
+   "source": "https://www.suaralandak.co.id/",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVcXVWdUdoVURFRVlfMnlqMGJaVUMwa01DQTc1TWpGbnFvdE9JV3BrdE40U05DeUhGTEF3RVNaVlRmeVhyb2ZLNTJCclhYOU1ZOFhmUzBQbnprN0VRMG9GRFZmbGUtM29QNmYwOA?oc=5",
    "title": "Arthakencana Rayatama Borong 11 Juta Saham AKRA Senilai Rp13,15 Miliar",
    "first_seen": "2026-12-21T14:03+07:00"
@@ -24073,6 +24178,26 @@
   }
  ],
  "net_by_code": {
+  "SRTG": {
+   "net_shares": 9886896500,
+   "net_value": 0.0,
+   "count": 28
+  },
+  "INCO": {
+   "net_shares": 1200000,
+   "net_value": 0.0,
+   "count": 6
+  },
+  "AVIA": {
+   "net_shares": 4394110000,
+   "net_value": 2678000000.0,
+   "count": 20
+  },
+  "VISI": {
+   "net_shares": 24665700,
+   "net_value": 0.0,
+   "count": 6
+  },
   "BREN": {
    "net_shares": 0,
    "net_value": 0.0,
@@ -24082,11 +24207,6 @@
    "net_shares": 36740000,
    "net_value": 24991200000.0,
    "count": 9
-  },
-  "AVIA": {
-   "net_shares": 4394110000,
-   "net_value": 2678000000.0,
-   "count": 19
   },
   "MPIX": {
    "net_shares": 0,
@@ -24102,6 +24222,11 @@
    "net_shares": 65650000,
    "net_value": 0.0,
    "count": 17
+  },
+  "OBMD": {
+   "net_shares": 2210000,
+   "net_value": 0.0,
+   "count": 2
   },
   "PPGL": {
    "net_shares": -36360000,
@@ -24168,20 +24293,10 @@
    "net_value": 5920200.0,
    "count": 2
   },
-  "SRTG": {
-   "net_shares": 9886896500,
-   "net_value": 0.0,
-   "count": 27
-  },
   "DRMA": {
    "net_shares": 24075000,
    "net_value": -141750000.0,
    "count": 7
-  },
-  "OBMD": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 1
   },
   "PTPW": {
    "net_shares": 5620000,
@@ -24688,11 +24803,6 @@
    "net_value": 0.0,
    "count": 2
   },
-  "INCO": {
-   "net_shares": 900000,
-   "net_value": 0.0,
-   "count": 5
-  },
   "BVIC": {
    "net_shares": 466630000,
    "net_value": 0.0,
@@ -24777,11 +24887,6 @@
    "net_shares": 5000000,
    "net_value": 0.0,
    "count": 2
-  },
-  "VISI": {
-   "net_shares": 24665700,
-   "net_value": 0.0,
-   "count": 5
   },
   "ANTM": {
    "net_shares": 6000,
