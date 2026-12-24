@@ -16,10 +16,20 @@
 "diambil": "2026-12-21"
 },
 "AALI": {
-"status": "data kurang",
-"skor": null,
+"status": "lemah",
+"skor": 0,
 "kuartal": "2026-09",
-"diambil": "2026-12-17"
+"laba_yoy": null,
+"penjualan_yoy": 0.1021,
+"margin": 0.0953,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": false
+},
+"diambil": "2026-12-24"
 },
 "ADES": {
 "status": "data kurang",
@@ -81,16 +91,36 @@
 "diambil": "2026-11-25"
 },
 "ASGR": {
-"status": "data kurang",
-"skor": null,
+"status": "lemah",
+"skor": 0,
 "kuartal": "2026-09",
-"diambil": "2026-12-17"
+"laba_yoy": null,
+"penjualan_yoy": 0.0852,
+"margin": 0.0878,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": false
+},
+"diambil": "2026-12-24"
 },
 "AUTO": {
-"status": "data kurang",
-"skor": null,
+"status": "sebagian",
+"skor": 1,
 "kuartal": "2026-09",
-"diambil": "2026-12-17"
+"laba_yoy": null,
+"penjualan_yoy": 0.1809,
+"margin": 0.1051,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": true,
+"margin": false
+},
+"diambil": "2026-12-24"
 },
 "AYAM": {
 "status": "kuat",
@@ -106,7 +136,7 @@
 "penjualan": true,
 "margin": true
 },
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "BDKR": {
 "status": "sebagian",
@@ -138,7 +168,7 @@
 "penjualan": true,
 "margin": false
 },
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "BKDP": {
 "status": "lemah",
@@ -168,21 +198,41 @@
 "diambil": "2026-10-28"
 },
 "BSSR": {
-"status": "data kurang",
-"skor": null,
+"status": "lemah",
+"skor": 0,
 "kuartal": "2026-09",
-"diambil": "2026-12-17"
+"laba_yoy": null,
+"penjualan_yoy": -0.0129,
+"margin": 0.2616,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": false
+},
+"diambil": "2026-12-24"
 },
 "DEWI": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "DMAS": {
-"status": "data kurang",
-"skor": null,
+"status": "sebagian",
+"skor": 1,
 "kuartal": "2026-09",
-"diambil": "2026-12-17"
+"laba_yoy": null,
+"penjualan_yoy": 4.079,
+"margin": 0.3538,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": true,
+"margin": false
+},
+"diambil": "2026-12-24"
 },
 "EKAD": {
 "status": "data kurang",
@@ -241,7 +291,7 @@
 "GULA": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "HATM": {
 "status": "kuat",
@@ -260,10 +310,20 @@
 "diambil": "2026-10-28"
 },
 "INTP": {
-"status": "data kurang",
-"skor": null,
+"status": "sebagian",
+"skor": 1,
 "kuartal": "2026-09",
-"diambil": "2026-12-17"
+"laba_yoy": null,
+"penjualan_yoy": 0.1508,
+"margin": 0.1267,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": true,
+"margin": false
+},
+"diambil": "2026-12-24"
 },
 "KKES": {
 "status": "data kurang",
@@ -271,16 +331,36 @@
 "diambil": "2026-10-28"
 },
 "LSIP": {
-"status": "data kurang",
-"skor": null,
+"status": "lemah",
+"skor": 0,
 "kuartal": "2026-09",
-"diambil": "2026-12-17"
+"laba_yoy": null,
+"penjualan_yoy": -1.9196,
+"margin": -5.715,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": false
+},
+"diambil": "2026-12-24"
 },
 "MARK": {
-"status": "data kurang",
-"skor": null,
+"status": "sebagian",
+"skor": 1,
 "kuartal": "2026-09",
-"diambil": "2026-12-17"
+"laba_yoy": null,
+"penjualan_yoy": 0.445,
+"margin": 0.3445,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": true,
+"margin": false
+},
+"diambil": "2026-12-24"
 },
 "MBSS": {
 "status": "data kurang",
@@ -307,7 +387,7 @@
 "penjualan": false,
 "margin": false
 },
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "MMIX": {
 "status": "data kurang",
@@ -336,15 +416,25 @@
 "diambil": "2026-12-10"
 },
 "MPMX": {
-"status": "data kurang",
-"skor": null,
+"status": "lemah",
+"skor": 0,
 "kuartal": "2026-09",
-"diambil": "2026-12-17"
+"laba_yoy": null,
+"penjualan_yoy": 0.0143,
+"margin": 0.0476,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": false
+},
+"diambil": "2026-12-24"
 },
 "MPXL": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "MSJA": {
 "status": "sebagian",
@@ -402,45 +492,55 @@
 "penjualan": true,
 "margin": true
 },
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "PKPK": {
-"status": "kuat",
-"skor": 3,
+"status": "sebagian",
+"skor": 2,
 "kuartal": "2026-09",
 "laba_yoy": 9.99,
-"penjualan_yoy": 1.6282,
+"penjualan_yoy": -0.0173,
 "margin": 0.0551,
-"margin_lalu": -0.0027,
+"margin_lalu": -0.001,
 "akselerasi": null,
 "cek": {
 "laba": true,
-"penjualan": true,
+"penjualan": false,
 "margin": true
 },
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "POLA": {
+"status": "sebagian",
+"skor": 1,
+"kuartal": "2026-09",
+"laba_yoy": -1.4638,
+"penjualan_yoy": null,
+"margin": 11.1685,
+"margin_lalu": -0.7006,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": false,
+"margin": true
+},
+"diambil": "2026-12-24"
+},
+"POWR": {
 "status": "lemah",
 "skor": 0,
 "kuartal": "2026-09",
-"laba_yoy": -1.4638,
-"penjualan_yoy": -0.5705,
-"margin": -1.2028,
-"margin_lalu": 1.1138,
+"laba_yoy": null,
+"penjualan_yoy": 0.0849,
+"margin": 0.2206,
+"margin_lalu": null,
 "akselerasi": null,
 "cek": {
 "laba": false,
 "penjualan": false,
 "margin": false
 },
-"diambil": "2026-12-17"
-},
-"POWR": {
-"status": "data kurang",
-"skor": null,
-"kuartal": "2026-09",
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "PRDA": {
 "status": "data kurang",
@@ -449,10 +549,20 @@
 "diambil": "2026-12-10"
 },
 "PTBA": {
-"status": "data kurang",
-"skor": null,
+"status": "sebagian",
+"skor": 1,
 "kuartal": "2026-09",
-"diambil": "2026-12-17"
+"laba_yoy": null,
+"penjualan_yoy": 0.211,
+"margin": 0.1337,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": true,
+"margin": false
+},
+"diambil": "2026-12-24"
 },
 "ROCK": {
 "status": "lemah",
@@ -494,13 +604,23 @@
 "SEMA": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "SGER": {
-"status": "data kurang",
-"skor": null,
+"status": "sebagian",
+"skor": 1,
 "kuartal": "2026-09",
-"diambil": "2026-12-17"
+"laba_yoy": null,
+"penjualan_yoy": 0.5157,
+"margin": 0.027,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": true,
+"margin": false
+},
+"diambil": "2026-12-24"
 },
 "SMAR": {
 "status": "data kurang",
@@ -612,10 +732,20 @@
 "diambil": "2026-10-28"
 },
 "ULTJ": {
-"status": "data kurang",
-"skor": null,
+"status": "sebagian",
+"skor": 1,
 "kuartal": "2026-09",
-"diambil": "2026-12-17"
+"laba_yoy": null,
+"penjualan_yoy": 0.2455,
+"margin": 0.1421,
+"margin_lalu": null,
+"akselerasi": null,
+"cek": {
+"laba": false,
+"penjualan": true,
+"margin": false
+},
+"diambil": "2026-12-24"
 },
 "UVCR": {
 "status": "data kurang",
@@ -684,7 +814,7 @@
 "DKHH": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "GGRM": {
 "status": "lemah",
@@ -738,7 +868,7 @@
 "status": "data kurang",
 "skor": null,
 "kuartal": "2026-09",
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "TINS": {
 "status": "kuat",
@@ -1116,7 +1246,7 @@
 "DGNS": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "MLBI": {
 "status": "data kurang",
@@ -1161,7 +1291,7 @@
 "MANG": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-12-17"
+"diambil": "2026-12-24"
 },
 "TEBE": {
 "status": "lemah",
