@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-24T23:54+07:00",
+ "updated": "2026-12-25T14:33+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 57
+  "news": 49
  },
  "transactions": [
+  {
+   "id": "9762b7409b7c",
+   "date": "2026-12-24",
+   "code": "BREN",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Sumbardaily.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmJ0QjFvOWxWdXJkRzBfeVNrZkZ5RmtTLWRHblZXLVFNdzhvckdMN0ExRktNX3VuSncyVG42RHAzQ200dnFQYjlwRjFJRHFpeEFqUkdZd1NoVUxwU3c0MWVEYmM1aHJhVFlfMURSZW9NdEllMjJSM0Q1UXVacEs0YVVsOHJwQ2VSQXpQSHMwdDl3V2NRWVRQQ0tvYUZKdU9yaFRndE1scEJaQTBkOGkwdWJEbU9OTi1TRUHSAb8BQVVfeXFMTjB4WllYNUJuMVdmLTZja1c2djNUM0FWSnQtekp5TURncGYzZHpCNExJZlYwa2VfSDktN2JfMmgwbzVIRDg1WU5yRmN4ZWtrUUcta1JsWHRUdEFBSXdhSHZsYjQ5cnBZWkh5Rm5XS21XaHFneWNTVmxvQ3hTMmpXdkFRWHhWYXh6cnhMenRZWmtrQ05CN01xN1hqSjRjYUp4cnAxS0FDeEFKOUQxTm11MloyWGs0MUdXRkF1ZU1ySnM?oc=5",
+   "title": "IHSG Menguat Jelang Natal, Asing Justru Ramai Jual Saham BREN hingga BBRI",
+   "first_seen": "2026-12-25T14:33+07:00"
+  },
   {
    "id": "b51a683f2586",
    "date": "2026-12-24",
@@ -114,8 +135,8 @@
    "id": "328432f0817e",
    "date": "2026-12-24",
    "code": "AVIA",
-   "party": "PT Dextone Lemindo. Perseroan",
-   "role": "korporasi",
+   "party": null,
+   "role": "individu5",
    "action": "beli",
    "shares": null,
    "price": null,
@@ -126,8 +147,8 @@
    "after_shares": null,
    "purpose": "investasi",
    "is_repo": false,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/avia-avian-avia-tambah-investasi-rp55336-miliar-kepemilikan-di-dextone-jadi-375/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQajEwV0NERE5uT2hHNFFKYXVId0NzUk5wVzdWd0pBd2ZtQUtlb1JTd25hclBLZUtCTV9DWVczYlBtMlMxNlBlUEtrdkxlODQ5emlPajlxaTNjd2JhV1ZpOVV0WnZ6R3FQLUU1X2dsMnFBSDMxMFR1eUg5MHdpODhDX2h4VjVqWEJzXzFoZ1dzTUg2elEzUmc4bXJhS1dJNHNwTm1wWg?oc=5",
    "title": "Avia Avian (AVIA) Tambah Investasi Rp553,36 Miliar, Kepemilikan di Dextone Jadi 37,5%",
    "first_seen": "2026-12-24T14:15+07:00"
   },
@@ -148,17 +169,17 @@
    "purpose": null,
    "is_repo": false,
    "source": "Jatim TIMES",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWE96dVRNR0tvQVJ3TmNoR0NoeGREMFVUZlZSQ1F2d0o3YjJYMVZMRWJBLWZvM1BmalFic2U2Ulk3VTBLNzVFYjlBNkhNVkFrN3NYVlFJYzRPYzNiMnRIMXhNakNGZWlLbkptOUdtLUcxUF9SUFozcm1mYjVNNkFaN2lIenRZTG1nQzdfeDFPZVVJT0x2VEwtYkx5NVQxT2kwdTg5RXJvUVQwYjJ2TkRUTWYyZmJ3RmZUNzVGZFFNS0xuOXlNcnBzY3NB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZThOUTNmMmpXZnFoY2RXRkx0NEhtVTBPRHRYWHRvOFhLS0l2ZFBLNVZmZVBVQzRSbXFhNFNPdmEzUUtiSjdWVG8zdFZtVm9sTTdON25xdDc2cDZGSXU3a01KV1pheXV4cC1tU1p6b1NGXy1rQ0lrbUl0ajNRXzg2SkNiZE5vVU95MHFNNnZzWktEMktUdW1LdWVUcnA3ZXlUUjFQTERmNGRvQkdXNU42cnBBeVV3SXJkWEtINGdTVnAtOEgwTjVmWQ?oc=5",
    "title": "Raffi Ahmad Diduga Beli Saham VISI Lebih Murah dari Publik, Kok Bisa?",
    "first_seen": "2026-12-24T14:15+07:00"
   },
   {
-   "id": "6d9d9ee76ef2",
-   "date": "2026-12-24",
-   "code": "AVIA",
-   "party": "PT Dextone Lemindo",
-   "role": "korporasi",
-   "action": "beli",
+   "id": "c46e96122ef4",
+   "date": "2026-12-23",
+   "code": "PMUI",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
    "shares": null,
    "price": null,
    "value": null,
@@ -166,12 +187,12 @@
    "after_pct": null,
    "before_shares": null,
    "after_shares": null,
-   "purpose": null,
+   "purpose": "divestasi",
    "is_repo": false,
-   "source": "Okezone Ekonomi",
-   "link": "https://economy.okezone.com/read/2026/12/23/278/3261681/avian-avia-tambah-modal-dextone-rp553-3-miliar-kepemilikan-naik-jadi-37-5-persen",
-   "title": "Avian (AVIA) Tambah Modal Dextone Rp553,3 Miliar, Kepemilikan Naik Jadi 37,5 Persen",
-   "first_seen": "2026-12-23T21:56+07:00"
+   "source": "Bisnis.com - Market",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQktEY3VqR0tISFc5REh2dXlwRVZhVWtJa0JjdFlmR1hOekVQRFJNR0VOSVdoQnlEeXlZd1VRQlRISmtUZ05lbmJiWC00TkVnVG5ENVlDM3FmNjMtQWVHMHQybFVOY3FjalVnbHl1ZFVSZl9FNmd6S2ZaLTUtMHRnOWlQNGRvZDdfZmRPd1owUXg4MjVIU2hDbjhLVnVXbVZFNnJQdEpFSm5uRkJyOVR1X1VhRG13VHNpbmZpeQ?oc=5",
+   "title": "PMUI Perpanjang Perjanjian Divestasi Saham GRPM hingga Desember 2026",
+   "first_seen": "2026-12-25T14:33+07:00"
   },
   {
    "id": "f56005c479bc",
@@ -193,6 +214,27 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQanNkdU1BNHNVbkJwNTk3a3dZekhVN2czRzF0cDVjQmJOR2d6N1N5LXAtWFBGUmdXSlpTaTZoVlFKSE5nQlZIdFJaUkRncjV4UFd2QWN2bFJhSGVURWpSQVpsVmJmR1NtSGFiLU9MQ0ViMXVJUWFMTUZKbldHMWlZUWRoRXZxMHh6V0RaRDI3czcyZTVfWVdmeUl3MUJmWDBwWWlFakxnMk1uRDJUcmRtU0Z1NDhZMENMMmdwdtIBwgFBVV95cUxNQW1tZ1NnZzA0dXVLY2Rodzd1ZWN2TUVoY0l0TDI1VDB3aGhVWGIwSUFUNmg5Z1hmcldfWXdiYVVlZWpvSUtiWUtvRzhsVXY2MFpkdVF0VUFIZEVkRk8zZXdIQjNTMnJlallRTm1odE9aYlJ0OVdSMDJzeUQyNjBJSW82aGZFbjVLdnhVbENlaVRZRXNBNFp1a1NCWld4c0twVHZmb3kxYWdkVlZoSXp5Xzl4WEIxNkMyV3FvNnoyRFdNQQ?oc=5",
    "title": "Asing Lepas Saham BREN hingga BBRI, IHSG Tetap Naik 0,69 Persen di Sesi I",
    "first_seen": "2026-12-23T23:56+07:00"
+  },
+  {
+   "id": "6d9d9ee76ef2",
+   "date": "2026-12-23",
+   "code": "AVIA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Okezone Economy",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMk5yRGo4X296MXNfQUNxZnNFd1FqZkNKeloyV2dNZ1k2ODBoNUR2SktRWHJHQ3JWcnh0eHFVSXEyREJPZTlSY1BlVnlTaEhHaWJJdDd5UVVySlZzZ0M5ZDNwbDlPZEhIWDRPRVUwV0hKeF82Ql9xVFlKU0Fvb3dlZmJ2anRHbGtnZFpCZEh5aktwd2w1bEFhcktFVmtOQ21sYl8tR3I5TmNPM05IT2MwQ2F2RklZUWcwSXBfc2tiWmJHMmFvRnd0cmZ3Z1VmTGYxdGfSAdABQVVfeXFMTW5MQTJnRXRsX3NHNGVZWVFOZDF2NHI3enJhYWlFMlpMQ3dneVk3eWk1a0k0TEptY2FySHd6SDVVSVhOdUNvaXB0bkVkaXpfbmp2WUlZWGxlbGVGZWZqbFBkOFNvcFg5ak9WZGJIZl9mRl9xM0ZwaWFIeVZ4bmNrbXdxbjBRb0lUS055MkoyZkVMWTlwY2JiRE5zZzUtcTdPNkgyaHhBQ0VoUF9jWnVSTklwYllmVDNRSTk0THdQOW9rUWd3TUFTVkdtVE03NlZ2bQ?oc=5",
+   "title": "Avian (AVIA) Tambah Modal Dextone Rp553,3 Miliar, Kepemilikan Naik Jadi 37,5 Persen",
+   "first_seen": "2026-12-23T21:56+07:00"
   },
   {
    "id": "5b277f0d0061",
@@ -505,7 +547,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWUw4UGsyVXA3N3M2LTRJUldhRzZYMVh3WkxyeERlUXBkc2J6WU9hdkhFMFFpYk1UNzVkVjZYUklPVzlEY2I1SWVjM0ZNbkx5aHZpZjlKcU1QYkNzZTQwenlPUWhNMWRjS29zUEVHUUZtYmUwUXNZQXBxUHRUVmlucEtMMjBHUVVoMkhSX0ttVQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd0N6d3RYcTFvaU5NelViQWxicy1DeEVISWtYd3V4WE5zQm1Nd0NDSWNhR0g0cl9tYUp4NFJENnpXampmTFZLVUVaR1hOcmIyeDJfN19mWDNOZkh2OEFyWGlyc0FPalZ0Rml0LVNKOHUzSmFkQ3NZMjA2eW12VjVTWG9HWHZLTUYwZGRrT2pZNF81QjFM?oc=5",
    "title": "Perkuat Kendali, Induk Usaha Borong Lagi 35 Juta Saham IATA",
    "first_seen": "2026-12-22T22:16+07:00"
   },
@@ -24265,7 +24307,7 @@
   "BREN": {
    "net_shares": 0,
    "net_value": 0.0,
-   "count": 8
+   "count": 9
   },
   "BIPI": {
    "net_shares": 0,
@@ -24291,6 +24333,11 @@
    "net_shares": 24665700,
    "net_value": 0.0,
    "count": 6
+  },
+  "PMUI": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 1
   },
   "PTRO": {
    "net_shares": 36740000,
