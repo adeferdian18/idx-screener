@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T23:44+07:00",
+"updated": "2026-12-25T23:46+07:00",
 "rows": [
 {
 "kode": "AADI",
@@ -4105,11 +4105,6 @@
 "kode": "WGSH",
 "nama": "PT Wira Global Solusi Tbk",
 "sektor": "Technology Services"
-},
-{
-"kode": "WIDI",
-"nama": "PT Widiant Jaya Krenindo Tbk",
-"sektor": "Finance"
 },
 {
 "kode": "WIFI",

@@ -51,7 +51,7 @@
 "penjualan": true,
 "margin": false
 },
-"diambil": "2026-12-18"
+"diambil": "2026-12-25"
 },
 "AGAR": {
 "status": "data kurang",
@@ -259,7 +259,7 @@
 "penjualan": false,
 "margin": false
 },
-"diambil": "2026-12-18"
+"diambil": "2026-12-25"
 },
 "GGRP": {
 "status": "kuat",
@@ -980,7 +980,7 @@
 "penjualan": true,
 "margin": false
 },
-"diambil": "2026-12-18"
+"diambil": "2026-12-25"
 },
 "PSAB": {
 "status": "sebagian",
@@ -1055,7 +1055,7 @@
 "TMPO": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-12-18"
+"diambil": "2026-12-25"
 },
 "ERAL": {
 "status": "sebagian",
@@ -1231,12 +1231,12 @@
 "penjualan": false,
 "margin": false
 },
-"diambil": "2026-12-18"
+"diambil": "2026-12-25"
 },
 "NASI": {
 "status": "data kurang",
 "skor": null,
-"diambil": "2026-12-18"
+"diambil": "2026-12-25"
 },
 "VOKS": {
 "status": "data kurang",
