@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T23:46+07:00",
+"updated": "2026-12-29T03:17+07:00",
 "rows": [
 {
 "kode": "AADI",
@@ -4070,6 +4070,11 @@
 "kode": "VKTR",
 "nama": "PT VKTR Teknologi Mobilitas Tbk",
 "sektor": "Consumer Durables"
+},
+{
+"kode": "VOKS",
+"nama": "PT Voksel Electric Tbk",
+"sektor": "Producer Manufacturing"
 },
 {
 "kode": "VRNA",
