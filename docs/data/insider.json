@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-30T22:57+07:00",
+ "updated": "2026-12-31T00:22+07:00",
  "sources": {
   "idx": "blocked",
   "news": 59
  },
  "transactions": [
+  {
+   "id": "3cd94c78b509",
+   "date": "2026-12-30",
+   "code": "TPIA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": 20.03,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TOXJPTUJSY2E3aGo3MmY5Ry01NDQzeDBaMklKellZQUVwQUVrZERnMGRzQ1BxRmY5OGdvZ0RDelFQUUJZMDc2UGZ2alJ3SG1hM3gwcjdNN2F3UUNIV0c2aU5pZmd4S0U?oc=5",
+   "title": "Prajogo Pangestu Tambah Kepemilikan TPIA Menjadi 20,03%",
+   "first_seen": "2026-12-31T00:22+07:00"
+  },
   {
    "id": "4af8f53c203e",
    "date": "2026-12-30",
@@ -42,8 +63,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "kontan.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNmhGSEpzdjNBSDNjeTF1WVljVnp5Nld2aEtqN2N3a2dqUEhvY0ZkTkFCdDVkamMwOHYtd3I5emRMcGpULWZEUERlYlR6NjhuS0NKb2otQzB4N2c0YTJvRVBxNEtjdVBZZzZ5ZVdSRmw0MFhZUnVVSUc5d2E4MzhxZXBoQUpoOTQ1RzRyVXVWcTNUNXNISWhCTzZib01GeHp0SjNuMk82WURYYTdyWGc4M3VBONIBqwFBVV95cUxOZ1dScWxHbmNhX3NDTm93cnJpdXFEY0lxTDhDWERhSHBzTjhMekJvcU16aW1jVGkzeERQZ1RMSC1HcmtqZW55aHRjTzdqOWtlakx1RWNkVGVMWDhxS0RrVUJJTkxvT2lmbkdhdTJiNGpIUkZNa3dCTXZieE44QmRvRlpWN0VuWnRmYnI5cDVYbkV4VTNRanJTWnBXSVRoQXZEUUNWY0kwYmxnX28?oc=5",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rTEk1b0VjTWFEb05hdVFqaTRmYnV5TjF3MGw3bEJHYTc2WVpQY19OTENZakRJNmhvMm9IcGcwXzdEaGE4Y3Q2Z3RDWlJCYTZleXBZTUZBbnV2WVF5LVA5WTRFT3gzc2c?oc=5",
    "title": "Terungkap! Prajogo Borong 15% Saham TPIA di Harga Rp 1.282 Dibantu BCA Sekuritas",
    "first_seen": "2026-12-30T22:57+07:00"
   },
@@ -882,8 +903,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JRUxtTEV6cEdXVEYyU3h1TmRRWWlORzFod19LOS1kQ2RPSnM4RXNDZTJIZmNXejR6X1VIck8zendOU2RqTWpxbEtrRHBVeDdXYWJNbWhCVVY2YklnZ1lMTENGdEtIb2s?oc=5",
+   "source": "kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUlodGVnNVJlMlRZaWxQbjVhSDZEWUdZZ24xeXdRaHVFX0RqVmx1REt0TDNzZElRaHIzbVB1OHJGYWNkaGNZZFNzb2Y5alFMV3RRcHZRa284RFFZeHVSZDdVbW5fa3paaEh1MVdLRnNmQjdPRWZaMGtCTUtTRkJNUEw4OVNFX1hYWnFoWERQR1VfNlJ2TjRCLWNrbWtUbWU2SlEyS1duY0FsV05OQ1dJ0gGnAUFVX3lxTE5raFZJY0hZaWdkdnRILVBmWFU4dk52ejhvQmZGZkFBWXVxUVB4eE9DZDhzV2NLWHBCWjkzUEtCWGZFeG1UeXc2a2lnMlFBZ05iaHJab1JZalluQWVLbldUcW9lSXVfQlVXc1JqZ2NndC1YMi05NWFqa2YyU25GQlVidTZBaGN6VkdQc2k2bFpZclpEUEhIXzlUSlM0Zm5BMmNCc3FFR1pF?oc=5",
    "title": "Matahari Putra Prima (MPPA) Tambah Modal, Kepemilikan di Tomorrow World Turun",
    "first_seen": "2026-12-29T01:51+07:00"
   },
@@ -25588,7 +25609,7 @@
   "TPIA": {
    "net_shares": 38911994643,
    "net_value": 0.0,
-   "count": 16
+   "count": 17
   },
   "PKPK": {
    "net_shares": 67600,
