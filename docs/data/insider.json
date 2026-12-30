@@ -1,10 +1,115 @@
 {
- "updated": "2026-12-30T00:37+07:00",
+ "updated": "2026-12-30T14:47+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 50
+  "news": 44
  },
  "transactions": [
+  {
+   "id": "4f2eabd79979",
+   "date": "2026-12-30",
+   "code": "PPRE",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "nya",
+   "is_repo": false,
+   "source": "Emitennews.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcTM3MzlnQW8xT3VNMXVPUXB2MV92REVOYUViYmViOG5BWVVzcU44YUJuTGdJRnF2ekM3QjhDLVRyYXlhQ0tieTNNUGV0QzVWYzZyNnZRYmRjVjhLazhrM1pHSUl5WnZhUFRPT2VkUkpHT1AtRkFyOUU5TnlueWZhRHNPRUZCajYzb0k4dzdwSDI2Z0Ja?oc=5",
+   "title": "PPRE Divestasi 51% Saham Senilai Rp1,6 Triliun, Ini Tujuannya",
+   "first_seen": "2026-12-30T14:47+07:00"
+  },
+  {
+   "id": "3e9b174571e2",
+   "date": "2026-12-30",
+   "code": "PPRE",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "kontan.co.id",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUnVSN09UN2dMb0JiRnh6QXk1ek5BY2ZYRzg5bTJ3U3BOWW9fd3ZoVm90N1lFck52S2ZLS2oxbVlvQi1CRFpQeTJ0eTZFaWNSOTN6Qlp4UDJ4bzR6S0RXRGlzTzBvT2oyZUlrZS1yM3VBRDdwYU1vNDRLM29ka3YyWlc4M09kZ2FxQmoxN3RJcnBpa2JkT29pYWRwd3JGQjZONHlHWDBvSThDM1hs0gGkAUFVX3lxTE1jUV9peTkxbjVXenRtQndhVXJ2MWhwcGgyMlpubHFyUlJQM1lHaDNqd2llVm8wOUJyR3BVRHlxUTNpNHNQaDNqeFZOcFY1VjRmODhHVGw3SEdNZDQ1ZE11NXQ3OEJBcGw1VmU0ck94ZnExMG5sNi1UN1F0aWRYWHV4VzBicVFBVElUVDE2SVVJbEhubUhPcXZ5WmFhMmU3WUpCRXZm?oc=5",
+   "title": "PTPP Lewat PP Presisi (PPRE) Divestasi 51% Saham LMA Senilai Rp 1,61 Triliun",
+   "first_seen": "2026-12-30T14:47+07:00"
+  },
+  {
+   "id": "80053456b5c5",
+   "date": "2026-12-30",
+   "code": "PPRE",
+   "party": null,
+   "role": "individu5",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcmtZd3d6WUxnalVBWHNWekstSGNldUtDTDR0RXFzdndFZ2dmRWNhYmxfMXNJSmdMRE50WFJYMU1YVzFHaXI1SzdRUGdkVlJ0WnplLWRySGszUXZaV2FLVlYtVE9hanlPQi1MWGpVc1lOZXZDOENwVFJnRkNYOXRsbjVJbzBNcVZZekNRTDlXT2VvNzEtSS1MWWozcDBIZWN6cS1kcVBIWnU0Xzd5QW5UZmduU3Y1ak43SmZv?oc=5",
+   "title": "PP Presisi Tuntaskan Divestasi LMA Rp1,62 Triliun, Sahamnya Tertahan di Level 51",
+   "first_seen": "2026-12-30T14:47+07:00"
+  },
+  {
+   "id": "c6cc5b1873c9",
+   "date": "2026-12-30",
+   "code": "PPRE",
+   "party": "PT LMA",
+   "role": "korporasi",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "divestasi",
+   "is_repo": false,
+   "source": "MediaKompeten",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WZlYzOEhVRE1DdnZ3ZDNJR2xZZ09pb3k3X1VOc1o4VlYxdkZqaFlIRWZicVg4U252MmZ0LWdzekllNjZyUm1RR19nM2ZxVHdBVXZhcVdBc3RUcnVLODliRmo3Vkh1VkdsTHdodmNnTQ?oc=5",
+   "title": "PP Presisi Divestasi 51 Persen Saham PT LMA",
+   "first_seen": "2026-12-30T14:47+07:00"
+  },
+  {
+   "id": "e2d2acb7a7be",
+   "date": "2026-12-30",
+   "code": "KIJA",
+   "party": "PT Jababeka Infrastruktur",
+   "role": "korporasi",
+   "action": "jual",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": "nya",
+   "is_repo": false,
+   "source": "Stockwatch",
+   "link": "https://stockwatch.id/jababeka-kija-divestasi-5999-saham-likuid-nusantara-gas-rp878-miliar-ini-tujuannya/",
+   "title": "Jababeka (KIJA) Divestasi 59,99% Saham Likuid Nusantara Gas Rp87,8 Miliar, Ini Tujuannya",
+   "first_seen": "2026-12-30T14:47+07:00"
+  },
   {
    "id": "a774c502cdf2",
    "date": "2026-12-29",
@@ -30,8 +135,8 @@
    "id": "75a354e30ccd",
    "date": "2026-12-29",
    "code": "MKTR",
-   "party": "PT Menthobi Hijau Lestari",
-   "role": "korporasi",
+   "party": null,
+   "role": "individu5",
    "action": "beli",
    "shares": null,
    "price": null,
@@ -42,8 +147,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Stockwatch",
-   "link": "https://stockwatch.id/mktr-tambah-modal-anak-usaha-rp1675-miliar-kepemilikan-naik-jadi-9996/",
+   "source": "StockWatch.id",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkQ3S09xNTBUdm92WUV3TU8zUFYwSUswcDFubkJMOHFyM2ZiZTlqbmdKUzZtOC0wSXRjUFNVbFlYZ2UtQ3R3cEZTbjdHeVRpaEhsSklxbUY5VUNfS0M3RTBZS1FSSC1Kcm92cEpVR0RaSkpQX3h1UExTOU9CVmpCQXdjTjRnOV83dy1DTlJBVzlzWEN3VkVj?oc=5",
    "title": "MKTR Tambah Modal Anak Usaha Rp16,75 Miliar, Kepemilikan Naik Jadi 99,96%",
    "first_seen": "2026-12-29T23:35+07:00"
   },
@@ -25207,6 +25312,16 @@
   }
  ],
  "net_by_code": {
+  "PPRE": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 7
+  },
+  "KIJA": {
+   "net_shares": 0,
+   "net_value": 0.0,
+   "count": 1
+  },
   "INOV": {
    "net_shares": 0,
    "net_value": 0.0,
@@ -25216,11 +25331,6 @@
    "net_shares": 0,
    "net_value": 0.0,
    "count": 1
-  },
-  "PPRE": {
-   "net_shares": 0,
-   "net_value": 0.0,
-   "count": 3
   },
   "UNVR": {
    "net_shares": 0,
