@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T23:13+07:00",
+ "updated": "2027-01-01T00:35+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 59
+  "news": 46
  },
  "transactions": [
   {
@@ -679,10 +679,10 @@
   },
   {
    "id": "a774c502cdf2",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "code": "INOV",
    "party": null,
-   "role": "individu5",
+   "role": "sekuritas_mi",
    "action": "jual",
    "shares": null,
    "price": null,
@@ -693,8 +693,8 @@
    "after_shares": null,
    "purpose": null,
    "is_repo": false,
-   "source": "Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTF2ME5tbUNmUUs2LXFvSmluWGd3WUJlOUFUa2RjaHBkUEthMWpHWTYxMEhRRlNwaVluUVV3THM4WWJjemUxTjNwVlhlQXR0YUpDcDVGZ2R5WkFHdVA1Z0ctelI5RGVEemV5ZGhWOVdYRGlHbTRDQmlXb29XcU1uWVJnMzFyTnhzVEQyVE9GM1l6Sm8xQnA2ekRsWQ?oc=5",
+   "source": "Lotus Andalan Sekuritas",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUVUYllEMVdfc09Zek5qQVJxcExjd3BiekFuN21vaDMtVmJVaWxzak0xemlNeEpiMEttR2c2cm9Bd2tNNDUyeXo1ZzRUb0VPcWM2ckV6VWpsMGtkOUJtdXgzSllDN1JjSnhRVVhuY0g0OWNKVm9JSnpyUXNhMnhsai1NVVUtZ2t5eF80czRuUmJqU0dPY2FQZjRMVkFZeFZIdDd1cWZidEt2ZzZaN3c?oc=5",
    "title": "INOV Jual Saham Urecel Rp260M, Tak Sejalan Bisnis Inti & Nihil Dividen",
    "first_seen": "2026-12-29T23:35+07:00"
   },
