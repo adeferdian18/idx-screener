@@ -1,10 +1,52 @@
 {
- "updated": "2026-12-31T14:49+07:00",
+ "updated": "2026-12-31T23:13+07:00",
  "sources": {
   "idx": "blocked",
-  "news": 60
+  "news": 59
  },
  "transactions": [
+  {
+   "id": "e620f6cfb66a",
+   "date": "2026-12-31",
+   "code": "TPIA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Semaraknews",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeXJMRmxRTEtXckxybXNSa0xTbnVieXVQOEJXWGYzandBX1VpQ2l0dE1NQUVFeVRxd0RIQnRSUzE1elBHeWhNMFlaUU04N3QtX21Cd2dsTld4VF8yeDI1R1RrT0JzRWVKX2pDazJBR0RBTTA0eFhhbklVaVF3RFVkRFg4QnlxeGhTOXBEOHVBWGNZclVJXzJsWTI3N3NYTjR3Zl9hbnQ1cloyajBzMmx3cl9iRHJ4SFNhQ2NuZNIBuwFBVV95cUxQRmxIRDFjcmpTZWFwODFoUy1hRG9JWU0zYnFWaXdEeE1yUmxxUEZZWmpSa2lDYXBuUExlZVB0YUhma1NsNWhoRDhZSWY5dUh6WU5adWUyUEFJdWFvUVl1ZG1DVHU3Vkp3c3Y1cXE5N0xMa1dFOUsxd0VTQWtQSEppdnd2dTVVUkpMaElmekFIdFRxWlQ2ejJobGRXRVI3RVNwVmtFMFFyRW9pbXh3NWt2bEdGVmk3N2NYZWVn?oc=5",
+   "title": "Prajogo Pangestu Borong 15 Persen Saham TPIA Rp16,6 Triliun, Thai Oil Angkat Kaki - semaraknews.co.id",
+   "first_seen": "2026-12-31T23:13+07:00"
+  },
+  {
+   "id": "3ede1a85c83a",
+   "date": "2026-12-31",
+   "code": "TPIA",
+   "party": null,
+   "role": "individu5",
+   "action": "beli",
+   "shares": null,
+   "price": null,
+   "value": null,
+   "before_pct": null,
+   "after_pct": null,
+   "before_shares": null,
+   "after_shares": null,
+   "purpose": null,
+   "is_repo": false,
+   "source": "Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45b2M2ODhCOTZTTTE0MEZhODZkZTB1YzB6UmhkZEhhcVN2Zlg5d0JYd0hYN25kOFd6YUJBaE5XeW9TREkyd3FtQlZfS2JBejlHbXh3aWItQTloNzNiWFlFTml3VGViUDVoWXA4Vnd3?oc=5",
+   "title": "Prajogo Pangestu Tambah Kepemilikan TPIA Jadi 20,03 Persen",
+   "first_seen": "2026-12-31T23:13+07:00"
+  },
   {
    "id": "b33fe808bcf3",
    "date": "2026-12-31",
@@ -652,7 +694,7 @@
    "purpose": null,
    "is_repo": false,
    "source": "Emitennews.com",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTmY3a2Ixb3pkZ1JMY0pNeG9LQjR6VnctNmNvdkMxQ3diU2ZuLXNqMXFXblJReDZYTFdiVk1QOW1vR0p1dzdSdkZXTm1jUUZIc2NwNzhuRlU1Y2FfeFdkc2Z3S1Nzcjc4WkJuSEVfVzF5Xzh5SjB6NjBXRzl1cFVLV2JnSTdaMWQzd0FDb2IybmZ0Q2VCWlVjYkFtUUtzU0Fk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTF2ME5tbUNmUUs2LXFvSmluWGd3WUJlOUFUa2RjaHBkUEthMWpHWTYxMEhRRlNwaVluUVV3THM4WWJjemUxTjNwVlhlQXR0YUpDcDVGZ2R5WkFHdVA1Z0ctelI5RGVEemV5ZGhWOVdYRGlHbTRDQmlXb29XcU1uWVJnMzFyTnhzVEQyVE9GM1l6Sm8xQnA2ekRsWQ?oc=5",
    "title": "INOV Jual Saham Urecel Rp260M, Tak Sejalan Bisnis Inti & Nihil Dividen",
    "first_seen": "2026-12-29T23:35+07:00"
   },
@@ -25837,15 +25879,15 @@
   }
  ],
  "net_by_code": {
+  "TPIA": {
+   "net_shares": 38911994643,
+   "net_value": 0.0,
+   "count": 26
+  },
   "BBCA": {
    "net_shares": 2026,
    "net_value": 0.0,
    "count": 60
-  },
-  "TPIA": {
-   "net_shares": 38911994643,
-   "net_value": 0.0,
-   "count": 24
   },
   "CBDK": {
    "net_shares": 0,
